@@ -3,6 +3,25 @@
     "source": "/help",
     "destination": "/",
     "permanent": true
+  },
+  {
+    "source": "/privacy",
+    "destination": "/legal/privacy",
+    "permanent": true
+  },
+  {
+    "source": "/terms",
+    "destination": "/legal/terms",
+    "permanent": true
+  },
+  {
+    "source": "/refund-policy",
+    "destination": "/legal/refund-policy",
+    "permanent": true
+  },
+  {
+    "source": "/community-guidelines",
+    "destination": "/legal/community-guidelines",
+    "permanent": true
   }
 ]
-

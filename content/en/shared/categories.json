@@ -12,6 +12,13 @@
     "description": "Report unexpected errors or suggest new features to the engineering team.",
     "icon": "alert-triangle",
     "order": 2
+  },
+  {
+    "slug": "billing-refunds-policies",
+    "title": "Billing, Refunds & Policies",
+    "description": "7-day remaining-days refund rules, non-refundable items, Google Play billing, and stuck Pi payments.",
+    "icon": "credit-card",
+    "order": 3
   }
 ]
 

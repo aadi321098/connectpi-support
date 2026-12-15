@@ -1,0 +1,88 @@
+---
+title: "Using CP Shop: Discount Coupons & Basic Membership"
+summary: "Spend Connect Points (CP) in CP Shop to unlock Plus/Pro discount coupons or activate 1-month and 2-month Basic Membership passes."
+category: "cp-shop-and-rewards"
+product: "connectpi-web"
+order: 1
+featured: true
+tags: ["cp-shop", "coupons", "basic-plan", "connect-points", "discounts"]
+related: ["plans-memberships/plans-overview-and-checkout", "plans-memberships/upgrade-your-plan"]
+updated: "2026-12-15"
+published: true
+platform: ["web", "android"]
+faq:
+  - q: "Are CP Shop discount coupons refundable if I don't use them?"
+    a: "No. Once CP points are redeemed for a 15%*, 30%*, or 50%* discount coupon in CP Shop, the redemption is final and non-refundable—even if the code goes unused or expires."
+  - q: "Can I apply more than one coupon on a single checkout order?"
+    a: "No. Only 1 coupon can be applied per checkout order. Each CP Shop coupon is owner-locked to your account and valid for 1 use within 30 days*."
+  - q: "Why is Basic Membership purchase blocked for me in CP Shop?"
+    a: "You cannot buy Basic in CP Shop if you already hold an active Plus or Pro plan, if you have a pending checkout payment in progress, or if your active Basic plan still has 30 days* or more remaining."
+  - q: "Are CP-purchased Basic Membership passes eligible for refunds or Upgrades?"
+    a: "Yes. Basic passes purchased with CP can be upgraded anytime to Plus or Pro on /plans/upgrade. If you have not upgraded, you may also request a 7-day pro-rata remaining-days CP refund through support."
+---
+
+**CP Shop** (`/shop`) lets you spend your earned **Connect Points (CP)**—without ever touching your Pi wallet balance—to unlock **Basic Membership passes** or **Plus & Pro discount coupons**.
+
+<Screenshot
+  src="/images/help/shop/shop-basic-passes.jpg"
+  alt="CP Shop page showing Basic Plan 1 Month (1,200 CP) and Basic Plan 2 Months (2,200 CP) options"
+  caption="CP Shop lets eligible members activate 1-month or 2-month Basic Membership passes using CP only."
+  width={960}
+  height={620}
+/>
+
+## 1. Basic Membership passes (CP Only)
+
+Basic is unavailable for new Pi purchases on `/plans`, so **CP Shop** is the dedicated way to activate or extend Basic using Connect Points:
+
+| Pass Option | Duration | CP Cost |
+|---|---|---|
+| **Basic Plan — 1 Month** | **30 days*** | **1,200 CP*** |
+| **Basic Plan — 2 Months** | **60 days*** | **2,200 CP*** (save **200 CP***) |
+
+### Eligibility & anti-abuse rules
+
+- **No active Plus or Pro:** If you currently have an active **Plus** or **Pro** plan, Basic purchases in CP Shop are blocked until your Plus/Pro plan expires.
+- **Basic extensions open under 30 days*:** If you are already on **Basic**, you can only extend with CP once strictly fewer than **30 days*** remain. When **30 days*** or more remain, the purchase sheet displays your exact expiry date and the date/time your extend window opens.
+- **No pending checkout orders:** Finish or cancel any open Pi/Wallet checkout order before purchasing Basic with CP.
+- **Upgradeable anytime:** Once activated, your Basic time works identically to any Basic membership—you can upgrade to Plus or Pro anytime on `/plans/upgrade`.
+
+## 2. Membership discount coupons
+
+<Screenshot
+  src="/images/help/shop/shop-coupons.jpg"
+  alt="CP Shop Membership Discount Coupons showing 15% OFF (600 CP), 30% OFF (1,300 CP), and 50% OFF VIP (2,500 CP)"
+  caption="Redeem CP for private, single-use Plus and Pro discount coupons and view them anytime in My Coupons."
+  width={960}
+  height={460}
+/>
+
+| Coupon | Discount | CP Cost | Validity & Usage |
+|---|---|---|---|
+| **15% OFF Coupon** | **15% off*** Plus or Pro | **600 CP*** | **30 days*** • **1** use |
+| **30% OFF Coupon** | **30% off*** Plus or Pro | **1,300 CP*** | **30 days*** • **1** use |
+| **50% OFF VIP Coupon** | **50% off*** Plus or Pro | **2,500 CP*** | **30 days*** • **1** use |
+
+<Steps>
+  <Step title="Choose a pass or coupon in CP Shop">
+    Open `/shop` and tap **Buy** on a Basic pass or **Redeem** on a discount coupon. The bottom sheet loads your live CP balance and eligibility on demand.
+  </Step>
+  <Step title="Confirm using CP points only">
+    Review your **Current CP**, **Cost**, and **Remaining CP**, then confirm. Your Pi balance is never touched.
+  </Step>
+  <Step title="Copy or apply your coupon at Checkout">
+    Coupon codes are saved in **My Coupons** (at the top right of `/shop`) and automatically appear as one-tap chips on `/plans/checkout`. Limit **1** coupon per order.
+  </Step>
+</Steps>
+
+<Callout type="warning" title="Coupon Redemptions Are Final & Non-Refundable">
+  CP spent to unlock **15%***, **30%***, or **50%*** discount coupons cannot be refunded once the code is issued. Only **Basic Membership passes** bought with CP are eligible for a 7-day pro-rata remaining-days refund (unless upgraded).
+</Callout>
+
+## Notice on CP costs, discounts & limits
+
+<Callout type="note" title="December 15, 2026 Configuration Notice">
+  \* Values marked with an asterisk (`*`)—including Basic pass costs (`1,200 CP` / `2,200 CP`), durations (`30 days` / `60 days`), extend thresholds (`under 30 days`), coupon prices (`600 CP` / `1,300 CP` / `2,500 CP`), discount percentages (`15%` / `30%` / `50%`), and coupon validity (`30 days`)—reflect live Connect Pi configuration as of **December 15, 2026**. These values may increase, decrease, or change in future updates; always check `/shop` for live pricing.
+</Callout>
+
+<ContactCTA app="connectpi-web" />

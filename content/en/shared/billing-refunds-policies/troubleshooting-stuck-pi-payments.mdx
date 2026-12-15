@@ -1,0 +1,69 @@
+---
+title: "Troubleshooting Pending or Stuck Pi Payments"
+summary: "Resolve expired 10-minute Pi rate locks, incomplete Pi Browser payments, and open-payment blocks before upgrading or buying in CP Shop."
+category: "billing-refunds-policies"
+product: "shared"
+order: 2
+featured: false
+tags: ["pi-payment", "stuck-payment", "rate-lock", "open-payment", "troubleshooting", "txid"]
+related: ["billing-refunds-policies/refund-and-cancellation-guide", "bugs-feedback/how-to-report-a-bug"]
+updated: "2026-12-15"
+published: true
+platform: ["web", "android"]
+faq:
+  - q: "My Pi was deducted on the blockchain, but my plan is still inactive. What should I do?"
+    a: "First, reopen Connect Pi inside Pi Browser and sign in again so Connect Pi SDK recovery can finalize any incomplete payment. If your membership still does not activate, email contact@connectpi.in within 7 days* with your username, Order ID, Pi Payment ID, and transaction hash (txid)."
+  - q: "If I cancel or time out on an order, do I lose my CP Shop coupon or sale discount?"
+    a: "No. When an unapproved order expires after 10 minutes* or is cancelled, Connect Pi automatically releases your reserved CP Shop coupon and sale slot so you can use your coupon again."
+  - q: "Why does Upgrade or CP Shop say Finish your open payment first?"
+    a: "Connect Pi blocks plan Upgrades and CP Basic passes whenever a checkout order is still open (created, approved, or completing). This prevents a pending Pi payment from landing on a plan tier that has changed. Open the link in the banner to pay or cancel the order."
+  - q: "What happens if I switch to Connect Pi Wallet while a Pi payment is stuck?"
+    a: "Connect Pi Wallet payments use your 4-digit Wallet PIN inside a single transaction and do not wait on Pi Browser popups. Cancel any expired/unapproved order first, then choose Connect Pi Wallet on a fresh checkout."
+---
+
+When checking out on Connect Pi with **Pi Network**, orders pass through rate locking, Pi Browser approval, and blockchain completion. If your connection drops or a payment stalls, use the steps below to recover or clear it safely.
+
+## 1. Understand your order status
+
+| Status | What It Means | What to Do |
+|---|---|---|
+| **Expired** (`10-minute*` timer ended) | No Pi was charged; locked rate & claims were released | Tap **Start again** on `/plans/checkout` for a fresh lock |
+| **Created** (still within `10 minutes*`) | Order is waiting for payment | Tap **Pay** or **Cancel** on `/plans/checkout` |
+| **Approved / Completing** | Pi approval started and needs blockchain completion | Re-authenticate inside **Pi Browser** or contact support with `paymentId` & `txid` |
+| **Failed / Cancelled** | Payment aborted; coupon & sale slots released | Safe to start a fresh checkout or proceed to Upgrade / CP Shop |
+
+## 2. Step-by-step recovery
+
+<Steps>
+  <Step title="Reopen Connect Pi inside Pi Browser">
+    If you approved a payment in Pi Browser and the screen froze before completion, reopen `connectpi.in/plans/checkout` inside **Pi Browser** and sign in again. Connect Pi automatically checks for incomplete Pi SDK payments during authentication.
+  </Step>
+  <Step title="Clear Finish your open payment first blocks">
+    If `/plans/upgrade` or `/shop` shows an **open payment** notice, tap **Go to payment** to finish your pending checkout—or tap **Cancel the payment** to release your reserved coupon and clear the block immediately.
+  </Step>
+  <Step title="Start a fresh checkout if your 10-minute* lock ended">
+    If your timer hit `00:00`, nothing was deducted. Tap **Start again** to generate a new quote at the current Pi/USD rate.
+  </Step>
+</Steps>
+
+<Callout type="warning" title="Never Pay Twice Without Checking First">
+  If your Pi wallet balance already decreased on-chain, check **Billing history** (`/wallet`) or reopen `/plans/checkout` before creating a second payment. Duplicate charges or technical errors can be audited when reported within **7 calendar days***.
+</Callout>
+
+## 3. Contacting support for stuck approved payments
+
+If Pi was deducted on-chain and your membership did not activate automatically, email **contact@connectpi.in** (or visit `/contact`) with:
+
+- Your **Connect Pi username**
+- Your **Order ID** (shown on `/plans/checkout`)
+- Your **Pi Payment ID** (`identifier`) and blockchain **transaction hash (`txid`)**
+
+Our team can verify the payment directly against Pi Network servers and either complete your activation or release the order cleanly.
+
+## Notice on timers & windows
+
+<Callout type="note" title="December 15, 2026 Configuration Notice">
+  \* Values marked with an asterisk (`*`)—including the `10-minute` checkout rate-lock timer and `7-calendar-day` audit/refund window—reflect live Connect Pi settings as of **December 15, 2026**. These durations may change in future updates; always check `/plans/checkout` for the active timer.
+</Callout>
+
+<ContactCTA />

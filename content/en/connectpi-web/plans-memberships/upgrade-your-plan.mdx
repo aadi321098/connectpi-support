@@ -1,0 +1,90 @@
+---
+title: "How Plan Upgrades Work (Basic to Plus/Pro & Plus to Pro)"
+summary: "Convert remaining Basic or Plus time into a higher Connect Pi tier at zero cost using live conversion ratios minus a 3% upgrade fee."
+category: "plans-memberships"
+product: "connectpi-web"
+order: 2
+featured: true
+tags: ["upgrade", "basic", "plus", "pro", "conversion-ratio", "fee", "no-downgrade"]
+related: ["plans-memberships/plans-overview-and-checkout", "getting-started/create-your-profile"]
+updated: "2026-12-15"
+published: true
+platform: ["web", "android"]
+faq:
+  - q: "Do I need to pay any Pi or CP to upgrade my active plan?"
+    a: "No. Plan Upgrades require zero payment. Connect Pi converts 100% of your remaining time on Basic or Plus into the higher tier using the live conversion ratio minus the 3%* upgrade fee."
+  - q: "Can I undo an upgrade, downgrade later, or request a refund?"
+    a: "No. Upgrades are permanent and irreversible. Downgrades are not offered, and upgraded plans are strictly non-refundable once confirmed."
+  - q: "Why does the Upgrade screen say Finish your open payment first?"
+    a: "If you have an unfinished Pi or Wallet checkout order in progress (for example, an uncompleted Extend payment), you must complete or cancel it before upgrading so a pending payment cannot settle onto an older tier."
+  - q: "What happens if my remaining time converts to less than 1 day?"
+    a: "Upgrades require a minimum converted result of at least 1 day* (24 hours*). If your remaining time converts to under 1 day*, wait until you have more time or start a fresh Plus/Pro checkout after your current plan expires."
+---
+
+If you currently hold an active **Basic** or **Plus** membership, you can move up to a higher tier anytime on `/plans/upgrade` with **no payment needed**. Your remaining active days, hours, and minutes are converted automatically into the new tier.
+
+<Screenshot
+  src="/images/help/plans/upgrade-preview.jpg"
+  alt="Connect Pi Upgrade your plan screen showing Plus to Pro time conversion and 3% upgrade fee breakdown"
+  caption="The Upgrade screen shows your exact converted time in days, hours, and minutes before you confirm."
+  width={1020}
+  height={600}
+/>
+
+## Supported upgrade paths & conversion ratios
+
+Upgrades always move upward (**Basic → Plus**, **Basic → Pro**, or **Plus → Pro**). **Pro** is the highest tier, and downgrades (**Plus → Basic** or **Pro → Plus**) are never offered.
+
+| Upgrade Path | Base Ratio (Before Fee) | Upgrade Fee | Minimum Converted Time |
+|---|---|---|---|
+| **Basic → Plus** | **30** Basic days = **15** Plus days* (**50%***) | **3%*** | **1 day*** |
+| **Basic → Pro** | **30** Basic days = **7.5** Pro days* (**25%***) | **3%*** | **1 day*** |
+| **Plus → Pro** | **30** Plus days = **15** Pro days* (**50%***) | **3%*** | **1 day*** |
+
+Connect Pi calculates conversions in exact integer milliseconds (conversion ratio first, then minus the **3%*** upgrade fee) and rounds down to whole minutes—so you always see the exact **days, hours, and minutes** you will receive before confirming.
+
+### Worked conversion examples
+
+| Current Plan & Time Left | Target Tier | Final Time After **3%*** Fee |
+|---|---|---|
+| **Basic** (`30 days 0 hours 0 minutes`) | **Plus** | **14 days 13 hours 12 minutes*** |
+| **Basic** (`30 days 0 hours 0 minutes`) | **Pro** | **7 days 6 hours 36 minutes*** |
+| **Plus** (`30 days 0 hours 0 minutes`) | **Pro** | **14 days 13 hours 12 minutes*** |
+| **Basic** (`365 days 0 hours 0 minutes`) | **Plus** | **177 days 0 hours 36 minutes*** |
+| **Basic** (`365 days 0 hours 0 minutes`) | **Pro** | **88 days 12 hours 18 minutes*** |
+
+<Callout type="tip" title="No 210-Day Cap on Upgrades">
+  The **210-day*** paid-ahead limit only applies to **Extend** purchases. Even if your Basic or Plus balance converts to more than **210 days*** (for example, `400` or `450` Basic days converting into Plus), the full remaining balance converts without capping—you simply cannot Extend again until under **30 days*** remain.
+</Callout>
+
+## How to upgrade your plan
+
+<Steps>
+  <Step title="Open Upgrade from the Plans page">
+    Go to `/plans` and tap **Upgrade to Plus** or **Upgrade to Pro** on the higher-tier card to open `/plans/upgrade`.
+  </Step>
+  <Step title="Select your target plan and review the breakdown">
+    If you are on Basic, choose between **Plus** and **Pro**. Check your **Time on current plan**, **After conversion**, **Upgrade fee (3%\*)**, and final converted time.
+  </Step>
+  <Step title="Confirm the permanent upgrade">
+    Tap **Confirm upgrade to [Plan]**, review the confirmation warning sheet, and confirm. All remaining subscription periods (including any queued Plus extensions) convert together immediately, and your new tier limits unlock right away.
+  </Step>
+</Steps>
+
+## Blocked states & important rules
+
+<Callout type="warning" title="Permanent, Irreversible & Non-Refundable">
+  Once confirmed, **Plan Upgrades cannot be undone**, downgraded, or refunded. All remaining time on your previous tier is marked converted and replaced by your new active tier.
+</Callout>
+
+- **Open Payment in Progress (*"Finish your open payment first"*):** If you started a Pi or Connect Pi Wallet checkout order that has not finished or expired yet, Upgrade is blocked until you complete or cancel that order on `/plans/checkout`.
+- **Minimum 1-Day* Result:** If your remaining time converts to under **1 day*** (`24 hours*`), the Upgrade button is disabled to protect you from losing small fractions of time.
+- **No Active Plan or Already on Pro:** Only active **Basic** or **Plus** members see upgrade options. Free/expired accounts should choose Plus or Pro directly on `/plans`.
+
+## Notice on ratios, fees & limits
+
+<Callout type="note" title="December 15, 2026 Configuration Notice">
+  \* Values marked with an asterisk (`*`)—including conversion ratios (`50%` and `25%`), the `3%` upgrade fee, minimum converted duration (`1 day`), extend thresholds (`30 days`), and paid-ahead limits (`210 days`)—reflect live Connect Pi settings as of **December 15, 2026**. These settings may increase, decrease, or change in future updates. Always review the live calculation shown on `/plans/upgrade` before confirming.
+</Callout>
+
+<ContactCTA app="connectpi-web" />

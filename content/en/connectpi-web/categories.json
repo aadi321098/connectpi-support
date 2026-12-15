@@ -12,6 +12,27 @@
     "description": "Login troubleshooting, profile updates, and security.",
     "icon": "user",
     "order": 2
+  },
+  {
+    "slug": "plans-memberships",
+    "title": "Plans, Upgrades & Billing",
+    "description": "Compare Basic, Plus, and Pro tiers, checkout rate locks, Extend, and Upgrade rules.",
+    "icon": "credit-card",
+    "order": 3
+  },
+  {
+    "slug": "cp-shop-and-rewards",
+    "title": "CP Shop, Coupons & Rewards",
+    "description": "Spend Connect Points on Basic passes or discount coupons, earn daily streaks, and claim Creator Rewards.",
+    "icon": "shopping-bag",
+    "order": 4
+  },
+  {
+    "slug": "profile-card-and-studio",
+    "title": "Profile Card & CP Profile Studio",
+    "description": "Activate your 1 π Profile Card, customize public Link Pages, and track privacy-safe analytics.",
+    "icon": "layout",
+    "order": 5
   }
 ]
 

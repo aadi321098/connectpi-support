@@ -1,0 +1,81 @@
+---
+title: "How to Extend Your Plus or Pro Membership"
+summary: "Learn when the Extend 30 days option appears on Plus and Pro, how stacked dates work, and the 210-day paid-ahead limit."
+category: "plans-memberships"
+product: "connectpi-web"
+order: 3
+featured: false
+tags: ["extend", "renew", "plus", "pro", "210-days", "30-days"]
+related: ["plans-memberships/plans-overview-and-checkout", "plans-memberships/upgrade-your-plan"]
+updated: "2026-12-15"
+published: true
+platform: ["web", "android"]
+faq:
+  - q: "Why don't I see the Extend 30 days button on my active Plus or Pro card yet?"
+    a: "The Extend 30 days* button only unlocks when strictly fewer than 30 days* remain on your current Plus or Pro membership. If 30 days* or more remain, the card displays Extend appears under 30 days*."
+  - q: "Does extending early overwrite or waste my remaining days?"
+    a: "No. Your new 30-day* extension starts automatically from your current plan end date, so zero remaining time is lost."
+  - q: "What is the 210-day paid-ahead limit?"
+    a: "Connect Pi limits how far ahead you can stack Plus or Pro extensions to 210 days* (roughly 7 months*). If remaining days plus 30 days* would exceed 210 days*, Extend is paused until some time passes."
+  - q: "Why can't I extend Basic on the Plans page?"
+    a: "On /plans, Basic is marked Legacy with extensions disabled (Basic cannot be extended). Eligible members without Plus or Pro can extend Basic using Connect Points (CP) inside CP Shop (/shop) once under 30 days* remain."
+---
+
+When you have an active **Plus** or **Pro** membership and your renewal window opens, you can stack another **30 days*** onto your plan before it expires—without losing a single hour of remaining time.
+
+<Screenshot
+  src="/images/help/plans/plans-extend-button.jpg"
+  alt="Connect Pi Plans page showing Extend 30 days button on an active Plus card with 5 days left"
+  caption="When under 30 days remain on Plus or Pro, the Extend 30 days button appears directly on your current plan card."
+  width={960}
+  height={540}
+/>
+
+## When you can extend
+
+| Current Plan | Time Remaining | What `/plans` Shows |
+|---|---|---|
+| **Plus** or **Pro** | Under **30 days*** left | **Extend 30 days*** button (active) |
+| **Plus** or **Pro** | **30 days*** or more left | **Current plan** (`Extend appears under 30 days*`) |
+| **Plus** or **Pro** | Would exceed **210 days*** ahead | **Limit reached** (`You can pay up to 210 days* ahead`) |
+| **Basic** (Legacy) | Any duration | **Basic cannot be extended** on `/plans` (use `/shop` under **30 days*** left) |
+
+## How Extend checkout works
+
+<Screenshot
+  src="/images/help/plans/checkout-rate-lock.jpg"
+  alt="Connect Pi Checkout screen showing Extend Plus by 30 days summary, current end date, new end date, and days paid ahead"
+  caption="Extend checkout shows your current end date, new end date, and total days paid ahead out of 210 allowed."
+  width={1020}
+  height={620}
+/>
+
+<Steps>
+  <Step title="Check your remaining time on Plans">
+    Open `/plans`. When your active **Plus** or **Pro** plan has fewer than **30 days*** left, tap **Extend 30 days*** on your current plan card.
+  </Step>
+  <Step title="Verify your stacked dates on Checkout">
+    Checkout opens with an **Extend** summary card displaying your current end date (**ends now**), your new stacked end date (**After extending**), and how many days out of **210 days*** you will be paid ahead.
+  </Step>
+  <Step title="Apply a coupon (optional) and pay in Pi">
+    Checkout locks the live Pi/USD rate for **10 minutes***. You can apply **1** valid CP Shop discount coupon and complete payment using **Pi Network** or **Connect Pi Wallet**.
+  </Step>
+</Steps>
+
+<Callout type="tip" title="One Open Extend Order at a Time">
+  If you start an Extend checkout and go back without paying, opening Extend again reuses your existing open order until its **10-minute*** rate lock expires—preventing accidental duplicate orders.
+</Callout>
+
+## Rules & common blocks
+
+- **Different Plan Blocked (*"Use Upgrade"*):** You cannot extend into a different tier at checkout. To move from **Basic → Plus/Pro** or **Plus → Pro**, use `/plans/upgrade` instead. Downgrades are not offered.
+- **210-Day* Paid-Ahead Limit:** You cannot queue more than **210 days*** (~7 months*) ahead via Extend. Once your remaining time drops enough so `remaining + 30 days* <= 210 days*`, Extend becomes available again.
+- **Basic Extensions:** Basic cannot be extended with Pi on `/plans`. Members with active Basic and under **30 days*** remaining can use **CP Points** on `/shop` (unless they prefer upgrading to Plus or Pro).
+
+## Notice on durations, thresholds & limits
+
+<Callout type="note" title="December 15, 2026 Configuration Notice">
+  \* Values marked with an asterisk (`*`)—including the extension duration (`30 days`), extend threshold (`under 30 days`), maximum paid-ahead cap (`210 days`), promotional discounts, and rate-lock timer (`10 minutes`)—reflect live Connect Pi configuration as of **December 15, 2026**. These values may increase, decrease, or change in the future; always verify the live `/plans` and `/plans/checkout` screens.
+</Callout>
+
+<ContactCTA app="connectpi-web" />

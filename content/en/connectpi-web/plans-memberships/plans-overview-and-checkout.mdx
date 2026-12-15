@@ -1,0 +1,94 @@
+---
+title: "Connect Pi Membership Plans (Basic, Plus & Pro) & Checkout"
+summary: "Compare Free, Basic, Plus, and Pro plan features, USD-to-Pi checkout rate locking, and payment methods on Connect Pi."
+category: "plans-memberships"
+product: "connectpi-web"
+order: 1
+featured: true
+tags: ["plans", "basic", "plus", "pro", "checkout", "pi-rate-lock", "wallet"]
+related: ["getting-started/create-your-profile", "account/cant-login"]
+updated: "2026-12-15"
+published: true
+platform: ["web", "android"]
+faq:
+  - q: "How does the 10-minute Pi rate lock at checkout work?"
+    a: "Plan prices for Plus and Pro are anchored in USD ($0.50/month* and $1.00/month* before sales or coupons). When you open /plans/checkout, the server converts your USD total at the live Pi/USD rate and locks that exact Pi amount for 10 minutes*, protecting you from price swings while you pay."
+  - q: "Why does the Basic card say Not available on the Plans page?"
+    a: "On /plans, Basic is marked Legacy so existing Basic members retain their benefits until their end date without buying new Basic subscriptions in Pi. If you do not have an active Plus or Pro plan, you can still activate Basic using Connect Points (CP) inside CP Shop (/shop)."
+  - q: "What happens if the live Pi price moves while I am checking out?"
+    a: "Your locked Pi amount remains guaranteed until the 10-minute* timer expires. If the rate moves significantly, Checkout also lets you choose between paying your locked amount or switching to a refreshed order at the new live rate."
+  - q: "Can I pay using my Connect Pi Wallet instead of Pi Browser confirmation?"
+    a: "Yes. At /plans/checkout, you can switch the payment method to Connect Pi Wallet and confirm the exact locked amount using your 4-digit Wallet PIN — no external Pi Browser popup required."
+---
+
+Connect Pi offers four membership levels: **Free**, **Basic**, **Plus**, and **Pro**. Whether you want higher Creator Rewards, longer posts, an ad-free feed, or full access to **CP Profile Studio**, this guide explains what each tier includes and how checkout works.
+
+<Screenshot
+  src="/images/help/plans/plans-cards.jpg"
+  alt="Connect Pi Membership plans screen showing Basic (Legacy), Plus, and Pro cards"
+  caption="Overview of Basic, Plus, and Pro plans on /plans (live pricing and promotional discounts shown at checkout)."
+  width={1020}
+  height={580}
+/>
+
+## Plan comparison (Free vs Basic vs Plus vs Pro)
+
+| Feature | Free | Basic | Plus | Pro |
+|---|---|---|---|---|
+| **Base Pricing** | Free | Legacy / **1,200 CP*** (1M) or **2,200 CP*** (2M) in CP Shop | **$0.50 / month*** (converted to Pi) | **$1.00 / month*** (converted to Pi) |
+| **Creator Rewards** | — | **0.05 π*** per 1,000 unique views | **0.1 π*** per 1,000 unique views | **0.1 π*** per 1,000 unique views |
+| **Post Character Limit** | **350** chars* | **750** chars* | **1,000** chars* | **1,200** chars* |
+| **Media Sharing** | Standard (**1** file*) | Standard (**3** files*) | Standard (**3** files*) | Extended (**5** files*) |
+| **Verified Badge** | — | Included | Included | Included |
+| **Post Translation** | — | Included | Included | Included |
+| **Comment Translation** | — | — | Included | Included |
+| **Post Boosts** | — | — | Monthly allowance* | Higher monthly allowance* |
+| **CP Profile Studio** | — | Limited (**1** template*) | **3** templates* | **All 7+ templates*** |
+| **Advertising** | Web & App ads | Web & App ads | **No Web ads** (App shows ads) | **No ads on Web or App** |
+
+## Where to get each plan
+
+- **Plus & Pro (`/plans`):** Available directly for monthly USD-anchored Pi checkout (payable via **Pi Network** or **Connect Pi Wallet**). Active Plus and Pro members with fewer than **30 days*** left can also extend by **30 days*** from `/plans`.
+- **Basic (`/shop` — CP Shop):** Basic is closed to Pi purchases on `/plans`, but eligible members without an active Plus or Pro plan can activate **1-Month (30 days\*)** or **2-Month (60 days\*)** Basic passes using **Connect Points (CP)** on `/shop`.
+- **Tier Upgrades (`/plans/upgrade`):** Active Basic or Plus members can convert remaining time into a higher tier without paying again.
+
+<Callout type="tip" title="Activate Your Profile Card for CP Profile Studio">
+  To use **CP Profile Studio** (`/@username` Link Pages and custom blocks), your account needs an active **Profile Card** (one-time **1 π*** activation). If you select Pro without an active Profile Card, Connect Pi prompts you with an optional quick activation step before checkout.
+</Callout>
+
+## How Plus & Pro checkout works
+
+<Screenshot
+  src="/images/help/plans/checkout-rate-lock.jpg"
+  alt="Connect Pi Checkout screen showing locked Pi amount, 10-minute timer, and payment options"
+  caption="Checkout locks your converted Pi total for 10 minutes and supports both Pi Network and Connect Pi Wallet."
+  width={1020}
+  height={620}
+/>
+
+<Steps>
+  <Step title="Pick Plus or Pro on the Plans page">
+    Open `/plans` and tap **Choose Plus** or **Choose Pro** (or **Extend 30 days*** if extending a current plan under 30 days*).
+  </Step>
+  <Step title="Automatic USD-to-Pi rate lock (10 minutes*)">
+    Checkout automatically creates an order, applies any active promotional sale slots (such as a **20%*** seasonal sale), and locks the exact Pi/USD conversion rate for **10 minutes***.
+  </Step>
+  <Step title="Apply a CP Shop discount coupon (optional)">
+    Enter a private coupon code—or tap one of your redeemed **CP Shop** coupons (**15%***, **30%***, or **50%*** off)—to recalculate your locked Pi total before paying. Limit **1** coupon per order.
+  </Step>
+  <Step title="Pay with Pi Network or Connect Pi Wallet">
+    Choose **Pi Network** to confirm inside Pi Browser, or switch to **Connect Pi Wallet** to complete the purchase immediately using your **4-digit Wallet PIN**. Your membership benefits activate as soon as confirmation completes.
+  </Step>
+</Steps>
+
+<Callout type="warning" title="One Open Order at a Time & Lock Expiry">
+  If your **10-minute*** lock expires before payment finishes, nothing is charged and any reserved coupon or sale slot is automatically released so you can start a fresh checkout. While a payment is pending, finish or cancel it before starting a Plan Upgrade.
+</Callout>
+
+## Notice on plan prices, rewards & limits
+
+<Callout type="note" title="December 15, 2026 Configuration Notice">
+  \* Values marked with an asterisk (`*`)—including Creator Reward payouts (`0.05 π` / `0.1 π` per 1,000 views), post character and media limits (`350` / `750` / `1,000` / `1,200`), subscription USD pricing (`$0.50` / `$1.00`), promotional discounts, CP Shop costs (`1,200 CP` / `2,200 CP`), Profile Card fee (`1 π`), template counts, and rate-lock windows (`10 minutes`)—reflect live Connect Pi settings as of **December 15, 2026**. These figures may increase, decrease, or change in future updates. Always check the live `/plans` and `/shop` screens for current pricing and limits.
+</Callout>
+
+<ContactCTA app="connectpi-web" />
