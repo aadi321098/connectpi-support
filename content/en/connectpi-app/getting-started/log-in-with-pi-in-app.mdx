@@ -1,0 +1,134 @@
+---
+title: "How to log in or sign up with Pi inside the app"
+summary: "Use Continue with Pi and Sign in inside Connect Pi to log in or create your account with Pi, add an optional referral code, approve the sign-in, and fix common problems."
+category: "getting-started"
+order: 40
+featured: true
+tags: ["pi", "login", "sign-up", "pi-oauth", "referral"]
+related: ["getting-started/log-in-with-pi-browser", "getting-started/log-in-with-username-password", "account/set-up-and-use-passkey"]
+updated: "2026-12-21"
+published: true
+platform: ["android"]
+faq:
+  - q: "I am new to Connect Pi. Do I need to create an account first?"
+    a: "No. Tap Continue with Pi, choose Sign in inside Connect Pi, and approve with Pi. Connect Pi works out by itself whether you are new or returning: new users get an account created automatically, and existing users are logged straight in."
+  - q: "What is the difference between Sign in inside Connect Pi and Open in Pi Browser?"
+    a: "Both open the same Connect Pi account. Sign in inside Connect Pi starts the Pi sign-in from inside the app and is the quickest choice for most people. Open in Pi Browser is the second method, for when the first option does not work. Pi may still ask you to approve the sign-in in Pi Browser."
+  - q: "Do I need a referral code to continue with Pi?"
+    a: "No, it is optional and only for new users. If you arrived through an invite link, the code may already be filled in for you. If you already have an account, or nobody invited you, leave it blank."
+  - q: "What does Connect Pi receive from my Pi account?"
+    a: "The Pi approval screen lists it before you tap Allow: it confirms your identity and shows your Pi username and wallet address. It also says Pi never shares your password. Check the username on that screen before you approve."
+  - q: "Will Connect Pi ask for my 24-word Pi passphrase?"
+    a: "Never. You only approve the sign-in through Pi itself. Never type your Pi passphrase into Connect Pi or share it with anyone, even if they claim to be from the Connect Pi team."
+  - q: "I approved with the wrong Pi account. What should I do?"
+    a: "Log out of Connect Pi, then start again with Continue with Pi and approve with the correct Pi account. Before tapping Allow, always check the username shown on the Pi approval screen."
+---
+
+If you use Pi, you can get into Connect Pi without typing a username or password. Tap **Continue with Pi**, choose **Sign in inside Connect Pi**, approve the sign-in with Pi, and you are in. This is the quickest Pi method for most people, and it works the same whether you already have a Connect Pi account or are joining for the first time.
+
+<Callout type="note" title="New or returning? Pi sign-in handles both">
+You do not need to choose between logging in and signing up. Connect Pi checks for you: if you already have an account, you are logged in; if you are new, your account is created automatically as part of signing in. There is no separate sign-up form to fill in.
+</Callout>
+
+## Watch the full flow on video
+
+Prefer to watch? This short video shows every step — Continue with Pi, approving in Pi Browser, returning to the app with Recent apps, waiting a few seconds, and setting up a passkey for easy fingerprint login next time. The written steps below explain the same flow in detail.
+
+<VideoEmbed
+  youtubeId="VCPw02xT5ik"
+  title="How to log in to Connect Pi with your Pi account and set up a passkey"
+  caption="Log in with Pi inside the app, then set up a passkey so next time you can log in with just your fingerprint."
+/>
+
+## Before you start
+
+- Keep your **Pi account** ready. You will approve the sign-in through Pi, so make sure you can open Pi on this phone.
+- Make sure your phone has a working internet connection. The app needs internet to talk to Pi and to complete your sign-in.
+- If a friend invited you and you are **new**, keep their referral code or username ready. It is optional — you can join without one.
+- Decide about **Remember this device** before you continue: leave it ticked on your own phone for one-tap sign-in next time, and untick it on a shared or borrowed phone.
+
+## Sign in inside Connect Pi step by step
+
+The numbers in the screenshot below match the steps. The left screen is the log-in screen; the right screen is what opens when you tap **Continue with Pi**.
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/pi-in-app-options.svg"
+  alt="Connect Pi log-in screen and Continue with Pi options screen side by side with numbered markers: Continue with Pi button, Sign in inside Connect Pi option, optional referral code field, and Remember this device checkbox"
+  caption="1: Continue with Pi. 2: Sign in inside Connect Pi — the first option. 3: Referral code (optional). 4: Remember this device."
+  width={1000}
+  height={1000}
+/>
+
+<Steps>
+  <Step title="1. Tap Continue with Pi">
+    Open the Connect Pi app. On the **Log in** screen, tap **Continue with Pi** (marker **1**). The **Continue with Pi** screen opens. At the top it says: "Pick how to sign in. Both open the same Connect Pi account."
+  </Step>
+  <Step title="2. Add a referral code if you are new and have one">
+    Below the two options you will see **Referral code (optional)** (marker **3**), with a field that says **Inviter's Username or Code (Optional)**. It is only for new users who were invited by a friend. Tap the small **(i)** icon next to it and you will see: "Only for new users. Leave this blank if you already have an account or do not have an invite code." If you opened Connect Pi from someone's invite link, the code may already be filled in for you, marked **Auto-detected from your invite link** — just leave it as it is. If you do not want to use the code shown, tap the **×** to clear it before continuing. If nobody invited you, leave the field completely blank — an empty referral field never blocks sign-in.
+  </Step>
+  <Step title="3. Decide on Remember this device">
+    **Remember this device** (marker **4**) is already ticked, with a small **(i)** icon next to it. Leave it ticked if this is your own phone and you want one-tap sign-in next time. Tap the **(i)** icon and you will see: "One tap sign in for up to 90 days. Remove it any time in Settings." Untick it on a shared or borrowed phone, because anyone holding your unlocked phone could tap to sign in as you. Set this choice now, before you continue — the app remembers it even if Pi asks you to approve in Pi Browser.
+  </Step>
+  <Step title="4. Tap Sign in inside Connect Pi">
+    Tap the first option, **Sign in inside Connect Pi** (marker **2**). Under it, the app says: "Opens Pi sign-in in this app. Quickest for most people." The Pi sign-in now starts from inside Connect Pi — you do not need to type a username, email, or password.
+  </Step>
+  <Step title="5. Wait while Pi prepares your sign-in">
+    A **Sign in with Pi** screen opens and shows **Preparing your sign-in...** Give it a few seconds and do not tap back. Pi may then show **Continue in the Pi Browser to approve the sign-in** with an **Open Pi Browser** button (marker **1** in the next screenshot). That is normal: tap **Open Pi Browser** so Pi can confirm it is really you.
+  </Step>
+  <Step title="6. Check the Pi approval screen, then tap Allow">
+    Pi shows **Sign in to Connect Pi** and lists what Connect Pi will receive from your Pi account: **Authenticate** (confirm your Pi identity), your **Username**, and your **Wallet address**. It also says: "Connect Pi only receives what you allow above. Pi never shares your password." Read the username carefully and make sure it is your Pi account. Then tap **Allow** (marker **2** in the next screenshot). If it is not your account, tap **Decline** instead and start again with the correct Pi account.
+  </Step>
+  <Step title="7. Come back to Connect Pi">
+    After you allow, Pi shows **Signed in to Connect Pi** — "Return to your browser to continue." Tap **Close** (marker **3**) if the screen asks, and return to the Connect Pi app. You may briefly see **Approve the sign-in on your phone...**, **Signing you in...**, or **Verifying Pi Account...** while the app finishes. Keep the app open and wait — do not start the sign-in again.
+  </Step>
+  <Step title="8. You are in">
+    Connect Pi opens your home feed, with a **Welcome to Connect Pi!** message. If this was your first time, your new account has just been created for you. If you already had an account, you are back in it with everything as you left it.
+  </Step>
+</Steps>
+
+The four screens below show the approval part of the flow, in order.
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/pi-in-app-approve.svg"
+  alt="Four screens in order with numbered markers: Sign in with Pi asking to continue in Pi Browser with Open Pi Browser button, Sign in to Connect Pi approval screen with Allow button, Signed in to Connect Pi with Close button, and Log in faster with a passkey screen with Set up passkey button"
+  caption="1: Open Pi Browser to approve. 2: Check your Pi username, then tap Allow. 3: Signed in — tap Close and return to Connect Pi. 4: Set up passkey when the app offers it."
+  width={900}
+  height={1770}
+/>
+
+<Callout type="tip" title="Set up a passkey after you sign in — do not skip it">
+A few seconds after a successful Pi sign-in, the app shows **Log in faster with a passkey** (marker **4** above). Tap **Set up passkey** and finish the setup. Next time you can log in with your fingerprint or screen lock — no password and no waiting for Pi Browser — and on a new phone the passkey can come along with your Google account, so it helps you on any device. Pi and password login keep working as a backup. The full process is explained in [How to set up a passkey](/connectpi-app/account/set-up-and-use-passkey).
+</Callout>
+
+## What Remember this device does with Pi
+
+Just like password log-in, ticking **Remember this device** saves your login on this phone so next time you can sign in with one tap instead of going through Pi again.
+
+- **It lasts up to 90 days, and renews as you use it.** Each one-tap sign-in starts the 90 days over, so regular use keeps it working.
+- **Your choice carries over.** If you tick it here and Pi sends you to Pi Browser to approve, the app still remembers your choice when you come back.
+- **You can remove it any time in Settings.** See [How to use saved login (one-tap login) and saved accounts](/connectpi-app/account/saved-login-remember-me) for how saved accounts work.
+- **Only use it on your own phone.** Anyone holding your unlocked phone could tap to sign in as you.
+- **If it expires**, the app shows **Saved login expired** and asks you to continue with Pi once to get back in. Your account is untouched — one fresh Pi sign-in starts the saved login again.
+
+## If something goes wrong
+
+- **You tapped Decline, or closed the Pi screen.** Nothing is harmed and no account is created or changed. Go back to the log-in screen, tap **Continue with Pi** again, and approve this time. Make sure you tap **Allow** on the **Sign in to Connect Pi** screen.
+- **The sign-in screen is stuck on Preparing, Signing you in, or Verifying.** Wait a little first — Pi approval can take some seconds, especially on a slow connection. Check your internet, keep the app open, and do not tap back and forth. If it stays stuck for a few minutes, close the sign-in screen, reopen Connect Pi, and try **Continue with Pi** once more. If it keeps failing, use the second method instead: [How to log in or sign up with Pi Browser](/connectpi-app/getting-started/log-in-with-pi-browser).
+- **Pi Browser does not open when you tap Open Pi Browser.** At the bottom of the Pi sign-in screen you will see "Having trouble with in-app sign-in?" with an **Open Pi Browser Link (aditya.pinet.com)** option — tap that. If Pi Browser still will not open, follow the manual link steps in [How to log in or sign up with Pi Browser](/connectpi-app/getting-started/log-in-with-pi-browser).
+- **The approval screen shows the wrong Pi username.** Do not tap **Allow**. Tap **Decline**, switch to the correct Pi account in Pi / Pi Browser, then start again from **Continue with Pi**. Approving with a different Pi account signs you into that account's Connect Pi profile, not yours.
+- **Your referral code was wrong or not accepted.** Do not worry: an invalid referral code is safely ignored and never blocks sign-in. If you are new and the code matters to you, clear the field with the **×**, type the correct inviter username or code, and continue again before you approve with Pi.
+- **You came back to the app but you are still on the log-in screen.** The approval may not have finished. Tap **Continue with Pi** once more and complete every step, including **Allow** and returning to the app. If you already approved and saw **Signed in to Connect Pi**, give the app a few seconds on the **Verifying Pi Account...** screen instead of restarting.
+
+<Callout type="warning" title="Protect your Pi account">
+Connect Pi will only ever ask you to approve a sign-in through Pi itself. Never type your 24-word Pi passphrase into Connect Pi or share it with anyone — no one from Connect Pi will ever ask for it.
+</Callout>
+
+## Still having trouble logging in? Try another method
+
+Signing in inside the app is only one way into Connect Pi. If it keeps failing, one of these may work for you right away:
+
+- [How to log in or sign up with Pi Browser](/connectpi-app/getting-started/log-in-with-pi-browser) — the second Pi method: open the Pi Browser link and come back signed in.
+- [How to log in with username and password](/connectpi-app/getting-started/log-in-with-username-password) — if your account also has a password.
+- [How to log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey) — if you set up a passkey earlier, sign in with your fingerprint, face, or screen lock.
+
+<ContactCTA app="connectpi-app" />

@@ -1,0 +1,190 @@
+---
+title: "How to manage devices and saved logins"
+summary: "See where your account is logged in, log out other phones, remove saved logins, end older logins, and sign out everywhere from Settings."
+category: "account"
+order: 40
+featured: false
+tags: ["devices", "saved-login", "settings", "log-out", "security", "android"]
+related: ["account/manage-passkeys", "account/saved-login-remember-me", "account/log-out-and-remove-device"]
+updated: "2026-12-21"
+published: true
+platform: ["android"]
+faq:
+  - q: "What is the difference between Log out and Remove saved login?"
+    a: "Log out signs that phone or browser out of your account. Remove saved login takes away that device's one-tap saved login — and removing a saved login also logs that device out, as the app tells you on the Devices and saved logins screen."
+  - q: "How do I know which entry is the phone I am holding?"
+    a: "It is labelled This phone, has a highlighted border, and carries a green THIS DEVICE badge. It also shows whether saved login is on for it. Check for that badge before you tap anything."
+  - q: "Does Log out from all devices delete my passkeys?"
+    a: "No. Logging out, even from all devices, does not delete passkeys. A passkey is only removed when you remove it yourself in Settings, under Passkeys."
+  - q: "What is an Older login?"
+    a: "An entry labelled Older login is an earlier login on your account, from before the current device list. You can end it with Log out, and a confirmation alert appears first, just like for a phone."
+  - q: "What should I do if my phone is lost or stolen?"
+    a: "On another phone where you are logged in, open Settings, then Devices and saved logins, and log the lost phone out and remove its saved login. Then open Settings, then Passkeys, and remove that phone's passkey too."
+  - q: "I see a device I do not recognise. What should I do?"
+    a: "Log it out and remove its saved login straight away, then use Log out from all devices if you are unsure, log back in on your own phone, and check your passkeys in Settings. Never share your Pi passphrase with anyone — Connect Pi will never ask for it."
+---
+
+Your account can be logged in on more than one phone or browser. This guide shows you how to see those devices, log out a phone you no longer use, remove a saved login, end an older login, and sign out everywhere at once.
+
+You do all of this in **Settings**, under **Account & Security**. You can also find it by using **Search settings** at the top of Settings.
+
+## Open Devices and saved logins
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/settings-account-security.svg"
+  alt="Settings and Account screens side by side with numbered markers on Account and Security, Devices and saved logins, and Passkeys"
+  caption="Getting there. 1: In Settings, tap Account & Security. 2: On the Account screen, tap Devices and saved logins. 3: Passkeys sits just below it — see the separate passkeys guide."
+  width={1000}
+  height={746}
+/>
+
+<Steps>
+  <Step title="1. Open Settings">
+    Open the Connect Pi app and go to **Settings**.
+  </Step>
+  <Step title="2. Open Account & Security">
+    Tap **Account & Security** (marker **1**) — *"Profile info, login sessions, password, blocked & delete"*. You can also type in **Search settings** to find it.
+  </Step>
+  <Step title="3. Tap Devices and saved logins">
+    On the **Account** screen, tap **Devices and saved logins** (marker **2**) — *"Phones, browsers & one-tap saved logins"*. The screen that opens is titled **Devices and saved logins** and explains itself: *"Phones and browsers where you are logged in, or where a saved login can sign you in with one tap."*
+  </Step>
+  <Step title="4. Find the phone you are using now">
+    The phone in your hand is shown as **This phone**, with a highlighted border and a green **THIS DEVICE** badge. It also shows the phone model, when it was last used, and whether saved login is on. Check for this badge before you tap anything, so you do not log out the wrong phone by mistake.
+  </Step>
+</Steps>
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/devices-and-saved-logins.svg"
+  alt="Devices and saved logins screen with numbered markers on This phone with THIS DEVICE and Saved login on badges, Remove saved login, a Pi Browser entry with Log out, and Log out from all devices"
+  caption="Devices and saved logins. 1: This phone, with the THIS DEVICE badge and Saved login on. 2: Remove saved login takes away one-tap login here. 3: Log out another entry, such as Pi Browser. 4: Log out from all devices."
+  width={750}
+  height={1100}
+/>
+
+Each entry tells you three things: what the device is, when it was last used, and its saved-login state — **Saved login on** or **No saved login**. A browser entry, such as **Pi Browser**, can appear here too, with its own **Log out** button.
+
+## Log out another phone or browser
+
+Use this when a device should no longer be signed in to your account — for example, an old phone you have sold, given away, or stopped using, or a browser session you no longer need.
+
+<Steps>
+  <Step title="1. Open Devices and saved logins">
+    Go to **Settings**, then **Account & Security**, then **Devices and saved logins**.
+  </Step>
+  <Step title="2. Find the device">
+    Look through the list and find the phone or browser you want to sign out. Make sure it is not the one marked **This phone** with the **THIS DEVICE** badge, unless you really want to sign out the phone you are holding.
+  </Step>
+  <Step title="3. Tap Log out">
+    Tap **Log out** on that entry (marker **3** in the screenshot shows this on a **Pi Browser** entry).
+  </Step>
+  <Step title="4. Check the confirmation alert">
+    A confirmation alert appears. Read it carefully and only confirm if it is the device you meant to log out. If it is not, cancel and choose again.
+  </Step>
+</Steps>
+
+## Remove a saved login
+
+A [saved login](/connectpi-app/account/saved-login-remember-me) is the one-tap way back into your account on a phone. Removing it takes that shortcut away from that device.
+
+<Steps>
+  <Step title="1. Open Devices and saved logins">
+    Go to **Settings**, then **Account & Security**, then **Devices and saved logins**.
+  </Step>
+  <Step title="2. Find the device">
+    Find the phone whose saved login you want to remove. Entries with **Saved login on** are the ones that have a saved login to remove.
+  </Step>
+  <Step title="3. Tap Remove saved login">
+    Tap **Remove saved login** on that entry (marker **2**).
+  </Step>
+</Steps>
+
+<Callout type="note" title="Log out or Remove saved login?">
+These do two different things. **Log out** signs that device out of your account. **Remove saved login** takes away that device's one-tap saved login — and, as the app notes at the bottom of this screen, *"Removing a saved login also logs that device out. A saved login stops working after 90 days without use."* If a phone is lost, stolen, or no longer yours, do both — and also remove its passkey, as shown in [How to manage passkeys in Settings](/connectpi-app/account/manage-passkeys).
+</Callout>
+
+## Older logins
+
+You may also see entries labelled **Older login**, with **No saved login** beside them. These are earlier logins on your account, from before the current device list. If an older login is the phone you are using now, it also shows the green **THIS DEVICE** badge.
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/devices-older-login.svg"
+  alt="Older login entry with numbered markers on the Older login card with its Log out button and the note about removing a saved login"
+  caption="An Older login entry (illustration). 1: The Older login card — tap Log out to end it. 2: The note: removing a saved login also logs that device out, and a saved login stops working after 90 days without use."
+  width={780}
+  height={510}
+/>
+
+<Steps>
+  <Step title="1. Open Devices and saved logins">
+    Go to **Settings**, then **Account & Security**, then **Devices and saved logins**.
+  </Step>
+  <Step title="2. Find the Older login">
+    Scroll to the entry labelled **Older login** that you want to end (marker **1**). Check it does not carry the **THIS DEVICE** badge, unless you mean to end your current login.
+  </Step>
+  <Step title="3. Tap Log out">
+    Tap **Log out** on that entry.
+  </Step>
+  <Step title="4. Check the confirmation alert">
+    A confirmation alert appears, just like it does for a phone. Read it and only confirm if you are sure.
+  </Step>
+</Steps>
+
+## Log out from all devices
+
+Use this when you want to sign your account out everywhere at once — for example, if you are not sure which phones are still logged in.
+
+<Steps>
+  <Step title="1. Open Devices and saved logins">
+    Go to **Settings**, then **Account & Security**, then **Devices and saved logins**.
+  </Step>
+  <Step title="2. Tap Log out from all devices">
+    Tap **Log out from all devices** under the device list (marker **4** in the main screenshot).
+  </Step>
+  <Step title="3. Log in again where you need to">
+    Every device is signed out, including the phone you are using now, and the saved login is removed on every device too. You will need to log in again on each phone you still use — with your [password](/connectpi-app/getting-started/log-in-with-username-password), [with Pi](/connectpi-app/getting-started/log-in-with-pi-in-app), or [with your passkey](/connectpi-app/getting-started/log-in-with-passkey) — and keep **Remember this device** on if you want one-tap saved login back.
+  </Step>
+</Steps>
+
+<Callout type="note" title="Passkeys are not deleted">
+**Log out from all devices** does not delete your passkeys. Neither does a normal log out, or resetting your password. A passkey is only removed when you remove it yourself in **Settings**, under **Passkeys**. See [How to log out, log out everywhere, or remove your account from this device](/connectpi-app/account/log-out-and-remove-device) and [How to manage passkeys in Settings](/connectpi-app/account/manage-passkeys).
+</Callout>
+
+## If your phone is lost or stolen
+
+Act as soon as you can, using another phone where you are already logged in to your account. You need to do two things: deal with the phone here in **Devices and saved logins**, and remove its passkey in **Passkeys**. Logging the phone out does not remove its passkey, so do not skip the second part.
+
+<Steps>
+  <Step title="1. Open Devices and saved logins on another phone">
+    On a phone you still have, go to **Settings**, then **Account & Security**, then **Devices and saved logins**.
+  </Step>
+  <Step title="2. Log out the lost phone">
+    Find the lost or stolen phone in the list and tap **Log out**. Check the confirmation alert, then confirm.
+  </Step>
+  <Step title="3. Remove its saved login">
+    On the same phone entry, tap **Remove saved login** so its one-tap saved login cannot be used. If you cannot tell which entry is the lost phone, use **Log out from all devices** instead.
+  </Step>
+  <Step title="4. Remove the lost phone's passkey">
+    Go back to **Settings**, then **Account & Security**, then **Passkeys**, and remove the passkey that belonged to the lost phone. Full steps: [How to manage passkeys in Settings](/connectpi-app/account/manage-passkeys).
+  </Step>
+</Steps>
+
+<Callout type="warning" title="Keep your account safe">
+Never share your Pi passphrase with anyone. Connect Pi will never ask for your passphrase. If someone asks for it, do not give it to them.
+</Callout>
+
+## Problems and what to do
+
+- **I logged out the wrong phone.** Log back in on that phone with your password, Pi, or passkey. If its saved login was removed too, keep **Remember this device** on to save it again.
+- **A device I do not recognise is listed.** Log it out and remove its saved login immediately. If you are unsure about other entries, use **Log out from all devices**, log back in on your own phone, and review your passkeys.
+- **The list does not show a phone I expect.** It may appear as an **Older login**, or its saved login may have expired after 90 days without use. Logging in again on that phone, with **Remember this device** on, adds it back.
+- **I removed a saved login and that phone was logged out too.** That is expected — the app warns that removing a saved login also logs that device out. Log in again on that phone if you still use it.
+
+## Still having trouble? Try another method
+
+- [How saved login works](/connectpi-app/account/saved-login-remember-me)
+- [How to manage passkeys in Settings](/connectpi-app/account/manage-passkeys)
+- [How to log out or remove your account from this device](/connectpi-app/account/log-out-and-remove-device)
+- [Log in with username and password](/connectpi-app/getting-started/log-in-with-username-password)
+- [Log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey)
+
+<ContactCTA app="connectpi-app" />

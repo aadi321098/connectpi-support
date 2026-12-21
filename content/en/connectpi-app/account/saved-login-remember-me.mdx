@@ -1,0 +1,207 @@
+---
+title: "How to use saved login (one-tap login) and saved accounts"
+summary: "Use one-tap saved login for up to 90 days, switch or remove saved accounts, and know exactly what to do when a saved login expires."
+category: "account"
+order: 20
+featured: false
+tags: ["saved-login", "remember-me", "one-tap-login", "saved-accounts", "android"]
+related: ["account/set-up-and-use-passkey", "account/log-out-and-remove-device", "account/manage-devices"]
+updated: "2026-12-21"
+published: true
+platform: ["android"]
+faq:
+  - q: "How long does a saved login last?"
+    a: "Up to 90 days. Each time you use it, the 90 days starts again, so regular use keeps it going. If a saved login is not used for 90 days, it stops working and you log in once the regular way."
+  - q: "Does logging out remove my saved login?"
+    a: "No. A normal Log out keeps your saved account and saved login on the phone, so you can tap Continue as your name next time. Log out from all devices removes saved logins everywhere."
+  - q: "What happens to my saved login if I set up a passkey?"
+    a: "Setting up a passkey on a phone replaces the saved login on that phone. Future one-tap logins on that phone use the passkey instead, so you confirm with your fingerprint or screen lock."
+  - q: "Why am I being asked for my password or Pi again?"
+    a: "Your saved login has expired. Enter your password once, or continue with Pi once, to get back in. Keep Remember this device on and your saved login is fresh again for up to 90 days."
+  - q: "Can more than one account be saved on the same phone?"
+    a: "Yes. When more than one account is saved, Connect Pi shows Choose an account, and each account has a small Passkey or Saved login label showing how it will log in."
+  - q: "Is saved login as secure as a passkey?"
+    a: "Saved login is one tap with no fingerprint check, so anyone holding your unlocked phone could tap in as you. A passkey asks for your fingerprint or screen lock every time, which is why we recommend setting one up."
+---
+
+Saved login is Connect Pi's one-tap login. When it is saved on your phone, you can get back into your account with one tap instead of typing your password or going through Pi every time. This guide explains how it works, how to switch or remove saved accounts, and what to do when it expires.
+
+## How saved login works
+
+- **It lasts up to 90 days.** Each time you use your saved login, the 90 days starts again, so if you use the app regularly it keeps going. The app says the same thing on the **Devices and saved logins** screen: *"A saved login stops working after 90 days without use."*
+- **Each saved login is one-time use.** Once it has been used to log you in, it is renewed for next time — the same one cannot be used twice.
+- **You choose it when you log in.** On the log in, sign up, and Pi screens there is a **Remember this device** option. Tap the `(i)` info icon next to it to see: *"One tap sign in for up to 90 days. Remove it any time in Settings."* Keep **Remember this device** on if you want one-tap login on this phone.
+
+You will see **Remember this device** when you [log in with username and password](/connectpi-app/getting-started/log-in-with-username-password), [create an account](/connectpi-app/getting-started/create-account-in-app), [log in or sign up with Pi inside the app](/connectpi-app/getting-started/log-in-with-pi-in-app), or [log in or sign up with Pi Browser](/connectpi-app/getting-started/log-in-with-pi-browser).
+
+<Callout type="note" title="Saved login is not a recent login">
+Logging in with saved login does not count as a recent login. For sensitive things — like setting up, viewing, or removing a passkey — Connect Pi needs a password, Pi, or passkey login within the last 10 minutes. That is also why the passkey setup prompt does not appear right after a saved login. See [How to set up a passkey](/connectpi-app/account/set-up-and-use-passkey).
+</Callout>
+
+<Callout type="warning" title="One tap means no fingerprint check">
+Saved login opens your account with one tap and no fingerprint or screen-lock check. Only keep it on a phone that only you use. For stronger protection, [set up a passkey](/connectpi-app/account/set-up-and-use-passkey) — it replaces saved login on that phone and asks for your fingerprint or screen lock every time.
+</Callout>
+
+## Log in with one tap: one saved account
+
+If one account is saved on your phone, Connect Pi greets you by name when you open the app.
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/saved-login-welcome-back.svg"
+  alt="Welcome back screen with numbered markers on Continue as your name, Use another account, and Remove from this device"
+  caption="Welcome back. 1: Continue as your name logs you in. 2: Use another account for a different account or method. 3: Remove from this device removes the saved account from this phone."
+  width={770}
+  height={1528}
+/>
+
+<Steps>
+  <Step title="1. Open Connect Pi">
+    Open the app. You will see **Welcome back** with your name and username. Check they are yours before you continue.
+  </Step>
+  <Step title="2. Tap Continue as your name">
+    Tap **Continue as** your name (marker **1**). Connect Pi logs you in with your saved login — no password needed. If the button shows a fingerprint icon, that account uses a passkey instead, so Android will ask for your fingerprint or screen lock; see [How to log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey).
+  </Step>
+  <Step title="3. Or choose a different option">
+    Tap **Use another account** (marker **2**) if you want to log in with a different account or a different method. Tap **Remove from this device** (marker **3**) if you want to remove this saved account and its saved login from this phone.
+  </Step>
+</Steps>
+
+## Log in with one tap: more than one saved account
+
+If more than one account is saved on your phone, Connect Pi asks you to pick one. Each account has a small label (pill) showing how it will log in: **Passkey** or **Saved login**. The screen explains it in plain words: *"Passkey accounts open with your fingerprint. Saved login accounts open in one tap."*
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/saved-login-choose-account.svg"
+  alt="Choose an account screen with numbered markers on a saved account card with a Saved login label, Use another account, and Remove accounts from this device"
+  caption="Choose an account. 1: Tap the account you want — its label shows Passkey or Saved login. 2: Use another account for the full log-in screen. 3: Remove accounts from this device."
+  width={770}
+  height={1522}
+/>
+
+<Steps>
+  <Step title="1. Open Connect Pi">
+    Open the app. You will see **Choose an account** with your saved accounts listed, each with its name, username, and method label.
+  </Step>
+  <Step title="2. Check the label on each account">
+    Look for the **Passkey** or **Saved login** pill on each account so you know which method that account will use. A **Saved login** account opens in one tap; a **Passkey** account asks for your fingerprint or screen lock.
+  </Step>
+  <Step title="3. Tap the account you want">
+    Tap the account card (marker **1**) to log in with its saved method.
+  </Step>
+  <Step title="4. Or use a different account">
+    Tap **+ Use another account** (marker **2**) to log in with an account that is not saved on this phone, or with a different method. **Remove accounts from this device** (marker **3**) removes the saved accounts from this phone.
+  </Step>
+</Steps>
+
+## While you are being signed in
+
+After you tap to continue, Connect Pi shows **Signing you in** with your `@username` while it logs you in.
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/saved-login-signing-you-in.svg"
+  alt="Signing you in screen with numbered markers on the Signing you in heading with username and the Cancel button"
+  caption="Signing you in (illustration). 1: Check the username is yours. 2: Tap Cancel if you picked the wrong account."
+  width={780}
+  height={1688}
+/>
+
+If you tapped the wrong account, tap **Cancel** (marker **2**) to stop and go back. If the screen stays on **Signing you in** for a long time, check your internet connection, then cancel and try again — or use **Use another account** and log in with your password or Pi instead.
+
+## Remove a saved account from this phone
+
+Removing a saved account also removes its saved login from this phone, so one-tap login for that account will no longer work here. You can still log in normally with your password or Pi. This does not delete your Connect Pi account.
+
+<Steps>
+  <Step title="1. Go to the Welcome back or Choose an account screen">
+    Log out first if you are logged in, then open Connect Pi so you see **Welcome back** (one saved account) or **Choose an account** (more than one).
+  </Step>
+  <Step title="2. Tap the remove option">
+    With one saved account, tap **Remove from this device**. With more than one saved account, tap **Remove accounts from this device**.
+  </Step>
+  <Step title="3. Log in normally next time">
+    Next time, log in with your username and password or with Pi — or with your passkey, if you set one up, since removing the saved account does not delete it. Keep **Remember this device** on if you want to save your login on this phone again.
+  </Step>
+</Steps>
+
+You can also remove a saved login in **Settings**, under **Devices and saved logins** — including a saved login on another phone. See [How to manage devices and saved logins](/connectpi-app/account/manage-devices). Note what the app tells you there: *"Removing a saved login also logs that device out."*
+
+<Callout type="note" title="Removing a saved account does not delete a passkey">
+If the account uses a passkey, removing it from this device does not delete the passkey from Google Password Manager. A passkey is only removed when you remove it yourself in **Settings**, then **Passkeys**. See [How to manage passkeys in Settings](/connectpi-app/account/manage-passkeys).
+</Callout>
+
+## If your saved login has expired
+
+A saved login can expire — for example, if the phone has not been used to log in for a long time. This is normal, and your account is safe. You just need to log in once the regular way.
+
+### If you log in with a password
+
+You will see a **Saved login expired** banner with the message *"Please enter your password once to continue."* Your username is already filled in for you.
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/saved-login-expired.svg"
+  alt="Saved login expired screen asking for a password once, with the username already filled in and numbered markers"
+  caption="Saved login expired (illustration). 1: The expiry message. 2: Type your password once. 3: Remember this device. 4: Log in."
+  width={780}
+  height={1688}
+/>
+
+<Steps>
+  <Step title="1. Enter your password">
+    Type your password. Tap **Show** to see what you typed, or **Hide** to cover it again. Check the prefilled username is yours.
+  </Step>
+  <Step title="2. Check Remember this device">
+    Keep **Remember this device** on if you want one-tap login saved on this phone again. Tap the `(i)` info icon if you want to read what it does.
+  </Step>
+  <Step title="3. Log in">
+    Tap **Log in**. After this one regular login, your saved login is fresh again for up to 90 days.
+  </Step>
+</Steps>
+
+If the password is not accepted, re-check your username and password carefully, then use **Forgot password?** if it still fails. See [How to reset your password](/connectpi-app/account/forgot-password-in-app).
+
+### If you log in with Pi
+
+You will see a **Saved login expired** banner with the message *"Continue with Pi once to get back in."*
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/saved-login-expired-pi.svg"
+  alt="Saved login expired screen for Pi users with numbered markers on the banner, Continue with Pi, and Use another account"
+  caption="Saved login expired for Pi users (illustration). 1: The banner explains what happened. 2: Continue with Pi once to get back in. 3: Use another account instead."
+  width={780}
+  height={1688}
+/>
+
+<Steps>
+  <Step title="1. Tap Continue with Pi">
+    Tap **Continue with Pi** (marker **2**) and finish the Pi login as usual — [inside the app](/connectpi-app/getting-started/log-in-with-pi-in-app) or [with Pi Browser](/connectpi-app/getting-started/log-in-with-pi-browser). After this one regular login, your saved login is fresh again for up to 90 days, as long as **Remember this device** was kept on for this phone.
+  </Step>
+  <Step title="2. Or use a different account">
+    Tap **Use another account** (marker **3**) if you want to log in with a different account or method instead.
+  </Step>
+</Steps>
+
+## Problems and what to do
+
+- **The account shown is not mine.** Tap **Use another account** and log in with your own account. If the saved account should not be on this phone at all, remove it with **Remove from this device**.
+- **One tap worked before, now it asks for a password or Pi.** Your saved login expired or was removed — for example by **Log out from all devices**, or from **Settings** on another phone. Log in once the regular way and keep **Remember this device** on.
+- **I removed the saved account by mistake.** Nothing is lost. Log in normally once with your password or Pi, keep **Remember this device** on, and one-tap login is saved again.
+- **I set up a passkey and my label changed to Passkey.** That is expected: setting up a passkey replaces saved login on that phone. From then on, continue with your fingerprint or screen lock.
+- **Signing you in never finishes.** Check your internet connection, tap **Cancel**, and try again. If it keeps failing, log in with your password or Pi through **Use another account**.
+
+## Saved login, passkeys, and logging out
+
+- **Setting up a passkey replaces saved login on that phone.** After you [set up a passkey](/connectpi-app/account/set-up-and-use-passkey), the saved login on that device is removed and future one-tap logins on that phone use the passkey. On the **Choose an account** screen, that account's pill changes to **Passkey**. Saved logins on your other phones are untouched.
+- **A normal Log out keeps your saved login.** Tap **Log out** and your saved account and saved login stay on the phone, ready for one tap next time. The log out sheet says so: *"Your account stays saved on this phone, so you can come back with one tap."*
+- **Log out from all devices removes saved logins everywhere.** Every device is signed out and every saved login is removed, so each device will need a regular login next time. Passkeys are not deleted.
+
+See [How to log out, log out everywhere, or remove your account from this device](/connectpi-app/account/log-out-and-remove-device) for a side-by-side comparison.
+
+## Still having trouble? Try another method
+
+- [Log in with username and password](/connectpi-app/getting-started/log-in-with-username-password)
+- [Log in or sign up with Pi inside the app](/connectpi-app/getting-started/log-in-with-pi-in-app)
+- [Log in or sign up with Pi Browser](/connectpi-app/getting-started/log-in-with-pi-browser)
+- [Log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey)
+- [Reset your password](/connectpi-app/account/forgot-password-in-app)
+
+<ContactCTA app="connectpi-app" />

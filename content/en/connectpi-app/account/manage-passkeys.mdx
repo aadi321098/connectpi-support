@@ -1,0 +1,188 @@
+---
+title: "How to manage passkeys in Settings"
+summary: "See every passkey on your account, add a passkey on this phone, remove one you no longer use, and handle Confirm it's you and the 20-passkey limit."
+category: "account"
+order: 45
+featured: false
+tags: ["passkeys", "settings", "remove-passkey", "security", "android"]
+related: ["account/set-up-and-use-passkey", "account/manage-devices", "getting-started/log-in-with-passkey"]
+updated: "2026-12-21"
+published: true
+platform: ["android"]
+faq:
+  - q: "Why do I see Confirm it's you or Recent login required in Passkeys?"
+    a: "For your security, viewing, adding, and removing passkeys need a recent login: a password, Pi, or passkey login within the last 10 minutes. A saved login does not count. Verify with your passkey or password on the Confirm it's you screen, or log in again recently, then come back."
+  - q: "How many passkeys can I have?"
+    a: "You can have up to 20 passkeys on your account. If you reach the limit, remove any passkeys you no longer use in Settings before adding a new one."
+  - q: "Does logging out or resetting my password delete my passkeys?"
+    a: "No. Passkeys are not deleted by Log out, by removing your account from a device, by Log out from all devices, or by a password change or reset. A passkey is only removed when you remove it yourself here in Settings, under Passkeys."
+  - q: "What should I do if my phone is lost or stolen?"
+    a: "On another phone where you are logged in, open Settings, then Passkeys, and remove the lost phone's passkey. Also log the lost phone out and remove its saved login in Settings, under Devices and saved logins — removing the passkey alone does not log the device out."
+  - q: "I removed a passkey by mistake. Can I get it back?"
+    a: "A removed passkey cannot be restored, but nothing else is lost. Log in with your password or Pi, then add a new passkey on this phone from this screen, or accept the setup prompt after a fresh login."
+  - q: "Which passkey belongs to which phone?"
+    a: "Each passkey in the list shows the phone name with when it was added and when it was last used. Use those details to tell your current phone's passkey from older ones before you remove anything."
+---
+
+A passkey lets you log in with your fingerprint or screen lock, without a password. This guide shows you how to see every passkey on your account, add one on the phone you are holding, and remove one you no longer use — all in **Settings**, under **Passkeys**.
+
+If you have never set up a passkey, start with [How to set up a passkey](/connectpi-app/account/set-up-and-use-passkey). To use one to log in, see [How to log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey).
+
+## Open Passkeys in Settings
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/settings-account-security.svg"
+  alt="Settings and Account screens side by side with numbered markers on Account and Security, Devices and saved logins, and Passkeys"
+  caption="Getting there. 1: In Settings, tap Account & Security. 2: Devices and saved logins is here too. 3: Tap Passkeys — Fingerprint or screen lock sign-in."
+  width={1000}
+  height={746}
+/>
+
+<Steps>
+  <Step title="1. Open Settings">
+    Open the Connect Pi app and go to **Settings**. You can also type in **Search settings** at the top to find **Passkeys**.
+  </Step>
+  <Step title="2. Open Account & Security">
+    Tap **Account & Security** (marker **1**).
+  </Step>
+  <Step title="3. Tap Passkeys">
+    On the **Account** screen, tap **Passkeys** (marker **3**) — *"Fingerprint or screen lock sign-in"*. The screen that opens explains: *"Passkeys let you log in with your fingerprint or screen lock without a password or Pi Browser."*
+  </Step>
+  <Step title="4. Verify if asked">
+    If you see **Confirm it's you**, verify first — the next section explains how. After that, you will see your passkey list.
+  </Step>
+</Steps>
+
+## If you see "Confirm it's you" or "Recent login required"
+
+For your security, setting up, listing, and removing passkeys need a **recent login**. Recent means you logged in within the last 10 minutes with your password, with Pi, or with a passkey. Logging in with a [saved login](/connectpi-app/account/saved-login-remember-me) does not count as a recent login.
+
+The app may show **Confirm it's you** instead of the list. It says: *"Verify with your passkey or password to view and manage your passkeys. You will not be logged out."*
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-confirm-its-you.svg"
+  alt="Confirm it's you screen in Passkeys settings with numbered markers on Verify with passkey, the Current password field, and Verify with password"
+  caption="Confirm it's you. 1: Verify with passkey using your fingerprint or screen lock. 2: Or type your current password. 3: Verify with password."
+  width={770}
+  height={1504}
+/>
+
+<Steps>
+  <Step title="1. Verify with your passkey, if you have one here">
+    Tap **Verify with passkey** (marker **1**) and confirm with your fingerprint or screen lock.
+  </Step>
+  <Step title="2. Or verify with your password">
+    Type your **Current Password** (marker **2**) — tap **Show** if you want to see what you typed — then tap **Verify with password** (marker **3**). If you have forgotten it, use **Forgot Password?** on this screen; see [How to reset your password](/connectpi-app/account/forgot-password-in-app).
+  </Step>
+  <Step title="3. Or log in again recently">
+    If you instead see a **Recent login required** notice, follow the notice on screen: log out, log in again with your password, Pi, or passkey, then come straight back to **Settings**, then **Passkeys**, within 10 minutes.
+  </Step>
+</Steps>
+
+You will not be logged out by verifying. Once you pass the check, the passkey list appears.
+
+## See your passkeys
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-settings-list.svg"
+  alt="Passkeys screen in Settings with numbered markers on Add passkey on this phone, an existing passkey with its added and last used dates, and Remove"
+  caption="Settings, then Passkeys. 1: Add passkey on this phone. 2: A passkey already on your account, with the phone name and when it was added and last used. 3: Remove deletes that passkey."
+  width={770}
+  height={932}
+/>
+
+Each passkey in the list (marker **2**) shows the phone it belongs to, when it was **Added**, and when it was **Last used**. Use those details before removing anything: a passkey added long ago and not used recently is a safer one to remove than the passkey on the phone in your hand.
+
+## Add a passkey on this phone
+
+<Steps>
+  <Step title="1. Open Passkeys">
+    Go to **Settings**, then **Account & Security**, then **Passkeys**, and verify on **Confirm it's you** if it appears.
+  </Step>
+  <Step title="2. Tap Add passkey on this phone">
+    Tap the yellow **+ Add passkey on this phone** button (marker **1**).
+  </Step>
+  <Step title="3. Confirm with your fingerprint or screen lock">
+    Android or Google Password Manager shows its own sheet. Confirm with your fingerprint, face, PIN, or pattern to create the passkey.
+  </Step>
+  <Step title="4. Check the list">
+    The new passkey appears in the list with today's date. From now on you can [log in with this passkey](/connectpi-app/getting-started/log-in-with-passkey) on this phone. Adding a passkey here also replaces this phone's saved login, so one-tap login on this phone will ask for your fingerprint or screen lock.
+  </Step>
+</Steps>
+
+If this is your first passkey, the step-by-step setup guide may help: [How to set up a passkey](/connectpi-app/account/set-up-and-use-passkey).
+
+## Remove a passkey
+
+<Steps>
+  <Step title="1. Open Passkeys and verify">
+    Go to **Settings**, then **Account & Security**, then **Passkeys**. Verify on **Confirm it's you** if asked — removal needs a recent login.
+  </Step>
+  <Step title="2. Find the passkey you no longer use">
+    Check the phone name, **Added** date, and **Last used** date on each entry. Only remove a passkey you are sure you do not need.
+  </Step>
+  <Step title="3. Tap Remove">
+    Tap **Remove** (marker **3**) on that passkey. After removal, that passkey can no longer be used to log in, so make sure you still have another way into your account — your password, Pi, or another passkey.
+  </Step>
+</Steps>
+
+<Callout type="warning" title="Removing a passkey is permanent">
+A removed passkey cannot be restored. If you remove one by mistake, log in with your password or Pi and add a new passkey on this phone. Removing a passkey does not delete your account, your saved login on other phones, or your other passkeys.
+</Callout>
+
+## If you have reached the passkey limit
+
+You can have up to **20 passkeys** on your account. If you try to add another one, you will see this message:
+
+> "You have reached the maximum number of passkeys (20) on your account. For your security, please remove any unused passkeys in Settings before adding a new one."
+
+Remove a passkey you no longer use, as shown above — the oldest **Last used** dates are a good place to start — and then tap **Add passkey on this phone** again.
+
+## What does not delete a passkey
+
+Your passkeys stay in Google Password Manager until you remove them here yourself. They are **not** deleted when you:
+
+- tap **Log out**,
+- remove your account from a device,
+- tap **Log out from all devices**, or
+- change or [reset your password](/connectpi-app/account/forgot-password-in-app).
+
+See [How to log out, log out everywhere, or remove your account from this device](/connectpi-app/account/log-out-and-remove-device) for what each of those options does change.
+
+## If your phone is lost or stolen
+
+Act as soon as you can, using another phone where you are already logged in. Removing the passkey is only half the job — also deal with the device itself.
+
+<Steps>
+  <Step title="1. Open Passkeys on another phone">
+    On a phone you still have, go to **Settings**, then **Account & Security**, then **Passkeys**. Verify on **Confirm it's you** if asked.
+  </Step>
+  <Step title="2. Remove the lost phone's passkey">
+    Find the passkey that belonged to the lost or stolen phone — check the phone name and dates — and tap **Remove**.
+  </Step>
+  <Step title="3. Log out the lost phone and remove its saved login">
+    Go to **Settings**, then **Account & Security**, then **Devices and saved logins**. Log the lost phone out and tap **Remove saved login** on its entry, or use **Log out from all devices**. Full steps: [How to manage devices and saved logins](/connectpi-app/account/manage-devices).
+  </Step>
+</Steps>
+
+<Callout type="warning" title="Keep your account safe">
+Never share your Pi passphrase with anyone. Connect Pi will never ask for your passphrase. If someone asks for it, do not give it to them.
+</Callout>
+
+## Problems and what to do
+
+- **The list is empty, but I thought I had a passkey.** It may have been removed, or it belongs to a different account. Log in with your password or Pi and tap **Add passkey on this phone** to create one here.
+- **Verify with passkey does not work.** Use **Verify with password** instead, or log in again recently with Pi and come back within 10 minutes.
+- **I cannot tell which passkey is this phone's.** Compare the phone name and **Last used** date — the passkey you just used to log in or verify will show the most recent date.
+- **Adding a passkey fails with the limit message.** You have 20 passkeys. Remove unused ones first, then add again.
+- **After removing a passkey, one-tap login stopped on that phone.** That phone was using the passkey you removed. Log in with your password or Pi, then add a new passkey or keep **Remember this device** on for saved login.
+
+## Still having trouble? Try another method
+
+- [How to set up a passkey](/connectpi-app/account/set-up-and-use-passkey)
+- [Log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey)
+- [How to manage devices and saved logins](/connectpi-app/account/manage-devices)
+- [Log in with username and password](/connectpi-app/getting-started/log-in-with-username-password)
+- [Log in or sign up with Pi inside the app](/connectpi-app/getting-started/log-in-with-pi-in-app)
+
+<ContactCTA app="connectpi-app" />

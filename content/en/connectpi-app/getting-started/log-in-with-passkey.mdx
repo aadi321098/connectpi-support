@@ -1,0 +1,171 @@
+---
+title: "How to log in with a passkey"
+summary: "Log in to the Connect Pi app with your passkey using your fingerprint or screen lock, from the Welcome back screen or the Continue with passkey button, and fix No passkey found."
+category: "getting-started"
+order: 60
+featured: false
+tags: ["passkey", "login", "fingerprint", "continue-with-passkey", "android"]
+related: ["account/set-up-and-use-passkey", "getting-started/log-in-with-username-password", "getting-started/log-in-with-pi-in-app"]
+updated: "2026-12-21"
+published: true
+platform: ["android"]
+faq:
+  - q: "Can I log in with my passkey on another phone?"
+    a: "Often, yes. Your passkey is saved in Google Password Manager, so on a new phone signed in to the same Google account it can come along with you — tap Continue with passkey and pick it. If it does not appear, log in with Pi or your password once, then set up a passkey on that phone."
+  - q: "I forgot my password but I have a passkey. Can I still get in?"
+    a: "Yes. Log in with your passkey — you do not need your password for that. Once you are in, you can reset your password later if you want one as a backup. Resetting a password never deletes your passkey."
+  - q: "What if my phone is lost or stolen?"
+    a: "Log in on another device with Pi, your password, or your passkey if it came with your Google account. Then remove the lost phone in Settings, under Devices, and also remove its passkey in Settings, under Passkeys. Logging out from all devices alone does not delete the passkey, so do both removals."
+  - q: "What does No passkey found mean?"
+    a: "Connect Pi could not find a passkey to log you in with on this phone. You are not stuck: the screen offers Continue with Pi, Use username and password, and Try passkey again. Log in another way, then set up a passkey again for next time."
+  - q: "I cancelled the fingerprint prompt. Am I locked out?"
+    a: "No. Cancelling only stops that one attempt. Tap Continue as your name or Continue with passkey again and complete the fingerprint check, or log in with Pi or your password instead."
+---
+
+If you have set up a passkey, logging in to Connect Pi takes one tap and your fingerprint — no password to type and no waiting for Pi Browser. This guide shows the two ways to log in with a passkey, how to choose when more than one account is saved on your phone, and exactly what to do if the app says no passkey was found.
+
+## Before you start: you need a passkey first
+
+Passkey login only works if a passkey has already been set up for your account. If you have never set one up, or you are on a phone where it is not available, first read [How to set up a passkey](/connectpi-app/account/set-up-and-use-passkey) — setup takes under a minute right after a fresh login, or later from **Settings**, then **Passkeys**.
+
+Also make sure your phone has a working internet connection, and that your fingerprint or screen lock works on the phone itself. Android uses that same fingerprint, face, PIN, or pattern to confirm it is you.
+
+There are two ways in with a passkey, depending on what your phone shows when you open the app:
+
+1. **Welcome back** — your account is saved on this phone, so you tap **Continue as** your name.
+2. **Continue with passkey** — you are on the full log-in screen, so you tap that button and pick your passkey.
+
+Both end the same way: Android asks for your fingerprint or screen lock, and you are in.
+
+## Way 1: Welcome back — Continue as your name
+
+If your account is saved on this phone and uses a passkey, opening Connect Pi shows **Welcome back** with your name and username. The screen tells you what will happen: *"Your session ended. Confirm it is you with your fingerprint or screen lock."*
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-welcome-back.svg"
+  alt="Welcome back screen with numbered markers on the Continue as button with a fingerprint icon and Use another account"
+  caption="Welcome back. 1: Continue as your name — then confirm with your fingerprint. 2: Use another account if this is not you."
+  width={770}
+  height={1528}
+/>
+
+<Steps>
+  <Step title="1. Tap Continue as your name">
+    Check the name and username are yours, then tap the yellow **Continue as** button (marker **1**). The small fingerprint icon on the button tells you this account will ask for your fingerprint or screen lock.
+  </Step>
+  <Step title="2. Confirm with your fingerprint or screen lock">
+    Android shows its own confirmation sheet. Touch the fingerprint sensor, or use your face, PIN, or pattern if your phone asks for that. The check happens on your phone — Connect Pi never sees your fingerprint.
+  </Step>
+  <Step title="3. You are logged in">
+    As soon as the check passes, Connect Pi logs you in. No password, no Pi Browser. If you tapped **Continue as** by mistake, or the account shown is not yours, tap **Use another account** (marker **2**) instead to reach the full log-in screen.
+  </Step>
+</Steps>
+
+### More than one account saved? Choose an account
+
+If several accounts are saved on the phone, Connect Pi shows **Choose an account** instead. Each account card has a small label (pill) showing how that account logs in: **Passkey** accounts open with your fingerprint, and **Saved login** accounts open in one tap — the screen says this in plain words under the list.
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-choose-account.svg"
+  alt="Choose an account screen with numbered markers on an account card, the small method label on the card, and Use another account"
+  caption="Choose an account. 1: Tap your account card. 2: The label shows the method — Passkey or Saved login. 3: Use another account for the full log-in screen."
+  width={770}
+  height={1522}
+/>
+
+<Steps>
+  <Step title="1. Find your account">
+    Look at the name and username on each card (marker **1**), and check the label on the right (marker **2**). For passkey login, pick the account whose label says **Passkey**. In the screenshot both labels say **Saved login** — on your phone, an account with a passkey set up shows **Passkey** there instead.
+  </Step>
+  <Step title="2. Tap the account and confirm">
+    Tap your account card, then confirm with your fingerprint or screen lock when Android asks. You go straight into that account.
+  </Step>
+  <Step title="3. Account not listed?">
+    Tap **Use another account** (marker **3**) to open the full log-in screen, then use **Continue with passkey** as shown in Way 2 below, or log in with Pi or your password.
+  </Step>
+</Steps>
+
+## Way 2: Continue with passkey on the log-in screen
+
+If no account is saved on this phone — for example on a new phone, or after tapping **Use another account** — you see the full **Log in** screen. The passkey option is the first button at the top.
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-login-screen.svg"
+  alt="Connect Pi log-in screen with a numbered marker on the Continue with passkey button at the top, above Continue with Pi and the password form"
+  caption="The log-in screen. 1: Continue with passkey, at the top above Continue with Pi."
+  width={770}
+  height={1486}
+/>
+
+<Steps>
+  <Step title="1. Tap Continue with passkey">
+    Tap **Continue with passkey** (marker **1**). Do not type anything in the username and password fields — they are for the other login method.
+  </Step>
+  <Step title="2. Pick your passkey in the Android picker">
+    Android shows a sheet from **Google Password Manager** asking you to choose a saved passkey. This sheet is drawn by Android, not by Connect Pi, so it may look a little different on your phone. If more than one passkey is listed, tap the one with your username (marker **1** below) so it is selected, then tap **Continue** (marker **2**). If only one passkey is listed, it is usually already selected.
+  </Step>
+  <Step title="3. Confirm with your fingerprint or screen lock">
+    Touch the fingerprint sensor, or use your face, PIN, or pattern. As soon as Android confirms it is you, Connect Pi logs you in — that is the whole login.
+  </Step>
+</Steps>
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-picker.svg"
+  alt="Illustration of the Android Choose a saved passkey sheet with numbered markers on the list of saved passkeys and the Continue button"
+  caption="Illustration of the Android passkey picker — yours may look a little different. 1: Pick the passkey with your username. 2: Continue, then confirm with your fingerprint."
+  width={780}
+  height={913}
+/>
+
+<Callout type="tip" title="Pick the right username">
+If the picker lists more than one passkey, check the username before you tap **Continue**. Picking someone else's passkey will try to log you in to their account, and the fingerprint check is for that passkey — cancel and start again with your own if you picked the wrong one.
+</Callout>
+
+## If passkey login does not work
+
+### "No passkey found on this phone"
+
+This screen means Connect Pi could not find a passkey to log you in with on this phone. The message says it plainly: *"Log in with Pi or your password first. After that you can set up a passkey for next time."* You are not locked out — the screen gives you three ways forward.
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-no-passkey-found.svg"
+  alt="No passkey found screen with numbered markers on the message, Continue with Pi, Use username and password, and Try passkey again"
+  caption="No passkey found (example screen). 1: The message. 2: Continue with Pi. 3: Use username and password. 4: Try passkey again."
+  width={780}
+  height={1688}
+/>
+
+- **Continue with Pi** (marker **2**) — log in with your Pi account. Best if you joined with Pi or do not remember a password. See [How to log in or sign up with Pi inside the app](/connectpi-app/getting-started/log-in-with-pi-in-app).
+- **Use username and password** (marker **3**) — type your username or email and password. See [How to log in with username and password](/connectpi-app/getting-started/log-in-with-username-password).
+- **Try passkey again** (marker **4**) — worth one tap if you believe the passkey is on this phone and the first attempt simply failed or was cancelled.
+
+Once you are back in, set the passkey up again so next time is one tap: the app offers it a few seconds after your fresh login, or add it from **Settings**, then **Passkeys**. The steps are in [How to set up a passkey](/connectpi-app/account/set-up-and-use-passkey).
+
+### I cancelled the fingerprint prompt
+
+Cancelling the Android sheet — or tapping outside it by mistake — only stops that one attempt. Nothing is deleted and you are not locked out. Tap **Continue as** your name or **Continue with passkey** again and complete the fingerprint check this time, or use Pi or your password instead. If your fingerprint keeps being rejected, clean the sensor and your finger, use the finger registered on the phone, or use your PIN or pattern if Android offers it.
+
+### My passkey is on my other phone
+
+A passkey set up on one phone is saved in Google Password Manager. On another phone signed in to the **same Google account**, it can come along with you — tap **Continue with passkey** and see if it appears in the picker. If it does not appear, that phone cannot use it yet: log in with Pi or your password once, accept the passkey setup prompt a few seconds later (or add it from **Settings**, then **Passkeys**), and that phone will have its own passkey. You can have up to 20 passkeys on your account, so having one per phone is fine.
+
+### My passkey was deleted
+
+If a passkey was removed — in **Settings**, then **Passkeys**, on this phone or another one — it can no longer log you in, and trying again will not bring it back. Log in with Pi or your password, then set up a new passkey as above. To check which passkeys are still on your account, open **Settings**, then **Passkeys**; if you see **Confirm it's you**, verify with a remaining passkey or your password first. See also [How to manage passkeys in Settings](/connectpi-app/account/manage-passkeys).
+
+<Callout type="warning" title="Lost or stolen phone? Remove both">
+If the phone with your passkey is lost or stolen, log in on another device and remove that phone in **Settings**, then **Devices**, and also remove its passkey in **Settings**, then **Passkeys**. Logging out from all devices signs everything out and removes saved logins, but it does **not** delete passkeys — so do not skip the passkey removal.
+</Callout>
+
+## Still having trouble? Try another method
+
+Passkey is only one way into Connect Pi. If it keeps failing, one of these may work for you right away:
+
+- [How to log in or sign up with Pi inside the app](/connectpi-app/getting-started/log-in-with-pi-in-app) — sign in with your Pi account without leaving Connect Pi. No password needed.
+- [How to log in or sign up with Pi Browser](/connectpi-app/getting-started/log-in-with-pi-browser) — open the Pi Browser link and come back signed in. No password needed.
+- [How to log in with username and password](/connectpi-app/getting-started/log-in-with-username-password) — type your username or email and password.
+- [How to reset your password](/connectpi-app/account/forgot-password-in-app) — if you want to keep using a password but cannot remember it. Resetting never deletes your passkey.
+
+And if the problem is that no passkey exists yet on this phone, start with [How to set up a passkey](/connectpi-app/account/set-up-and-use-passkey) — after one fresh login, setup takes under a minute, and every login after that is one tap and your fingerprint.
+
+<ContactCTA app="connectpi-app" />

@@ -1,0 +1,88 @@
+---
+title: "How to fix \"No passkey found\""
+summary: "The app could not find a passkey to log you in with. Try again, log in with Pi or password instead, then set up a passkey so it works next time."
+category: "troubleshooting"
+order: 30
+featured: false
+tags: ["passkey", "no passkey found", "login", "troubleshooting"]
+related: ["getting-started/log-in-with-passkey", "account/set-up-and-use-passkey", "troubleshooting/fix-login-problems"]
+updated: "2026-12-21"
+published: true
+platform: ["android"]
+faq:
+  - q: "What does No passkey found mean?"
+    a: "It means the app could not find a passkey on this phone to log you in with. That happens if you never set one up, set it up under a different Google account, or the passkey was removed. You are not locked out — the same screen lets you continue with Pi or use your username and password."
+  - q: "I set up a passkey before. Why is it not found?"
+    a: "Passkeys are saved in Google Password Manager under your Google account. If this phone is signed in to a different Google account than the one you used at setup, or the passkey was deleted from Password Manager or removed in Connect Pi Settings, the app cannot find it. Log in another way, then set up a passkey again."
+  - q: "Can I log in on a new phone with my passkey?"
+    a: "Often yes, if the new phone uses the same Google account and passkey sync is on — the passkey can come along with your Google account. If it does not appear, log in with Pi or password once and set up a passkey on the new phone."
+  - q: "Does No passkey found mean my account is deleted?"
+    a: "No. Your account is fine — only the passkey sign-in could not be completed. Log in with Pi or your username and password and everything will be as you left it."
+  - q: "My passkey was deleted. Can I get it back?"
+    a: "A deleted passkey cannot be restored, but you can create a new one in under a minute. Log in another way, then follow the passkey setup prompt or go to Settings, then Passkeys, then Add passkey on this phone."
+  - q: "Will Connect Pi ask for my Pi passphrase instead?"
+    a: "Never. Connect Pi will never ask for your 24-word Pi passphrase. If any screen asks for it, stop and do not type it."
+---
+
+You tapped **Continue with passkey** — or tapped your saved account — and the app answered **No passkey found**. This simply means the app could not find a passkey on this phone to log you in with. Your account is not deleted and you are not locked out: the same screen gives you other ways in.
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-no-passkey-found.svg"
+  alt="No passkey found screen with numbered markers: the message, Continue with Pi, Use username and password, and Try passkey again options"
+  caption="No passkey found (example screen). 1: The message. 2: Continue with Pi. 3: Use username and password. 4: Try passkey again."
+  width={780}
+  height={1688}
+/>
+
+## Quick fix, in order
+
+<Steps>
+  <Step title="1. Tap Try passkey again">
+    If you are sure you set up a passkey on this phone, tap **Try passkey again** (marker **4**). When the Android passkey picker appears, pick the passkey with your Connect Pi username and confirm with your fingerprint or screen lock. Sometimes the first attempt simply does not complete.
+  </Step>
+  <Step title="2. Or continue with Pi">
+    Tap **Continue with Pi** (marker **2**) and sign in with your Pi account — either inside the app or through Pi Browser. No password is needed, and it opens the same account.
+  </Step>
+  <Step title="3. Or use your username and password">
+    Tap **Use username and password** (marker **3**) and log in the normal way. Forgot the password? Use **Forgot password?** on the log-in screen — see [How to reset your password](/connectpi-app/account/forgot-password-in-app).
+  </Step>
+  <Step title="4. Set up a passkey again once you are in">
+    A few seconds after a fresh login, the app shows **Log in faster with a passkey**. Tap **Set up passkey** and finish the setup so passkey login works next time. You can also do it later in **Settings**, then **Account & Security**, then **Passkeys**, then **Add passkey on this phone**. Full steps: [How to set up a passkey](/connectpi-app/account/set-up-and-use-passkey).
+  </Step>
+</Steps>
+
+## Why the passkey was not found
+
+A passkey is not stored inside Connect Pi — it is saved by **Google Password Manager** under your Google account, and Android offers it to the app when you sign in. The app cannot find it when:
+
+- **You never set one up.** Tapping **Continue with passkey** before setup leads straight to this screen. Log in another way and accept the setup prompt afterwards.
+- **This phone uses a different Google account.** If you set up the passkey while signed in to one Google account and this phone now uses another, the passkey is not here. Sign in to the original Google account, or just create a new passkey on this phone.
+- **The passkey was deleted or removed.** Removing it in **Settings → Passkeys** in Connect Pi, or deleting it from Google Password Manager, means it can no longer log you in. Trying again will not bring it back — create a new one after logging in.
+- **You are on a new phone and sync has not brought it over.** Passkeys can travel with your Google account, but not always instantly. Give it a little time on a good connection, or log in another way and add a passkey for this phone. Your account can hold up to 20 passkeys, so one per phone is fine.
+- **You picked the wrong account.** On the **Choose an account** screen, only accounts labelled **Passkey** sign in with a passkey; accounts labelled **Saved login** use one-tap saved login instead. If your saved login expired, see [How to fix "Saved login expired"](/connectpi-app/troubleshooting/saved-login-expired).
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-picker.svg"
+  alt="Android passkey picker with numbered markers: pick the passkey with your username, then Continue and confirm with your fingerprint"
+  caption="Illustration of the Android passkey picker — yours may look a little different. 1: Pick the passkey with your username. 2: Continue, then confirm with your fingerprint."
+  width={780}
+  height={913}
+/>
+
+<Callout type="note" title="Check which passkeys your account still has">
+Once you are logged in, open **Settings**, then **Account & Security**, then **Passkeys** to see the passkeys on your account, add this phone, or remove ones you no longer use. See [How to manage passkeys in Settings](/connectpi-app/account/manage-passkeys). A recent login may be required for security.
+</Callout>
+
+## Still having trouble? Try another method
+
+Passkey is only one way into Connect Pi. These open the same account right away:
+
+- [How to log in or sign up with Pi inside the app](/connectpi-app/getting-started/log-in-with-pi-in-app)
+- [How to log in or sign up with Pi Browser](/connectpi-app/getting-started/log-in-with-pi-browser)
+- [How to log in with username and password](/connectpi-app/getting-started/log-in-with-username-password)
+- [How to log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey) — the normal passkey flow, for when it works.
+- Back to [How to fix login problems](/connectpi-app/troubleshooting/fix-login-problems) for other messages.
+
+If you still cannot get in, contact us with the exact message on screen and your username. Never send your password or Pi passphrase.
+
+<ContactCTA app="connectpi-app" />

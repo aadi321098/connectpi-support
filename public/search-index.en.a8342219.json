@@ -1,0 +1,926 @@
+[
+  {
+    "id": "connectpi-web/getting-started/create-your-profile",
+    "url": "/connectpi-web/getting-started/create-your-profile",
+    "title": "How to create your profile on ConnectPi Web",
+    "summary": "Quick guide to setting up your username, bio, and avatar on ConnectPi.",
+    "category": "getting-started",
+    "categoryTitle": "Getting started",
+    "product": "connectpi-web",
+    "productName": "ConnectPi Web",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "profile",
+      "signup",
+      "username"
+    ],
+    "headings": [
+      "Before you start",
+      "Step-by-step setup",
+      "Common questions"
+    ],
+    "body": "Setting up your ConnectPi profile allows you to connect with fellow Pioneers, publish updates, and earn loyalty points. Before you start Ensure you have opened ConnectPi inside the Pi Browser or authenticated with your Pi account. Have an avatar image ready (JPG, PNG, or WebP). Step by step setup Click on the profile avatar icon in the top right header navigation. Select Edit Profile . Enter your desired display name and a brief description introducing yourself to the community. Tap the Upload Photo button, select your image, and click Save Changes . Your Pi wallet address is never made public on your profile. Only your chosen display name and verified username are visible to other members. Common questions [PLACEHOLDER: Add specific profile badges and loyalty tier explanations once finalized.]"
+  },
+  {
+    "id": "connectpi-web/getting-started/creating-your-first-post",
+    "url": "/connectpi-web/getting-started/creating-your-first-post",
+    "title": "How to Create and Publish Posts on ConnectPi Web",
+    "summary": "Comprehensive guide to publishing posts, attaching media, clipboard pasting, character limits, and audience visibility on ConnectPi.",
+    "category": "getting-started",
+    "categoryTitle": "Getting started",
+    "product": "connectpi-web",
+    "productName": "ConnectPi Web",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "posts",
+      "feed",
+      "media",
+      "mentions",
+      "clipboard",
+      "premium",
+      "drag-and-drop"
+    ],
+    "headings": [
+      "1. Opening the Post Creator",
+      "On Desktop & Laptops",
+      "On Mobile Devices & Pi Browser",
+      "2. Composing Your Post & Using Media Tools",
+      "3. Post Limits Comparison"
+    ],
+    "body": "ConnectPi is the social home for the global Pi Network community. Creating posts lets you share updates, trade ideas, discuss Pioneer initiatives, and earn engagement rewards. 1. Opening the Post Creator You can start creating a post from several convenient locations across the platform: On Desktop & Laptops When browsing connectpi.in on your computer, you have two instant entry points: Option A (Sidebar): Click the purple + New Post button in the left navigation sidebar. Option B (Home Banner): Click the white Create Post button (or the \"What's happening in Pi Network...?\" prompt) in the central home feed banner. On Mobile Devices & Pi Browser When accessing ConnectPi on your mobile phone: Option A (Home Banner): Tap the Create Post button in the top banner. Option B (Floating Action Button): Tap the round blue (+) Floating Action Button (FAB) fixed at the bottom right corner of your screen. 2. Composing Your Post & Using Media Tools Clicking any of the post buttons opens the Create a new post modal editor: Type your message into the \"What's happening...?\" text area. Standard Accounts: Up to 350 characters . Premium Accounts: Up to 700 characters with a verified blue Pioneer badge. A live character counter in the bottom right corner displays your remaining allowance. You can enrich your post with media through three flexible methods: File Picker: Click the Gallery (Image) icon or Camera (Video) icon in the bottom toolbar to upload media files from your device. Drag & Drop: Drag an image or video directly from your computer files and drop it onto the dialog. Clipboard Paste: Copy any screenshot ( Ctrl+C or Cmd+C ) and press Ctrl+V inside the editor to upload instantly! Click the @ icon (or type @ in your text) to search for any registered Pioneer by username and tag them with instant autocomplete. Use hashtags (e.g. PiNetwork , ConnectPi , Crypto ) to group your post with trending discussions. Under \"Who can see this post?\" , select your target distribution: ALL: Broadcasted across all public feeds. Global: Featured in international discovery feeds. Local: Targeted to Pioneers in your geographic region (requires enabling Share Location ). Click Choose under the category selector to tag your post (e.g. General , Pi Network , Tech , Marketplace , or Governance ). Categorizing posts helps other Pioneers discover your content. Review your post and tap the blue Post button in the bottom right corner. Your content is published live immediately! Once you click Post , your content is published to the public ConnectPi decentralized social network. Any Pioneer worldwide can view your post, interact with comments, or download public media attachments. Please ensure your content adheres to ConnectPi Community Guidelines . Never share personal financial keys, passwords, or confidential private data in public posts. 3. Post Limits Comparison | Feature | Standard Account | ConnectPi Premium | | |: :|: :| | Character Limit | 350 characters | 700 characters | | Media Attachments per Post | 1 file | Up to 5 files | | Daily Media Posts | 3 posts | 5 posts | | Verified Blue Badge | — | Included (Note: Golden badges are strictly reserved for official ConnectPi admins) | | Ad Free Browsing | — | Included |"
+  },
+  {
+    "id": "connectpi-web/getting-started/sign-in-with-pi",
+    "url": "/connectpi-web/getting-started/sign-in-with-pi",
+    "title": "How to Sign In to ConnectPi with Pi Network",
+    "summary": "Step-by-step guide to signing in to ConnectPi Web inside the Pi Browser or external browsers.",
+    "category": "getting-started",
+    "categoryTitle": "Getting started",
+    "product": "connectpi-web",
+    "productName": "ConnectPi Web",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "login",
+      "pi-browser",
+      "authentication",
+      "pinet",
+      "signup"
+    ],
+    "headings": [
+      "Method 1: Inside Pi Browser (Recommended for Mobile)",
+      "Method 2: Outside Pi Browser (Desktop, Chrome, or Any Standard Browser)",
+      "Frequently Asked Questions",
+      "Can I change my display name after signing in?",
+      "What happens if I click 'Decline'?"
+    ],
+    "body": "ConnectPi utilizes official Pi Network Authentication so Pioneers can seamlessly create an account and sign in without remembering separate passwords. Your account is securely linked to your verified Pi identity. There are two primary methods to sign in depending on whether you are using the mobile Pi Browser or an external browser. Method 1: Inside Pi Browser (Recommended for Mobile) Signing in through the official Pi Browser provides instant, one tap authentication verified directly by the Pi ecosystem. Launch the official Pi Browser on your smartphone. In the URL address bar at the top of the Pi Browser, enter either of the following addresses: https://connectpi.in/signup https://aditya.pinet.com/signup On the Join or Login to Connect Pi welcome screen, locate the PI BROWSER section at the top and tap the blue Continue with Pi button. An official Pi Network dialog titled 'Share information with Connect Pi ?' will appear. ConnectPi requests the following standard permissions: Auth: Authenticates you on ConnectPi with your verified Pi identity. Username: Synchronizes your public Pi username. Wallet address: Connects your public wallet address for community tipping and reward distributions. In app notifications: Allows the app to notify you about likes, comments, and community updates. Tap the purple Allow button to confirm. Your account is instantly verified and created (or logged in). You will be redirected straight to your ConnectPi community feed where you can start engaging with fellow Pioneers. Official Pi authentication occurs entirely through the automated Pi SDK dialog shown above. ConnectPi will NEVER ask you to enter, paste, or share your 24 word Pi wallet passphrase . If any website asks for your passphrase, close it immediately. Method 2: Outside Pi Browser (Desktop, Chrome, or Any Standard Browser) If you are accessing ConnectPi from a laptop, desktop computer, or any standard mobile browser (such as Google Chrome, Apple Safari, Microsoft Edge, Brave, or Firefox), you can securely log in using a Pi QR Code linked to your phone's Pi Browser. Open your web browser and go to: connectpi.in/signup Scroll to the DESKTOP / CHROME / ANY BROWSER card and click the Sign in with Pi Account button. You will be securely redirected to the official Pi Network authentication portal on accounts.pinet.com . A unique Sign in with Pi QR code will appear on your screen. 1. Open your phone's standard Camera app (or any QR scanner app). 2. Point your camera at the QR code displayed on your desktop monitor. 3. Tap the link banner or pop up notification that appears on your phone screen. The scanned link automatically opens the Pi Browser app on your phone, displaying the 'Share information with Connect Pi ?' authorization screen. Tap the purple Allow button. Once you tap Allow on your phone, your desktop browser will automatically detect the authorization in real time. It will instantly log in or register your account and redirect you directly to your ConnectPi community feed! With QR code authentication, you never have to type passwords or passphrases on your desktop. Your session is securely authenticated through your phone's trusted Pi Browser. Frequently Asked Questions Can I change my display name after signing in? Yes. Your Pi username is permanently attached as your unique Pioneer identifier, but you can set and update your custom profile display name, bio, and avatar anytime under Profile Settings . What happens if I click 'Decline'? If you select Decline on the Pi permissions modal, ConnectPi cannot verify your Pi account, and you will not be able to log in. You can simply tap Continue with Pi again and choose Allow whenever you are ready."
+  },
+  {
+    "id": "connectpi-web/getting-started/sign-up-with-google",
+    "url": "/connectpi-web/getting-started/sign-up-with-google",
+    "title": "How to Sign Up and Login with Google on ConnectPi Web",
+    "summary": "Step-by-step guide to creating your ConnectPi account using Google authentication and logging in with credentials.",
+    "category": "getting-started",
+    "categoryTitle": "Getting started",
+    "product": "connectpi-web",
+    "productName": "ConnectPi Web",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "google",
+      "signup",
+      "login",
+      "password",
+      "username",
+      "android-app"
+    ],
+    "headings": [
+      "Part 1: How to Sign Up with Google",
+      "Part 2: How to Log In with Your Credentials"
+    ],
+    "body": "In addition to Pi Network authentication, ConnectPi Web allows Pioneers to create an account using Google Authentication and log in securely with their email/username and password. Part 1: How to Sign Up with Google Follow these steps to register your ConnectPi account using your Google profile: Open your browser and navigate to: connectpi.in/signup google Before proceeding, you must check both required confirmation boxes: 1. Terms & Policies: Agree to ConnectPi's Terms of Service , Privacy Policy , and Refund Policy . 2. Age of Majority: Confirm that you have reached the legal age of majority in your jurisdiction (at least 18 years old). Both checkboxes must be selected for the authentication button to activate. Click the blue Authenticate with Google button and choose your preferred Google account from the standard Google Sign In prompt. Once authenticated, ConnectPi verifies your email address as your unique identifier and provides an auto generated username. Click the Continue button. You will be prompted to enter: Display Name: Your community name visible on posts and comments. Bio: A brief introduction about yourself. Avatar: An optional profile picture. Password: Choose a secure password for your account. Submit the form to finalize your account registration! On the Web version, Google sign up assigns an auto generated username. If you want to select a custom username during registration, download the official ConnectPi Mobile App for Android: 👉 Download ConnectPi on Google Play Store (Package ID: in.connectpi.app ) Part 2: How to Log In with Your Credentials Once your account has been registered, you can log in directly at any time using your username/email and password: Go to: connectpi.in/login In the Username or UID field, type your registered username, email address, or UID. In the Password field, type your account password. Click the blue Login button. You will be authenticated immediately and taken to your personal ConnectPi home feed."
+  },
+  {
+    "id": "connectpi-web/account/cant-login",
+    "url": "/connectpi-web/account/cant-login",
+    "title": "Troubleshooting Pi Browser Login and Authentication Timeouts",
+    "summary": "Step-by-step resolution for Pi SDK loading errors, 60-second timeouts, WebView cache conflicts, and authentication failures.",
+    "category": "account",
+    "categoryTitle": "Account & login",
+    "product": "connectpi-web",
+    "productName": "ConnectPi Web",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "login",
+      "pi-browser",
+      "troubleshooting",
+      "error",
+      "auth",
+      "timeout",
+      "cache"
+    ],
+    "headings": [
+      "1. Common Symptoms & Root Causes",
+      "2. Step-by-Step Resolution Procedures",
+      "3. Still Unable to Log In?"
+    ],
+    "body": "If you experience an infinite loading spinner, an authentication timeout, or an error when logging into ConnectPi via Pi Browser, follow this comprehensive troubleshooting guide. 1. Common Symptoms & Root Causes | Error / Symptom | Primary Cause | Quick Fix | | | | | | \"Pi SDK not loaded. Please use the Pi Browser.\" | Opened in Chrome, Safari, or an external browser instead of Pi Browser. | Open connectpi.in inside Pi Browser, or use the Desktop QR flow. | | Connecting spinner hangs 60 seconds | Pi Browser WebView session cache is desynchronized or unresponsive. | Force close Pi Browser and clear temporary cache. | | \"Authentication verification failed\" | Pi Network core API ( api.minepi.com ) timeout or expired session token. | Tap Try Again to request a fresh authentication grant. | | \"Authentication was cancelled\" | The permission prompt was dismissed or Decline was tapped. | Click Continue with Pi again and tap Allow . | | Incomplete Payment dialog appears | A previous Pi transaction was interrupted before server settlement. | Wait 5 seconds while ConnectPi auto resolves pending transactions. | 2. Step by Step Resolution Procedures Ensure you are using the official Pi Browser application: 1. Open the Pi Browser app on your mobile device. 2. Enter https://connectpi.in/signup or https://aditya.pinet.com/signup in the top address bar. 3. Ensure the protocol is https:// to allow secure WebView cryptographic bridges. Corrupted WebView cache is the most frequent cause of frozen authentication dialogs. On Android: 1. Open your phone's Settings Apps (or Manage Apps ). 2. Locate and tap Pi Browser . 3. Tap Force Stop . 4. Go to Storage & Cache tap Clear Cache ( do not select Clear Data/Storage ). 5. Reopen Pi Browser and navigate back to connectpi.in . On iOS (iPhone): 1. Swipe up from the bottom of your screen to open the app switcher. 2. Swipe up on Pi Browser to force close it. 3. Turn your phone's Airplane Mode ON for 5 seconds, then turn it back OFF to reset network sockets. 4. Reopen Pi Browser. The Pi Browser relies on the background session from your primary Pi Network app: 1. Open the official Pi Network mining app on your phone. 2. Ensure your account is actively logged in and your mining session is current. 3. Tap the side menu in the Pi app tap Pi Browser select Sign in to Pi Browser . This refreshes the underlying cryptographic bridge between both apps. When the Share information with ConnectPi? sheet appears, verify the requested scopes: Auth: Authenticate you with your Pi account. Username: Your verified Pi handle. Wallet address: Your public wallet address for social tipping and marketplace transactions. In app notifications: Platform alerts and message updates. Tap the purple Allow button. If you tap Decline , authentication cannot proceed. If the mobile Pi Browser WebView is experiencing persistent issues: 1. Open https://connectpi.in/signup on your computer or secondary device. 2. Select Sign in with Pi Account under Desktop / Chrome / Any Browser . 3. Scan the generated QR code using your phone's camera to authorize securely via accounts.pinet.com . Never enter or share your 24 word Pi Passphrase! ConnectPi uses official Pi Network SDK OAuth protocols. Legitimate authentication never asks for your passphrase, private keys, or wallet seed phrase. Anyone asking for your 24 words is an unauthorized imposter attempting to steal your funds. 3. Still Unable to Log In? If you have completed all troubleshooting steps and still cannot authenticate: Check the official Pi Core Team status channels for network wide API maintenance. If your account registered via Google, you can log in directly at https://www.connectpi.in/login with your username or email and password. Reach out to our Pioneer support team with your registered Pi username and device model."
+  },
+  {
+    "id": "connectpi-web/plans-memberships/extend-your-membership",
+    "url": "/connectpi-web/plans-memberships/extend-your-membership",
+    "title": "How to Extend Your Plus or Pro Membership",
+    "summary": "Learn when the Extend 30 days option appears on Plus and Pro, how stacked dates work, and the 210-day paid-ahead limit.",
+    "category": "plans-memberships",
+    "categoryTitle": "Plans, Upgrades & Billing",
+    "product": "connectpi-web",
+    "productName": "ConnectPi Web",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "extend",
+      "renew",
+      "plus",
+      "pro",
+      "210-days",
+      "30-days"
+    ],
+    "headings": [
+      "When you can extend",
+      "How Extend checkout works",
+      "Rules & common blocks",
+      "Notice on durations, thresholds & limits"
+    ],
+    "body": "When you have an active Plus or Pro membership and your renewal window opens, you can stack another 30 days onto your plan before it expires—without losing a single hour of remaining time. When you can extend | Current Plan | Time Remaining | What /plans Shows | | | | | | Plus or Pro | Under 30 days left | Extend 30 days button (active) | | Plus or Pro | 30 days or more left | Current plan ( Extend appears under 30 days ) | | Plus or Pro | Would exceed 210 days ahead | Limit reached ( You can pay up to 210 days ahead ) | | Basic (Legacy) | Any duration | Basic cannot be extended on /plans (use /shop under 30 days left) | How Extend checkout works Open /plans . When your active Plus or Pro plan has fewer than 30 days left, tap Extend 30 days on your current plan card. Checkout opens with an Extend summary card displaying your current end date ( ends now ), your new stacked end date ( After extending ), and how many days out of 210 days you will be paid ahead. Checkout locks the live Pi/USD rate for 10 minutes . You can apply 1 valid CP Shop discount coupon and complete payment using Pi Network or Connect Pi Wallet . If you start an Extend checkout and go back without paying, opening Extend again reuses your existing open order until its 10 minute rate lock expires—preventing accidental duplicate orders. Rules & common blocks Different Plan Blocked ( \"Use Upgrade\" ): You cannot extend into a different tier at checkout. To move from Basic → Plus/Pro or Plus → Pro , use /plans/upgrade instead. Downgrades are not offered. 210 Day Paid Ahead Limit: You cannot queue more than 210 days ( 7 months ) ahead via Extend. Once your remaining time drops enough so remaining + 30 days \\ Values marked with an asterisk ( )—including the extension duration ( 30 days ), extend threshold ( under 30 days ), maximum paid ahead cap ( 210 days ), promotional discounts, and rate lock timer ( 10 minutes )—reflect live Connect Pi configuration as of December 15, 2026 . These values may increase, decrease, or change in the future; always verify the live /plans and /plans/checkout screens."
+  },
+  {
+    "id": "connectpi-web/plans-memberships/plans-overview-and-checkout",
+    "url": "/connectpi-web/plans-memberships/plans-overview-and-checkout",
+    "title": "Connect Pi Membership Plans (Basic, Plus & Pro) & Checkout",
+    "summary": "Compare Free, Basic, Plus, and Pro plan features, USD-to-Pi checkout rate locking, and payment methods on Connect Pi.",
+    "category": "plans-memberships",
+    "categoryTitle": "Plans, Upgrades & Billing",
+    "product": "connectpi-web",
+    "productName": "ConnectPi Web",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "plans",
+      "basic",
+      "plus",
+      "pro",
+      "checkout",
+      "pi-rate-lock",
+      "wallet"
+    ],
+    "headings": [
+      "Plan comparison (Free vs Basic vs Plus vs Pro)",
+      "Where to get each plan",
+      "How Plus & Pro checkout works",
+      "Notice on plan prices, rewards & limits"
+    ],
+    "body": "Connect Pi offers four membership levels: Free , Basic , Plus , and Pro . Whether you want higher Creator Rewards, longer posts, an ad free feed, or full access to CP Profile Studio , this guide explains what each tier includes and how checkout works. Plan comparison (Free vs Basic vs Plus vs Pro) | Feature | Free | Basic | Plus | Pro | | | | | | | | Base Pricing | Free | Legacy / 1,200 CP (1M) or 2,200 CP (2M) in CP Shop | $0.50 / month (converted to Pi) | $1.00 / month (converted to Pi) | | Creator Rewards | — | 0.05 π per 1,000 unique views | 0.1 π per 1,000 unique views | 0.1 π per 1,000 unique views | | Post Character Limit | 350 chars | 750 chars | 1,000 chars | 1,200 chars | | Media Sharing | Standard ( 1 file ) | Standard ( 3 files ) | Standard ( 3 files ) | Extended ( 5 files ) | | Verified Badge | — | Included | Included | Included | | Post Translation | — | Included | Included | Included | | Comment Translation | — | — | Included | Included | | Post Boosts | — | — | Monthly allowance | Higher monthly allowance | | CP Profile Studio | — | Limited ( 1 template ) | 3 templates | All 7+ templates | | Advertising | Web & App ads | Web & App ads | No Web ads (App shows ads) | No ads on Web or App | Where to get each plan Plus & Pro ( /plans ): Available directly for monthly USD anchored Pi checkout (payable via Pi Network or Connect Pi Wallet ). Active Plus and Pro members with fewer than 30 days left can also extend by 30 days from /plans . Basic ( /shop — CP Shop): Basic is closed to Pi purchases on /plans , but eligible members without an active Plus or Pro plan can activate 1 Month (30 days\\ ) or 2 Month (60 days\\ ) Basic passes using Connect Points (CP) on /shop . Tier Upgrades ( /plans/upgrade ): Active Basic or Plus members can convert remaining time into a higher tier without paying again. To use CP Profile Studio ( /@username Link Pages and custom blocks), your account needs an active Profile Card (one time 1 π activation). If you select Pro without an active Profile Card, Connect Pi prompts you with an optional quick activation step before checkout. How Plus & Pro checkout works Open /plans and tap Choose Plus or Choose Pro (or Extend 30 days if extending a current plan under 30 days ). Checkout automatically creates an order, applies any active promotional sale slots (such as a 20% seasonal sale), and locks the exact Pi/USD conversion rate for 10 minutes . Enter a private coupon code—or tap one of your redeemed CP Shop coupons ( 15% , 30% , or 50% off)—to recalculate your locked Pi total before paying. Limit 1 coupon per order. Choose Pi Network to confirm inside Pi Browser, or switch to Connect Pi Wallet to complete the purchase immediately using your 4 digit Wallet PIN . Your membership benefits activate as soon as confirmation completes. If your 10 minute lock expires before payment finishes, nothing is charged and any reserved coupon or sale slot is automatically released so you can start a fresh checkout. While a payment is pending, finish or cancel it before starting a Plan Upgrade. Notice on plan prices, rewards & limits \\ Values marked with an asterisk ( )—including Creator Reward payouts ( 0.05 π / 0.1 π per 1,000 views), post character and media limits ( 350 / 750 / 1,000 / 1,200 ), subscription USD pricing ( $0.50 / $1.00 ), promotional discounts, CP Shop costs ( 1,200 CP / 2,200 CP ), Profile Card fee ( 1 π ), template counts, and rate lock windows ( 10 minutes )—reflect live Connect Pi settings as of December 15, 2026 . These figures may increase, decrease, or change in future updates. Always check the live /plans and /shop screens for current pricing and limits."
+  },
+  {
+    "id": "connectpi-web/plans-memberships/upgrade-your-plan",
+    "url": "/connectpi-web/plans-memberships/upgrade-your-plan",
+    "title": "How Plan Upgrades Work (Basic to Plus/Pro & Plus to Pro)",
+    "summary": "Convert remaining Basic or Plus time into a higher Connect Pi tier at zero cost using live conversion ratios minus a 3% upgrade fee.",
+    "category": "plans-memberships",
+    "categoryTitle": "Plans, Upgrades & Billing",
+    "product": "connectpi-web",
+    "productName": "ConnectPi Web",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "upgrade",
+      "basic",
+      "plus",
+      "pro",
+      "conversion-ratio",
+      "fee",
+      "no-downgrade"
+    ],
+    "headings": [
+      "Supported upgrade paths & conversion ratios",
+      "Worked conversion examples",
+      "How to upgrade your plan",
+      "Blocked states & important rules",
+      "Notice on ratios, fees & limits"
+    ],
+    "body": "If you currently hold an active Basic or Plus membership, you can move up to a higher tier anytime on /plans/upgrade with no payment needed . Your remaining active days, hours, and minutes are converted automatically into the new tier. Supported upgrade paths & conversion ratios Upgrades always move upward ( Basic → Plus , Basic → Pro , or Plus → Pro ). Pro is the highest tier, and downgrades ( Plus → Basic or Pro → Plus ) are never offered. | Upgrade Path | Base Ratio (Before Fee) | Upgrade Fee | Minimum Converted Time | | | | | | | Basic → Plus | 30 Basic days = 15 Plus days ( 50% ) | 3% | 1 day | | Basic → Pro | 30 Basic days = 7.5 Pro days ( 25% ) | 3% | 1 day | | Plus → Pro | 30 Plus days = 15 Pro days ( 50% ) | 3% | 1 day | Connect Pi calculates conversions in exact integer milliseconds (conversion ratio first, then minus the 3% upgrade fee) and rounds down to whole minutes—so you always see the exact days, hours, and minutes you will receive before confirming. Worked conversion examples | Current Plan & Time Left | Target Tier | Final Time After 3% Fee | | | | | | Basic ( 30 days 0 hours 0 minutes ) | Plus | 14 days 13 hours 12 minutes | | Basic ( 30 days 0 hours 0 minutes ) | Pro | 7 days 6 hours 36 minutes | | Plus ( 30 days 0 hours 0 minutes ) | Pro | 14 days 13 hours 12 minutes | | Basic ( 365 days 0 hours 0 minutes ) | Plus | 177 days 0 hours 36 minutes | | Basic ( 365 days 0 hours 0 minutes ) | Pro | 88 days 12 hours 18 minutes | The 210 day paid ahead limit only applies to Extend purchases. Even if your Basic or Plus balance converts to more than 210 days (for example, 400 or 450 Basic days converting into Plus), the full remaining balance converts without capping—you simply cannot Extend again until under 30 days remain. How to upgrade your plan Go to /plans and tap Upgrade to Plus or Upgrade to Pro on the higher tier card to open /plans/upgrade . If you are on Basic, choose between Plus and Pro . Check your Time on current plan , After conversion , Upgrade fee (3%\\ ) , and final converted time. Tap Confirm upgrade to [Plan] , review the confirmation warning sheet, and confirm. All remaining subscription periods (including any queued Plus extensions) convert together immediately, and your new tier limits unlock right away. Blocked states & important rules Once confirmed, Plan Upgrades cannot be undone , downgraded, or refunded. All remaining time on your previous tier is marked converted and replaced by your new active tier. Open Payment in Progress ( \"Finish your open payment first\" ): If you started a Pi or Connect Pi Wallet checkout order that has not finished or expired yet, Upgrade is blocked until you complete or cancel that order on /plans/checkout . Minimum 1 Day Result: If your remaining time converts to under 1 day ( 24 hours ), the Upgrade button is disabled to protect you from losing small fractions of time. No Active Plan or Already on Pro: Only active Basic or Plus members see upgrade options. Free/expired accounts should choose Plus or Pro directly on /plans . Notice on ratios, fees & limits \\ Values marked with an asterisk ( )—including conversion ratios ( 50% and 25% ), the 3% upgrade fee, minimum converted duration ( 1 day ), extend thresholds ( 30 days ), and paid ahead limits ( 210 days )—reflect live Connect Pi settings as of December 15, 2026 . These settings may increase, decrease, or change in future updates. Always review the live calculation shown on /plans/upgrade before confirming."
+  },
+  {
+    "id": "connectpi-web/cp-shop-and-rewards/cp-shop-coupons-and-basic",
+    "url": "/connectpi-web/cp-shop-and-rewards/cp-shop-coupons-and-basic",
+    "title": "Using CP Shop: Discount Coupons & Basic Membership",
+    "summary": "Spend Connect Points (CP) in CP Shop to unlock Plus/Pro discount coupons or activate 1-month and 2-month Basic Membership passes.",
+    "category": "cp-shop-and-rewards",
+    "categoryTitle": "CP Shop, Coupons & Rewards",
+    "product": "connectpi-web",
+    "productName": "ConnectPi Web",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "cp-shop",
+      "coupons",
+      "basic-plan",
+      "connect-points",
+      "discounts"
+    ],
+    "headings": [
+      "1. Basic Membership passes (CP Only)",
+      "Eligibility & anti-abuse rules",
+      "2. Membership discount coupons",
+      "Notice on CP costs, discounts & limits"
+    ],
+    "body": "CP Shop ( /shop ) lets you spend your earned Connect Points (CP) —without ever touching your Pi wallet balance—to unlock Basic Membership passes or Plus & Pro discount coupons . 1. Basic Membership passes (CP Only) Basic is unavailable for new Pi purchases on /plans , so CP Shop is the dedicated way to activate or extend Basic using Connect Points: | Pass Option | Duration | CP Cost | | | | | | Basic Plan — 1 Month | 30 days | 1,200 CP | | Basic Plan — 2 Months | 60 days | 2,200 CP (save 200 CP ) | Eligibility & anti abuse rules No active Plus or Pro: If you currently have an active Plus or Pro plan, Basic purchases in CP Shop are blocked until your Plus/Pro plan expires. Basic extensions open under 30 days : If you are already on Basic , you can only extend with CP once strictly fewer than 30 days remain. When 30 days or more remain, the purchase sheet displays your exact expiry date and the date/time your extend window opens. No pending checkout orders: Finish or cancel any open Pi/Wallet checkout order before purchasing Basic with CP. Upgradeable anytime: Once activated, your Basic time works identically to any Basic membership—you can upgrade to Plus or Pro anytime on /plans/upgrade . 2. Membership discount coupons | Coupon | Discount | CP Cost | Validity & Usage | | | | | | | 15% OFF Coupon | 15% off Plus or Pro | 600 CP | 30 days • 1 use | | 30% OFF Coupon | 30% off Plus or Pro | 1,300 CP | 30 days • 1 use | | 50% OFF VIP Coupon | 50% off Plus or Pro | 2,500 CP | 30 days • 1 use | Open /shop and tap Buy on a Basic pass or Redeem on a discount coupon. The bottom sheet loads your live CP balance and eligibility on demand. Review your Current CP , Cost , and Remaining CP , then confirm. Your Pi balance is never touched. Coupon codes are saved in My Coupons (at the top right of /shop ) and automatically appear as one tap chips on /plans/checkout . Limit 1 coupon per order. CP spent to unlock 15% , 30% , or 50% discount coupons cannot be refunded once the code is issued. Only Basic Membership passes bought with CP are eligible for a 7 day pro rata remaining days refund (unless upgraded). Notice on CP costs, discounts & limits \\ Values marked with an asterisk ( )—including Basic pass costs ( 1,200 CP / 2,200 CP ), durations ( 30 days / 60 days ), extend thresholds ( under 30 days ), coupon prices ( 600 CP / 1,300 CP / 2,500 CP ), discount percentages ( 15% / 30% / 50% ), and coupon validity ( 30 days )—reflect live Connect Pi configuration as of December 15, 2026 . These values may increase, decrease, or change in future updates; always check /shop for live pricing."
+  },
+  {
+    "id": "connectpi-web/cp-shop-and-rewards/creator-rewards-and-pi-claim",
+    "url": "/connectpi-web/cp-shop-and-rewards/creator-rewards-and-pi-claim",
+    "title": "Creator Rewards & Claiming Pi from Post Views",
+    "summary": "Learn which membership tiers earn Pi per 1,000 unique daily post views, eligibility rules, and how to claim earnings to your wallet.",
+    "category": "cp-shop-and-rewards",
+    "categoryTitle": "CP Shop, Coupons & Rewards",
+    "product": "connectpi-web",
+    "productName": "ConnectPi Web",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "creator-rewards",
+      "pi-claim",
+      "views",
+      "earnings",
+      "wallet"
+    ],
+    "headings": [
+      "Reward rates by plan",
+      "Eligibility requirements for each claim",
+      "How to claim your Pi earnings",
+      "Notice on reward rates & thresholds"
+    ],
+    "body": "Creator Rewards lets active Basic , Plus , and Pro members convert verified daily unique post views into Pi (π) credited directly to their Connect Pi Wallet . Reward rates by plan | Membership Plan | Creator Rewards Rate | Daily Minimum Views | | | | | | Free | Not eligible | — | | Basic | 0.05 π per 1,000 unique views | 1,000+ unique views / UTC day | | Plus | 0.1 π per 1,000 unique views ( 2x vs Basic) | 1,000+ unique views / UTC day | | Pro | 0.1 π per 1,000 unique views ( 2x vs Basic) | 1,000+ unique views / UTC day | Eligibility requirements for each claim For any UTC calendar date to be claimable, all four conditions shown in Reward Breakdown must pass: 1. Completed UTC day: You can only claim for completed UTC dates (yesterday or earlier), not the current in progress UTC day. 2. Active membership on that date: Your account must have held an active Basic , Plus , or Pro subscription covering that UTC date. 3. Minimum 1,000 unique views: At least 1,000 verified unique post views must be recorded for that UTC day. 4. Unclaimed status: Each eligible UTC date can be claimed once. How to claim your Pi earnings Go to your Profile ( /profile/[username] ) and tap Claim Pi (or open /pi claim ) to view your active tier rate and daily calendar. Select a highlighted date on the calendar to load its Reward Breakdown , verified view count, and estimated Pi payout. Once all checks pass and the Claim button is enabled, tap it to credit the calculated Pi directly into your Connect Pi Wallet . You can inspect past claims on demand via Show History . Only verified unique views count toward Creator Rewards. Automated bot traffic, repeated self views, or artificial view manipulation are filtered out automatically and may lead to reward disqualification. Notice on reward rates & thresholds \\ Values marked with an asterisk ( )—including Creator Rewards payout rates ( 0.05 π for Basic and 0.1 π for Plus/Pro per 1,000 unique views) and the minimum daily view threshold ( 1,000+ unique views per UTC day)—reflect live Connect Pi configuration as of December 15, 2026 . These rates and thresholds may increase, decrease, or change in the future. Always check your live Creator Rewards screen for current rates."
+  },
+  {
+    "id": "connectpi-web/cp-shop-and-rewards/daily-checkin-and-cp-points",
+    "url": "/connectpi-web/cp-shop-and-rewards/daily-checkin-and-cp-points",
+    "title": "Earning CP Points (Daily Check-In, Streaks & History)",
+    "summary": "Earn Connect Points (CP) via daily check-ins and 7-day streaks, spend CP in CP Shop, and track your Redemption History.",
+    "category": "cp-shop-and-rewards",
+    "categoryTitle": "CP Shop, Coupons & Rewards",
+    "product": "connectpi-web",
+    "productName": "ConnectPi Web",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "daily-checkin",
+      "cp-points",
+      "streaks",
+      "redemption-history",
+      "wallet"
+    ],
+    "headings": [
+      "How to earn CP points",
+      "Spending CP & viewing Redemption History",
+      "Notice on CP rewards & limits"
+    ],
+    "body": "Connect Points (CP) are Connect Pi's in app reward points. You can earn CP every day through Daily Check In and 7 Day Streaks on /daily checkin , then spend your CP in CP Shop ( /shop ). How to earn CP points Open /daily checkin and tap Claim Today (+5 CP\\ ) . Check ins reset daily on UTC time, and your CP is credited immediately to your wallet. On the 7 Day Streak Machine , claim consecutive daily streak bonuses starting at +10 CP on Day 1, increasing each day ( +15 , +20 , +25 , +30 , +35 ) up to +50 CP on Day 7. Tap the eye icon inside the Wallet Balance card on /daily checkin (or visit /wallet ) to view your live CP balance anytime. Spending CP & viewing Redemption History Redeem Rewards → CP Shop ( /shop ): The Redeem Rewards tab on /daily checkin links directly to CP Shop , where you can spend CP on 1 Month / 2 Month Basic passes or Plus/Pro discount coupons without touching your Pi wallet. Redemption History: Open the Redemption History tab on /daily checkin and tap Show History to load your past CP membership redemptions—including both legacy rewards and new Basic Membership purchases from CP Shop. Connect Points earned through check ins, streaks, tasks, or referrals are strictly in app utility points. They cannot be transferred between accounts or redeemed for fiat cash. Notice on CP rewards & limits \\ Values marked with an asterisk ( )—including the Daily Check In reward ( +5 CP ) and 7 day streak payouts ( +10 CP to +50 CP )—reflect live Connect Pi configuration as of December 15, 2026 . Reward amounts may increase, decrease, or change in future updates; always check /daily checkin for live values."
+  },
+  {
+    "id": "connectpi-web/profile-card-and-studio/profile-card-and-cp-studio",
+    "url": "/connectpi-web/profile-card-and-studio/profile-card-and-cp-studio",
+    "title": "Activating Your 1 π Profile Card & Using CP Profile Studio",
+    "summary": "Unlock your public Link Page (/l/[username]) with a one-time 1 π Profile Card activation and customize templates in CP Studio.",
+    "category": "profile-card-and-studio",
+    "categoryTitle": "Profile Card & CP Profile Studio",
+    "product": "connectpi-web",
+    "productName": "ConnectPi Web",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "profile-card",
+      "cp-studio",
+      "link-page",
+      "templates",
+      "analytics"
+    ],
+    "headings": [
+      "Step 1: Activate your Profile Card (1 π one-time)",
+      "Step 2: Customize your page in CP Studio",
+      "Features & templates by membership tier",
+      "Privacy-safe Link Page analytics",
+      "Notice on fees, limits & analytics retention"
+    ],
+    "body": "CP Profile Studio ( /cp studio ) lets you build a customizable link in bio and creator portfolio page at /l/[username] (and username.connectpi.in ). To access CP Profile Studio and unlock tier features, your account first needs an active Profile Card . Step 1: Activate your Profile Card ( 1 π one time) Visit /profile card (from My Space → Profile Card in the sidebar) or choose the activation prompt before Pro checkout on /plans . Activate your Profile Card once for 1 π using Connect Pi Wallet or Pi Network . There are no recurring Profile Card renewal charges. Once active, tap Open CP Studio ( /cp studio ) to edit your Link Page blocks, theme, and publish updates live. Step 2: Customize your page in CP Studio Features & templates by membership tier | Feature / Block | Free / Basic (with Profile Card) | Plus | Pro | | | | | | | Templates | 1 layout ( Free ) | 3 templates | All 7+ templates + future releases | | Social Icons & Custom Links | Up to 10 icons & 25 links | Included | Included | | Banner / Cover & Profile Stats | — | Included | Included | | Affiliate Products | — | Included (up to 20 items) | Included | | Gallery 3x3, Video & Audio, Projects | — | — | Included | | Pi Tip Button & Contact Info | — | — | Included | | Music Player & Location Map | — | — | Included | Privacy safe Link Page analytics Your CP Studio Analytics tab tracks aggregate daily views, outbound link clicks, country codes, device types (mobile, tablet, desktop), and referrer hostnames—without storing visitor IP addresses or raw User Agent strings. Analytics and contact form submissions are automatically cleared after 6 months (180 days\\ ) . Inside /cp studio , use the Preview plan toggle ( Free , Plus , Pro ) at the top right to see how different templates and blocks look on your Link Page before upgrading on /plans . Notice on fees, limits & analytics retention \\ Values marked with an asterisk ( )—including the one time Profile Card fee ( 1 π ), template allowances ( 1 / 3 / all 7+ ), block limits ( 10 social icons, 25 custom links, 20 affiliate products), and analytics retention ( 180 days )—reflect live Connect Pi settings as of December 15, 2026 . These values may increase, decrease, or change in future updates; always check /profile card and /cp studio for current limits."
+  },
+  {
+    "id": "connectpi-app/getting-started/create-account-in-app",
+    "url": "/connectpi-app/getting-started/create-account-in-app",
+    "title": "How to create an account with email, username and password",
+    "summary": "Create your Connect Pi account in the app step by step: full name, email, a unique username with at least 2 numbers, a password of at least 6 characters, country, and an optional referral code.",
+    "category": "getting-started",
+    "categoryTitle": "Installation & setup",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "sign-up",
+      "create-account",
+      "register",
+      "new-user",
+      "username",
+      "referral"
+    ],
+    "headings": [
+      "Before you start",
+      "Create your account step by step",
+      "If the form shows an error",
+      "After your account is created",
+      "Already have an account? Or prefer Pi?"
+    ],
+    "body": "Creating a Connect Pi account with your email, username, and password takes only a couple of minutes. This guide explains every field on the real sign up form, the exact rules for your username and password, and what to do if the form shows an error — so you can get it right the first time. At the top of the sign up screen you will see Sign up with Pi Account and Open Pi Browser Link . If you already use Pi, you do not need this form at all — Connect Pi creates your account as part of signing in with Pi. See How to log in or sign up with Pi inside the app and How to log in or sign up with Pi Browser. This guide is for the OR SIGN UP WITH DETAILS form below those buttons. Before you start Have these ready: Your full name — the name other people will see on your profile. An email address you can access — it must be valid, and it cannot already belong to another Connect Pi account. A username idea — it must be unique (nobody else can have it) and it must include at least 2 numbers , for example pioneer 12 . A password — at least 6 characters . Longer is better. Your country , and your referral code only if a friend invited you (optional). Create your account step by step The screenshot below shows the full form in two parts: start on the left screen, then scroll down and the form continues as shown on the right. The numbers match the steps. Open the Connect Pi app. On the log in screen, tap Create account at the bottom ( New here? Create account ). The Create Account form opens. Scroll past the Pi buttons to the OR SIGN UP WITH DETAILS section — that is the form this guide covers. Tap Full Name (marker 1 ) and type the name you want shown on your profile, for example John Doe . This is the name other people see when you post and comment. Tap Email Address (marker 2 ) and type your email, for example example@email.com . Check the spelling carefully, especially the part after the @ sign. The email must be a real, valid address, and it must not already be used by another Connect Pi account. This email also helps you recover your account if you ever forget your password, so use an inbox you actually check. Tap Username (marker 3 ) and type the username you want, for example pioneer 12 . Two rules apply here, and both must pass: Unique: nobody else on Connect Pi can already have the same username. At least 2 numbers: your username must include two or more digits, like the 12 in pioneer 12 . A username with no numbers, or only one number, will be rejected. This username is what you will type each time you log in, so pick something you are happy to keep and easy to type. Scroll down and tap Password (marker 4 ). Your password must be at least 6 characters long. Use something stronger than the minimum if you can — a mix of letters and numbers that you do not use on other important accounts. Tap the eye icon on the right of the field if you want to see what you typed and check it. Tap Confirm Password (marker 5 ) and type exactly the same password again. Both fields must match character for character, including capital letters. If they do not match, the form will not accept them — retype both slowly. Tap Country (marker 6 ), where it says Select your country , and choose the country you live in from the list. Referral Code (Optional) (marker 7 ) is only for new users who were invited by a friend. If someone invited you, type their username or code here — the field says Inviter's Username or Code . If you opened Connect Pi from an invite link, the code may already be filled in for you automatically. If nobody invited you, leave this field completely blank. An empty referral field never blocks sign up. Remember this device (marker 8 ) is already ticked. Leave it ticked on your own phone: the app saves your login so you can sign in with one tap next time, for up to 90 days. Untick it on a shared or borrowed phone. Tap the (i) icon next to it to read what it does. Check everything once more — especially your email, username, and password — then tap Create Account (marker 9 ). By continuing, you agree to the Terms and Privacy Policy shown under the button. If all fields pass, your account is created and you are signed in straight away. If the form shows an error Do not start over. Read the error, fix only that field, and submit again. These are the common ones: Username already taken / not available. Someone else already has that exact username. Change it a little — add or change the numbers, or add a word — and keep at least 2 numbers in it. For example, if pioneer 12 is taken, try pioneer 128 or mypioneer 12 . Username must include numbers. Your username has fewer than 2 numbers. Add digits until it has at least two, for example change pioneer to pioneer 12 . Email already used / already registered. An account with that email already exists — most likely your own from an earlier sign up. Do not create a second account. Go back and log in with that email and your password. If you cannot remember the password, use Forgot Pa"
+  },
+  {
+    "id": "connectpi-app/getting-started/install-the-app",
+    "url": "/connectpi-app/getting-started/install-the-app",
+    "title": "Installing the ConnectPi Android App from Google Play Store",
+    "summary": "Step-by-step guide to installing the official ConnectPi Android app, choosing custom usernames, configuring permissions, and connecting your Pi account.",
+    "category": "getting-started",
+    "categoryTitle": "Installation & setup",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "android",
+      "play-store",
+      "download",
+      "install",
+      "custom-username",
+      "permissions"
+    ],
+    "headings": [
+      "1. Why Download the Android App?",
+      "2. Installation via Google Play Store",
+      "3. Account Setup & Custom Username Selection",
+      "4. App Permissions Guide",
+      "5. System Requirements & Specifications"
+    ],
+    "body": "The native ConnectPi Android App delivers the fastest mobile social experience for Pioneers worldwide, featuring real time push notifications, offline feed caching, daily reward streak reminders, and custom username creation. 1. Why Download the Android App? While ConnectPi Web is accessible from any desktop or mobile browser, the native Android app unlocks exclusive mobile benefits: Custom Username Selection: Choose your own unique Pioneer handle (e.g. @pioneer alex ) during registration, rather than receiving an auto generated username. Instant Push Alerts: Get real time notifications when Pioneers mention you, comment on your posts, or send peer messages. Daily Check in & Quests: Never miss your daily CP token claim with streak reminder notifications. Integrated Camera & Media: Snap photos and record videos directly inside the post editor without leaving the application. 2. Installation via Google Play Store Follow these steps to install the official app safely on your Android device: Open the official ConnectPi store page on your Android smartphone: 👉 Download Connect Pi on Google Play Store (Package ID: in.connectpi.app | Verified Developer: Connect Pi) Tap the green Install button. The Play Store will verify the package signature and download the application ( 30–45 MB). Once installation finishes, tap Open or launch the Connect Pi app icon from your home screen or app drawer. 3. Account Setup & Custom Username Selection When you launch ConnectPi for the first time, you can sign in with your existing account or create a brand new Pioneer profile: Choose Sign up with Google or Continue with Pi Network . Unlike the web onboarding flow which assigns an automatic handle, the Android app provides an interactive Username Picker : Choose a unique handle (e.g. yourname or pioneer crypto ). Usernames can contain lowercase alphanumeric letters, digits, and underscores. ConnectPi will check availability in real time. Add your display name, a brief bio introducing yourself to the community, and upload a profile avatar. 4. App Permissions Guide To deliver core community features, ConnectPi requests standard Android runtime permissions. Here is why each permission is required: | Permission | Category | Purpose in ConnectPi | Mandatory? | | | | |: :| | POST NOTIFICATIONS | Notifications | Delivers instant alerts for daily CP check in rewards, mentions, and incoming direct messages. | Recommended | | CAMERA | Media Capture | Allows taking live photos and short videos directly within the post composer. | Optional | | READ MEDIA IMAGES | Storage / Gallery | Required to select and upload photos or screenshots from your photo gallery. | Recommended | | ACCESS COARSE LOCATION | Location | Powers the optional Locality Feed and regional Pioneer marketplace discovery. | Optional | You can manage or revoke optional permissions (such as Location or Camera) at any time from your device's Settings Apps Connect Pi Permissions . 5. System Requirements & Specifications Operating System: Android 8.0 (API Level 26) or higher (Android 9.0+ recommended). Free Storage Space: Minimum 50 MB for app installation and media cache. Internet Connectivity: Stable 4G, 5G, or Wi Fi connection. Package Identifier: in.connectpi.app Always verify that you are downloading ConnectPi with the exact package ID in.connectpi.app on the official Google Play Store. Never install APK files from untrusted third party websites or Telegram groups. Remember: ConnectPi will never ask for your 24 word Pi wallet passphrase."
+  },
+  {
+    "id": "connectpi-app/getting-started/log-in-with-passkey",
+    "url": "/connectpi-app/getting-started/log-in-with-passkey",
+    "title": "How to log in with a passkey",
+    "summary": "Log in to the Connect Pi app with your passkey using your fingerprint or screen lock, from the Welcome back screen or the Continue with passkey button, and fix No passkey found.",
+    "category": "getting-started",
+    "categoryTitle": "Installation & setup",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "passkey",
+      "login",
+      "fingerprint",
+      "continue-with-passkey",
+      "android"
+    ],
+    "headings": [
+      "Before you start: you need a passkey first",
+      "Way 1: Welcome back — Continue as your name",
+      "More than one account saved? Choose an account",
+      "Way 2: Continue with passkey on the log-in screen",
+      "If passkey login does not work",
+      "\"No passkey found on this phone\"",
+      "I cancelled the fingerprint prompt",
+      "My passkey is on my other phone",
+      "My passkey was deleted",
+      "Still having trouble? Try another method"
+    ],
+    "body": "If you have set up a passkey, logging in to Connect Pi takes one tap and your fingerprint — no password to type and no waiting for Pi Browser. This guide shows the two ways to log in with a passkey, how to choose when more than one account is saved on your phone, and exactly what to do if the app says no passkey was found. Before you start: you need a passkey first Passkey login only works if a passkey has already been set up for your account. If you have never set one up, or you are on a phone where it is not available, first read How to set up a passkey — setup takes under a minute right after a fresh login, or later from Settings , then Passkeys . Also make sure your phone has a working internet connection, and that your fingerprint or screen lock works on the phone itself. Android uses that same fingerprint, face, PIN, or pattern to confirm it is you. There are two ways in with a passkey, depending on what your phone shows when you open the app: 1. Welcome back — your account is saved on this phone, so you tap Continue as your name. 2. Continue with passkey — you are on the full log in screen, so you tap that button and pick your passkey. Both end the same way: Android asks for your fingerprint or screen lock, and you are in. Way 1: Welcome back — Continue as your name If your account is saved on this phone and uses a passkey, opening Connect Pi shows Welcome back with your name and username. The screen tells you what will happen: \"Your session ended. Confirm it is you with your fingerprint or screen lock.\" Check the name and username are yours, then tap the yellow Continue as button (marker 1 ). The small fingerprint icon on the button tells you this account will ask for your fingerprint or screen lock. Android shows its own confirmation sheet. Touch the fingerprint sensor, or use your face, PIN, or pattern if your phone asks for that. The check happens on your phone — Connect Pi never sees your fingerprint. As soon as the check passes, Connect Pi logs you in. No password, no Pi Browser. If you tapped Continue as by mistake, or the account shown is not yours, tap Use another account (marker 2 ) instead to reach the full log in screen. More than one account saved? Choose an account If several accounts are saved on the phone, Connect Pi shows Choose an account instead. Each account card has a small label (pill) showing how that account logs in: Passkey accounts open with your fingerprint, and Saved login accounts open in one tap — the screen says this in plain words under the list. Look at the name and username on each card (marker 1 ), and check the label on the right (marker 2 ). For passkey login, pick the account whose label says Passkey . In the screenshot both labels say Saved login — on your phone, an account with a passkey set up shows Passkey there instead. Tap your account card, then confirm with your fingerprint or screen lock when Android asks. You go straight into that account. Tap Use another account (marker 3 ) to open the full log in screen, then use Continue with passkey as shown in Way 2 below, or log in with Pi or your password. Way 2: Continue with passkey on the log in screen If no account is saved on this phone — for example on a new phone, or after tapping Use another account — you see the full Log in screen. The passkey option is the first button at the top. Tap Continue with passkey (marker 1 ). Do not type anything in the username and password fields — they are for the other login method. Android shows a sheet from Google Password Manager asking you to choose a saved passkey. This sheet is drawn by Android, not by Connect Pi, so it may look a little different on your phone. If more than one passkey is listed, tap the one with your username (marker 1 below) so it is selected, then tap Continue (marker 2 ). If only one passkey is listed, it is usually already selected. Touch the fingerprint sensor, or use your face, PIN, or pattern. As soon as Android confirms it is you, Connect Pi logs you in — that is the whole login. If the picker lists more than one passkey, check the username before you tap Continue . Picking someone else's passkey will try to log you in to their account, and the fingerprint check is for that passkey — cancel and start again with your own if you picked the wrong one. If passkey login does not work \"No passkey found on this phone\" This screen means Connect Pi could not find a passkey to log you in with on this phone. The message says it plainly: \"Log in with Pi or your password first. After that you can set up a passkey for next time.\" You are not locked out — the screen gives you three ways forward. Continue with Pi (marker 2 ) — log in with your Pi account. Best if you joined with Pi or do not remember a password. See How to log in or sign up with Pi inside the app. Use username and password (marker 3 ) — type your username or email and password. See How to log in with username and password. Try passkey again (marker 4 ) — worth one tap if you believe the pa"
+  },
+  {
+    "id": "connectpi-app/getting-started/log-in-with-pi-browser",
+    "url": "/connectpi-app/getting-started/log-in-with-pi-browser",
+    "title": "How to log in or sign up with Pi Browser",
+    "summary": "Log in or create your account through Pi Browser: open the app link, approve, come back signed in — plus what to do if Pi Browser does not open.",
+    "category": "getting-started",
+    "categoryTitle": "Installation & setup",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "pi",
+      "login",
+      "sign-up",
+      "pi-browser",
+      "app-link",
+      "referral"
+    ],
+    "headings": [
+      "Before you start",
+      "Open in Pi Browser step by step",
+      "If Pi Browser does not open",
+      "Watch the full flow on video",
+      "If something else goes wrong",
+      "Still having trouble logging in? Try another method"
+    ],
+    "body": "If signing in inside the app does not work for you, Connect Pi has a second Pi method: Open in Pi Browser . You tap Continue with Pi , choose the Pi Browser option, approve in Pi Browser, and the app brings you back signed in. Like the in app method, it logs you in if you already have an account and creates your account automatically if you are new — there is no separate sign up form. You do not need to choose between logging in and signing up. Connect Pi checks for you: if you already have an account, you are logged in; if you are new, your account is created automatically as part of signing in. Before you start Install Pi Browser on this phone and make sure you are signed in to your own Pi account inside it. The approval happens there, so the account signed in to Pi Browser is the account you will enter Connect Pi with. Keep your phone's internet on. Pi Browser and the Connect Pi app both need it to complete the sign in. If a friend invited you and you are new , keep their referral code or username ready. It is optional — you can join without one. Decide about Remember this device before you leave the app: leave it ticked on your own phone for one tap sign in next time, and untick it on a shared or borrowed phone. Your choice is remembered when you come back from Pi Browser. Open in Pi Browser step by step The numbers in the screenshot below match the steps. The left screen is the log in screen; the right screen is what opens when you tap Continue with Pi . Open the Connect Pi app. On the Log in screen, tap Continue with Pi (marker 1 ). The Continue with Pi screen opens: \"Pick how to sign in. Both open the same Connect Pi account.\" Set this before you leave the app. Referral code (optional) (marker 3 ) is only for new users invited by a friend — tap the (i) icon to read: \"Only for new users. Leave this blank if you already have an account or do not have an invite code.\" If you arrived through an invite link, the code may already be filled in, marked Auto detected from your invite link . Clear it with the × if you do not want to use it. An invalid code is safely ignored and never blocks sign in. Remember this device (marker 4 ) is already ticked. Leave it ticked on your own phone for one tap sign in for up to 90 days — tap the (i) icon to read what it does — and untick it on a shared phone. Set it here: your choice is saved and still applies after you return from Pi Browser. Tap the second option, Open in Pi Browser (marker 2 ). Under it, the app says: \"Use this if the first option does not work.\" Pi Browser now opens the Connect Pi App Link page for you. If Pi Browser does not open, do not worry — follow If Pi Browser does not open below and open the link yourself. In Pi Browser, the App Link page says: \"Securely connect your web session to the Connect Pi mobile app.\" It works through three checks — Authenticate with Pi Network , Link credentials to mobile app , and Open Connect Pi app — and may briefly show Initializing... or Authenticating with Pi . Wait for the checks, then tap Connect to Mobile App (marker 1 in the next screenshot). Approve any Pi request Pi Browser shows you, and check that the Pi username shown is yours. The Connect Pi app opens again with an Auto Login Request : \"We detected a login request from the web portal. Please verify the credentials below to log in.\" Check the USERNAME shown is your account, then tap Continue to Login (marker 2 ). If the username is not yours, tap Cancel & Go Back instead and check which Pi account is signed in to Pi Browser. The app shows Verifying Web Session... for a few seconds, then Authenticated! — \"Login was authorized successfully. Redirecting you to the home feed now...\" (marker 3 ). Keep the app open and let it finish. You land on your home feed: logged in if you already had an account, or with your new account just created if this was your first time. The three screens below show the Pi Browser part of the flow, in order. A few seconds after a successful Pi Browser sign in, the app shows Log in faster with a passkey . Tap Set up passkey and finish the setup. Next time you can log in with your fingerprint or screen lock — no password and no waiting for Pi Browser — and on a new phone the passkey can come along with your Google account, so it helps you on any device. Pi and password login keep working as a backup. The full process is explained in How to set up a passkey. If Pi Browser does not open Sometimes tapping Open in Pi Browser does not work as expected. When that happens, the app shows a warning banner: \"Pi Browser did not open — This happens sometimes. Tap Try again, or switch to the other option above. Your account is safe.\" Your account really is safe — nothing has gone wrong with it, and no sign in has been half completed. Work through these options in order: Tap Try again on the banner to have another go at opening Pi Browser. This often works on the second attempt. If it opens, continue from step 5 above. If Pi Browser still will not "
+  },
+  {
+    "id": "connectpi-app/getting-started/log-in-with-pi-in-app",
+    "url": "/connectpi-app/getting-started/log-in-with-pi-in-app",
+    "title": "How to log in or sign up with Pi inside the app",
+    "summary": "Use Continue with Pi and Sign in inside Connect Pi to log in or create your account with Pi, add an optional referral code, approve the sign-in, and fix common problems.",
+    "category": "getting-started",
+    "categoryTitle": "Installation & setup",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "pi",
+      "login",
+      "sign-up",
+      "pi-oauth",
+      "referral"
+    ],
+    "headings": [
+      "Watch the full flow on video",
+      "Before you start",
+      "Sign in inside Connect Pi step by step",
+      "What Remember this device does with Pi",
+      "If something goes wrong",
+      "Still having trouble logging in? Try another method"
+    ],
+    "body": "If you use Pi, you can get into Connect Pi without typing a username or password. Tap Continue with Pi , choose Sign in inside Connect Pi , approve the sign in with Pi, and you are in. This is the quickest Pi method for most people, and it works the same whether you already have a Connect Pi account or are joining for the first time. You do not need to choose between logging in and signing up. Connect Pi checks for you: if you already have an account, you are logged in; if you are new, your account is created automatically as part of signing in. There is no separate sign up form to fill in. Watch the full flow on video Prefer to watch? This short video shows every step — Continue with Pi, approving in Pi Browser, returning to the app with Recent apps, waiting a few seconds, and setting up a passkey for easy fingerprint login next time. The written steps below explain the same flow in detail. Before you start Keep your Pi account ready. You will approve the sign in through Pi, so make sure you can open Pi on this phone. Make sure your phone has a working internet connection. The app needs internet to talk to Pi and to complete your sign in. If a friend invited you and you are new , keep their referral code or username ready. It is optional — you can join without one. Decide about Remember this device before you continue: leave it ticked on your own phone for one tap sign in next time, and untick it on a shared or borrowed phone. Sign in inside Connect Pi step by step The numbers in the screenshot below match the steps. The left screen is the log in screen; the right screen is what opens when you tap Continue with Pi . Open the Connect Pi app. On the Log in screen, tap Continue with Pi (marker 1 ). The Continue with Pi screen opens. At the top it says: \"Pick how to sign in. Both open the same Connect Pi account.\" Below the two options you will see Referral code (optional) (marker 3 ), with a field that says Inviter's Username or Code (Optional) . It is only for new users who were invited by a friend. Tap the small (i) icon next to it and you will see: \"Only for new users. Leave this blank if you already have an account or do not have an invite code.\" If you opened Connect Pi from someone's invite link, the code may already be filled in for you, marked Auto detected from your invite link — just leave it as it is. If you do not want to use the code shown, tap the × to clear it before continuing. If nobody invited you, leave the field completely blank — an empty referral field never blocks sign in. Remember this device (marker 4 ) is already ticked, with a small (i) icon next to it. Leave it ticked if this is your own phone and you want one tap sign in next time. Tap the (i) icon and you will see: \"One tap sign in for up to 90 days. Remove it any time in Settings.\" Untick it on a shared or borrowed phone, because anyone holding your unlocked phone could tap to sign in as you. Set this choice now, before you continue — the app remembers it even if Pi asks you to approve in Pi Browser. Tap the first option, Sign in inside Connect Pi (marker 2 ). Under it, the app says: \"Opens Pi sign in in this app. Quickest for most people.\" The Pi sign in now starts from inside Connect Pi — you do not need to type a username, email, or password. A Sign in with Pi screen opens and shows Preparing your sign in... Give it a few seconds and do not tap back. Pi may then show Continue in the Pi Browser to approve the sign in with an Open Pi Browser button (marker 1 in the next screenshot). That is normal: tap Open Pi Browser so Pi can confirm it is really you. Pi shows Sign in to Connect Pi and lists what Connect Pi will receive from your Pi account: Authenticate (confirm your Pi identity), your Username , and your Wallet address . It also says: \"Connect Pi only receives what you allow above. Pi never shares your password.\" Read the username carefully and make sure it is your Pi account. Then tap Allow (marker 2 in the next screenshot). If it is not your account, tap Decline instead and start again with the correct Pi account. After you allow, Pi shows Signed in to Connect Pi — \"Return to your browser to continue.\" Tap Close (marker 3 ) if the screen asks, and return to the Connect Pi app. You may briefly see Approve the sign in on your phone... , Signing you in... , or Verifying Pi Account... while the app finishes. Keep the app open and wait — do not start the sign in again. Connect Pi opens your home feed, with a Welcome to Connect Pi! message. If this was your first time, your new account has just been created for you. If you already had an account, you are back in it with everything as you left it. The four screens below show the approval part of the flow, in order. A few seconds after a successful Pi sign in, the app shows Log in faster with a passkey (marker 4 above). Tap Set up passkey and finish the setup. Next time you can log in with your fingerprint or screen lock — no password and no waiting for Pi Browser — and on a new "
+  },
+  {
+    "id": "connectpi-app/getting-started/log-in-with-username-password",
+    "url": "/connectpi-app/getting-started/log-in-with-username-password",
+    "title": "How to log in with username and password",
+    "summary": "Log in to the Connect Pi app with your username or email and password, understand Remember this device, fix a login error, and reset your password if you still cannot get in.",
+    "category": "getting-started",
+    "categoryTitle": "Installation & setup",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "login",
+      "username",
+      "password",
+      "saved-login",
+      "forgot-password"
+    ],
+    "headings": [
+      "Before you start",
+      "Log in step by step",
+      "What Remember this device does",
+      "After you log in: the passkey option",
+      "If login does not succeed",
+      "If your saved login has expired",
+      "Still having trouble logging in? Try another method"
+    ],
+    "body": "If you already have a Connect Pi account, you can log in with your username (or email) and password in under a minute. This guide shows every step on the real log in screen, explains the Remember this device checkbox, and — just as important — tells you exactly what to do if you tap Log In and it does not work. Before you start You need an existing Connect Pi account. If you are new here, first read How to create an account with email, username and password, or join with Pi using the options at the end of this guide. Keep your username or email and your password ready. The password is case sensitive, so capital and small letters must match exactly. Make sure your phone has a working internet connection. Without internet, the app cannot check your details and login will fail even if everything you typed is correct. Log in step by step The numbers in the screenshot below match the steps. Open the Connect Pi app. On the Log in screen, ignore the Continue with passkey and Continue with Pi buttons at the top for now — this guide uses the password form below or use your password . Tap the Username or Email field (marker 1 ) and type your username exactly as you created it, or type the email address you signed up with. Do not leave a space before or after it. Tap the Password field (marker 2 ) and type your password. If you want to check what you typed, tap Show on the right side of the field to reveal the password, and tap Hide to cover it again. Checking with Show is the fastest way to catch one wrong character. Below the password you will see Remember this device (marker 3 ), already ticked, with a small (i) icon next to it. Leave it ticked if this is your own phone and you want one tap sign in next time. Untick it if the phone is shared or borrowed. The next section explains exactly what this checkbox does. Tap the yellow Log In button (marker 4 ). If your details are correct, you go straight into the app. If an error appears instead, do not keep tapping — follow the checking steps in If login does not succeed below. What Remember this device does When Remember this device is ticked, the app saves your login on this phone. Next time you open the app, you can sign in with one tap instead of typing your password again. Tap the (i) icon next to the checkbox and you will see this message: \"One tap sign in for up to 90 days. Remove it any time in Settings.\" It lasts up to 90 days, and renews as you use it. Each time you sign in with your saved login, the 90 days start over. If you use the app regularly, you will rarely need your password. It only works on this phone. On a different phone, you log in normally the first time. You stay in control. You can remove a saved login at any time in Settings. See How to use saved login (one tap login) and saved accounts. Only use it on your own phone. Anyone holding your unlocked phone could tap to sign in as you. On a shared device, untick the box before you log in. If you later set up a passkey on this phone, you will not need Remember this device — the passkey gives you fast sign in with your fingerprint, face, or screen lock, and setting it up replaces the saved login on that phone. After you log in: the passkey option A few seconds after a successful username and password login, the app may show a screen offering to set up a passkey, with Set up passkey and Not now buttons. A passkey lets you sign in with your fingerprint, face, or screen lock instead of typing a password every time. Nothing is forced. Tap Not now to carry on using the app as normal, or tap Set up passkey for faster sign in next time. The full process is explained in How to set up a passkey. This prompt appears after a fresh login like this one — it does not appear when you sign in with a saved login or with a passkey. If login does not succeed You tapped Log In and saw an error, or you stayed on the log in screen. Work through these checks in order — most login errors are one small typing mistake. Read the Username or Email field character by character. Common mistakes: one wrong letter, a missing number or underscore in the username, the wrong email address, or an extra space at the start or end (phone keyboards sometimes add one). Also make sure you are using the account you actually created — if you joined with Pi, this password form may not be your way in at all (see the other methods at the end). Tap Show next to the password and read it slowly. Passwords are case sensitive: Connect123 and connect123 are different passwords. Check capital letters, numbers, and symbols, and make sure auto capitalise did not change the first letter. If the password looks wrong, clear the field and type it again carefully. After fixing anything you found, tap Log In again. Also confirm your internet connection is working — try opening any website. If the connection was the problem, login should now succeed. If you have checked your username, email, and password carefully and login still fails, your password is probably"
+  },
+  {
+    "id": "connectpi-app/account/forgot-password-in-app",
+    "url": "/connectpi-app/account/forgot-password-in-app",
+    "title": "How to reset your password",
+    "summary": "Forgot your Connect Pi password? Send yourself a reset link from the app, set a new password from your email, and see what to do if you joined with Pi and never set a password.",
+    "category": "account",
+    "categoryTitle": "Account & login",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "password",
+      "forgot-password",
+      "reset",
+      "email",
+      "login",
+      "pi"
+    ],
+    "headings": [
+      "Before you start",
+      "Step 1: Ask for the reset link in the app",
+      "Step 2: Open the reset email",
+      "Step 3: Set your new password",
+      "Joined with Pi? You may not have a password",
+      "Watch the full flow on video",
+      "Troubleshooting",
+      "Still having trouble? Try another method"
+    ],
+    "body": "Forgot your Connect Pi password? Do not keep guessing. From the log in screen you can send yourself a reset link by email , set a new password, and log in again in a few minutes. This guide shows the full flow on the real screens, including the email part, and explains what to do if you joined with Pi and may not have a password at all. Before you start You need access to the email address linked to your Connect Pi account . The reset link is sent to that email — there is no other way to receive it. Keep your phone's internet on. The app needs internet to send the request, and you need it again to open the email link. Act quickly once the email arrives: the reset link is valid for 30 minutes only. If you joined with Pi and never set a password, read the Pi section below first — resetting may not be what you need. Step 1: Ask for the reset link in the app The numbers in the screenshot below match the steps. The left screen is the log in screen; the right screen is what opens next. Open the Connect Pi app. On the Log in screen, tap Forgot Password? (marker 1 ) — it sits on the right side, next to Remember this device , above the yellow Log In button. The Forgot Password? screen opens with the message: \"Enter your email address and we'll send you a link to reset your password.\" Tap the Email Address field (marker 2 ) and type the email address you signed up with. Check it letter by letter — no extra space at the start or end. A wrong email is the most common reason the reset email never arrives. Before you send, look at the Joined with Pi? card at the bottom (marker 4 ). It says: \"You may not have a password at all. Go back and use Continue with Pi, or your passkey.\" If you joined with Pi and never set a password, stop here and use Continue with Pi instead — see the Pi section below. Tap the yellow Send Reset Link button (marker 3 ). The app shows a Request Sent message and moves to the Check Your Email screen. The Request Sent message says: \"If an account with this email exists, a password reset link has been…\" The app shows this same message even if the email you typed has no account. So if no email arrives, do not assume the app is broken — first re check that you typed the exact email linked to your account. Step 2: Open the reset email After sending, the app shows Check Your Email : \"A password reset link has been sent to your email. Please check your inbox and spam folder. Click the link in the email to create a new password.\" You do not need to stay in the app — the Back to Login button (marker 1 ) is only for returning later. Open your email app and look for a message from Connect Pi with the subject Your Connect Pi Password Reset Link . If it is not in your inbox within a few minutes, check Spam and Promotions as well. The email greets you by username and says you recently requested to reset your password for your Connect Pi account. Tap the blue Reset Your Password button in the email. Remember: this link is valid for 30 minutes . If it has expired, go back to the app and tap Send Reset Link again for a fresh email. If you did not request a password reset, do not tap the button. The email itself asks you to contact contact@connectpi.in immediately in that case. Also, resetting your Connect Pi password never needs your Pi passphrase — never share your 24 word Pi passphrase with anyone. Step 3: Set your new password The email button opens the Set New Password screen: \"Please enter and confirm your new password below.\" In the New Password field (marker 2 ), type the new password you want. The screen checks it live: it must be at least 8 characters . In Confirm New Password (marker 3 ), type exactly the same password again. The second check, Passwords match , must pass too. The Reset Password button stays inactive until both checks — at least 8 characters, and passwords match — are green. Tap Reset Password (marker 4 ). When it succeeds you see Password Reset! — \"Your password has been changed successfully. You can now log in with your new password.\" Tap Go to Login , then log in with your username or email and your new password. The old password no longer works. If you need a reminder of the normal log in steps, see How to log in with username and password. After this fresh log in, the app may offer to set up a passkey . That is optional but recommended — next time you can log in with your fingerprint instead of typing a password. See How to set up a passkey. Resetting your password does not delete any passkey you already have; passkeys keep working exactly as before. Joined with Pi? You may not have a password If you joined Connect Pi with Pi, you may never have set a Connect Pi password, so there may be nothing to reset. The Joined with Pi? card on the Forgot Password screen says it plainly: \"You may not have a password at all. Go back and use Continue with Pi, or your passkey.\" So instead of resetting: Go back to the log in screen with Back to Login . Tap Continue with Pi and log in with Pi as usual,"
+  },
+  {
+    "id": "connectpi-app/account/log-out-and-remove-device",
+    "url": "/connectpi-app/account/log-out-and-remove-device",
+    "title": "How to log out, log out everywhere, or remove your account from this device",
+    "summary": "Choose between Log out, Log out from all devices, and removing an account from this device — and see exactly what stays on your phone each time.",
+    "category": "account",
+    "categoryTitle": "Account & login",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "log-out",
+      "remove-device",
+      "saved-login",
+      "passkey",
+      "android"
+    ],
+    "headings": [
+      "The log out sheet",
+      "Option 1: Log out (keep one-tap login)",
+      "Option 2: Log out from all devices",
+      "Option 3: Remove your account from this device",
+      "From the Welcome back screen",
+      "From Settings",
+      "What stays and what is removed",
+      "Your passkey is never deleted by logging out",
+      "If your phone is lost or stolen",
+      "Problems and what to do",
+      "Still having trouble? Try another method"
+    ],
+    "body": "There are three different ways to leave your account on a phone, and they do different things. This guide explains each one so you can pick the right one — especially the difference between simply logging out and removing your account from the device. The log out sheet When you choose to log out — from your Profile, from Settings, or from the session expired message in Rewards — Connect Pi shows a log out sheet. It names your account at the top, for example Log out of @yourusername? , and tells you what will happen: \"Your account stays saved on this phone, so you can come back with one tap.\" The sheet has three options: Log out (marker 1 ) — signs you out on this phone, but keeps your saved account and saved login on the phone. Log out from all devices (marker 2 ) — signs you out everywhere and removes all saved logins on all devices. Cancel (marker 4 ) — closes the sheet and keeps you logged in. Nothing changes. It also reminds you, in plain words: \"Your passkey is not deleted when you log out.\" (marker 3 ) There is no \"log out and remove from this device\" option in the log out sheet — that is on purpose, so it cannot be tapped by mistake. To remove a saved account from a phone, log out first, then use Remove from this device on the Welcome back screen, or go to Settings , then Devices and saved logins . The steps are below. Option 1: Log out (keep one tap login) Use this for everyday logging out on your own phone. Go to your Profile or Settings and choose to log out, so the log out sheet appears. Check the username at the top is yours. Tap the yellow Log out button (marker 1 in the screenshot above). You are signed out on this phone. Next time you open Connect Pi, you will see Welcome back with your name. Tap Continue as your name to log back in with your saved login — or confirm with your fingerprint or screen lock if that account uses a passkey. No password needed either way. Your saved account and saved login stay on the phone. Nothing is removed, and your passkey — if you have one — stays in Google Password Manager. Option 2: Log out from all devices Use this if you want to sign out everywhere at once — for example, if you logged in on a phone you no longer have, or you are not sure which phones are still logged in. Go to your Profile or Settings and choose to log out, so the log out sheet appears. Tap Log out from all devices (marker 2 ). Connect Pi signs your account out on every device, including this phone. All saved logins are removed on all devices, so saved login one tap login will not work anywhere until you log in again the regular way — with your password or with Pi — and save your login again with Remember this device . If an account has a passkey, the passkey is not removed, so you can still log in with your passkey. You can also do this from Settings , then Devices and saved logins , where the same Log out from all devices button sits under your device list. See How to manage devices and saved logins. Log out from all devices signs you out everywhere and removes all saved logins, but it does not delete any passkey. Passkeys stay in Google Password Manager until you remove them yourself in Settings , then Passkeys . Option 3: Remove your account from this device Use this when you no longer want your saved account or one tap login on this phone — for example, before giving the phone to someone else, or on a shared phone. This option is not in the log out sheet, so it takes two short steps. From the Welcome back screen Open the log out sheet and tap Log out , as in Option 1 above. Open the app so you see Welcome back (one saved account) or Choose an account (more than one saved account). With one saved account, tap Remove from this device . With more than one, tap Remove accounts from this device . Your saved account and its saved login are removed from this phone, so one tap login for that account no longer works here. From Settings You can also manage this in Settings , then Account & Security , then Devices and saved logins , where you can see this phone and your other devices, log a device out, and tap Remove saved login . Removing a saved login also logs that device out. See How to manage devices and saved logins for the full steps with screenshots. Removing your account from this device does not delete your Connect Pi account. You can always log in again with your username and password or with Pi — and with your passkey, if you set one up, since removing the account does not delete it. What stays and what is removed | | Log out | Log out from all devices | Remove from this device | | | | | | | Signed out on this phone | Yes | Yes | Already logged out first | | Signed out on other devices | No | Yes, everywhere | No | | Saved account on this phone | Kept | Removed everywhere | Removed | | Saved login (one tap) | Kept on this phone | Removed on all devices | Removed on this phone | | Passkey in Google Password Manager | Kept | Kept | Kept | | Your Connect Pi account | Kept | Kept | Kept "
+  },
+  {
+    "id": "connectpi-app/account/manage-devices",
+    "url": "/connectpi-app/account/manage-devices",
+    "title": "How to manage devices and saved logins",
+    "summary": "See where your account is logged in, log out other phones, remove saved logins, end older logins, and sign out everywhere from Settings.",
+    "category": "account",
+    "categoryTitle": "Account & login",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "devices",
+      "saved-login",
+      "settings",
+      "log-out",
+      "security",
+      "android"
+    ],
+    "headings": [
+      "Open Devices and saved logins",
+      "Log out another phone or browser",
+      "Remove a saved login",
+      "Older logins",
+      "Log out from all devices",
+      "If your phone is lost or stolen",
+      "Problems and what to do",
+      "Still having trouble? Try another method"
+    ],
+    "body": "Your account can be logged in on more than one phone or browser. This guide shows you how to see those devices, log out a phone you no longer use, remove a saved login, end an older login, and sign out everywhere at once. You do all of this in Settings , under Account & Security . You can also find it by using Search settings at the top of Settings. Open Devices and saved logins Open the Connect Pi app and go to Settings . Tap Account & Security (marker 1 ) — \"Profile info, login sessions, password, blocked & delete\" . You can also type in Search settings to find it. On the Account screen, tap Devices and saved logins (marker 2 ) — \"Phones, browsers & one tap saved logins\" . The screen that opens is titled Devices and saved logins and explains itself: \"Phones and browsers where you are logged in, or where a saved login can sign you in with one tap.\" The phone in your hand is shown as This phone , with a highlighted border and a green THIS DEVICE badge. It also shows the phone model, when it was last used, and whether saved login is on. Check for this badge before you tap anything, so you do not log out the wrong phone by mistake. Each entry tells you three things: what the device is, when it was last used, and its saved login state — Saved login on or No saved login . A browser entry, such as Pi Browser , can appear here too, with its own Log out button. Log out another phone or browser Use this when a device should no longer be signed in to your account — for example, an old phone you have sold, given away, or stopped using, or a browser session you no longer need. Go to Settings , then Account & Security , then Devices and saved logins . Look through the list and find the phone or browser you want to sign out. Make sure it is not the one marked This phone with the THIS DEVICE badge, unless you really want to sign out the phone you are holding. Tap Log out on that entry (marker 3 in the screenshot shows this on a Pi Browser entry). A confirmation alert appears. Read it carefully and only confirm if it is the device you meant to log out. If it is not, cancel and choose again. Remove a saved login A saved login is the one tap way back into your account on a phone. Removing it takes that shortcut away from that device. Go to Settings , then Account & Security , then Devices and saved logins . Find the phone whose saved login you want to remove. Entries with Saved login on are the ones that have a saved login to remove. Tap Remove saved login on that entry (marker 2 ). These do two different things. Log out signs that device out of your account. Remove saved login takes away that device's one tap saved login — and, as the app notes at the bottom of this screen, \"Removing a saved login also logs that device out. A saved login stops working after 90 days without use.\" If a phone is lost, stolen, or no longer yours, do both — and also remove its passkey, as shown in How to manage passkeys in Settings. Older logins You may also see entries labelled Older login , with No saved login beside them. These are earlier logins on your account, from before the current device list. If an older login is the phone you are using now, it also shows the green THIS DEVICE badge. Go to Settings , then Account & Security , then Devices and saved logins . Scroll to the entry labelled Older login that you want to end (marker 1 ). Check it does not carry the THIS DEVICE badge, unless you mean to end your current login. Tap Log out on that entry. A confirmation alert appears, just like it does for a phone. Read it and only confirm if you are sure. Log out from all devices Use this when you want to sign your account out everywhere at once — for example, if you are not sure which phones are still logged in. Go to Settings , then Account & Security , then Devices and saved logins . Tap Log out from all devices under the device list (marker 4 in the main screenshot). Every device is signed out, including the phone you are using now, and the saved login is removed on every device too. You will need to log in again on each phone you still use — with your password, with Pi, or with your passkey — and keep Remember this device on if you want one tap saved login back. Log out from all devices does not delete your passkeys. Neither does a normal log out, or resetting your password. A passkey is only removed when you remove it yourself in Settings , under Passkeys . See How to log out, log out everywhere, or remove your account from this device and How to manage passkeys in Settings. If your phone is lost or stolen Act as soon as you can, using another phone where you are already logged in to your account. You need to do two things: deal with the phone here in Devices and saved logins , and remove its passkey in Passkeys . Logging the phone out does not remove its passkey, so do not skip the second part. On a phone you still have, go to Settings , then Account & Security , then Devices and saved logins . Find the lost or stolen phone in the list "
+  },
+  {
+    "id": "connectpi-app/account/manage-passkeys",
+    "url": "/connectpi-app/account/manage-passkeys",
+    "title": "How to manage passkeys in Settings",
+    "summary": "See every passkey on your account, add a passkey on this phone, remove one you no longer use, and handle Confirm it's you and the 20-passkey limit.",
+    "category": "account",
+    "categoryTitle": "Account & login",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "passkeys",
+      "settings",
+      "remove-passkey",
+      "security",
+      "android"
+    ],
+    "headings": [
+      "Open Passkeys in Settings",
+      "If you see \"Confirm it's you\" or \"Recent login required\"",
+      "See your passkeys",
+      "Add a passkey on this phone",
+      "Remove a passkey",
+      "If you have reached the passkey limit",
+      "What does not delete a passkey",
+      "If your phone is lost or stolen",
+      "Problems and what to do",
+      "Still having trouble? Try another method"
+    ],
+    "body": "A passkey lets you log in with your fingerprint or screen lock, without a password. This guide shows you how to see every passkey on your account, add one on the phone you are holding, and remove one you no longer use — all in Settings , under Passkeys . If you have never set up a passkey, start with How to set up a passkey. To use one to log in, see How to log in with a passkey. Open Passkeys in Settings Open the Connect Pi app and go to Settings . You can also type in Search settings at the top to find Passkeys . Tap Account & Security (marker 1 ). On the Account screen, tap Passkeys (marker 3 ) — \"Fingerprint or screen lock sign in\" . The screen that opens explains: \"Passkeys let you log in with your fingerprint or screen lock without a password or Pi Browser.\" If you see Confirm it's you , verify first — the next section explains how. After that, you will see your passkey list. If you see \"Confirm it's you\" or \"Recent login required\" For your security, setting up, listing, and removing passkeys need a recent login . Recent means you logged in within the last 10 minutes with your password, with Pi, or with a passkey. Logging in with a saved login does not count as a recent login. The app may show Confirm it's you instead of the list. It says: \"Verify with your passkey or password to view and manage your passkeys. You will not be logged out.\" Tap Verify with passkey (marker 1 ) and confirm with your fingerprint or screen lock. Type your Current Password (marker 2 ) — tap Show if you want to see what you typed — then tap Verify with password (marker 3 ). If you have forgotten it, use Forgot Password? on this screen; see How to reset your password. If you instead see a Recent login required notice, follow the notice on screen: log out, log in again with your password, Pi, or passkey, then come straight back to Settings , then Passkeys , within 10 minutes. You will not be logged out by verifying. Once you pass the check, the passkey list appears. See your passkeys Each passkey in the list (marker 2 ) shows the phone it belongs to, when it was Added , and when it was Last used . Use those details before removing anything: a passkey added long ago and not used recently is a safer one to remove than the passkey on the phone in your hand. Add a passkey on this phone Go to Settings , then Account & Security , then Passkeys , and verify on Confirm it's you if it appears. Tap the yellow + Add passkey on this phone button (marker 1 ). Android or Google Password Manager shows its own sheet. Confirm with your fingerprint, face, PIN, or pattern to create the passkey. The new passkey appears in the list with today's date. From now on you can log in with this passkey on this phone. Adding a passkey here also replaces this phone's saved login, so one tap login on this phone will ask for your fingerprint or screen lock. If this is your first passkey, the step by step setup guide may help: How to set up a passkey. Remove a passkey Go to Settings , then Account & Security , then Passkeys . Verify on Confirm it's you if asked — removal needs a recent login. Check the phone name, Added date, and Last used date on each entry. Only remove a passkey you are sure you do not need. Tap Remove (marker 3 ) on that passkey. After removal, that passkey can no longer be used to log in, so make sure you still have another way into your account — your password, Pi, or another passkey. A removed passkey cannot be restored. If you remove one by mistake, log in with your password or Pi and add a new passkey on this phone. Removing a passkey does not delete your account, your saved login on other phones, or your other passkeys. If you have reached the passkey limit You can have up to 20 passkeys on your account. If you try to add another one, you will see this message: \"You have reached the maximum number of passkeys (20) on your account. For your security, please remove any unused passkeys in Settings before adding a new one.\" Remove a passkey you no longer use, as shown above — the oldest Last used dates are a good place to start — and then tap Add passkey on this phone again. What does not delete a passkey Your passkeys stay in Google Password Manager until you remove them here yourself. They are not deleted when you: tap Log out , remove your account from a device, tap Log out from all devices , or change or reset your password. See How to log out, log out everywhere, or remove your account from this device for what each of those options does change. If your phone is lost or stolen Act as soon as you can, using another phone where you are already logged in. Removing the passkey is only half the job — also deal with the device itself. On a phone you still have, go to Settings , then Account & Security , then Passkeys . Verify on Confirm it's you if asked. Find the passkey that belonged to the lost or stolen phone — check the phone name and dates — and tap Remove . Go to Settings , then Account & Security , then Devices and saved logins . Lo"
+  },
+  {
+    "id": "connectpi-app/account/saved-login-remember-me",
+    "url": "/connectpi-app/account/saved-login-remember-me",
+    "title": "How to use saved login (one-tap login) and saved accounts",
+    "summary": "Use one-tap saved login for up to 90 days, switch or remove saved accounts, and know exactly what to do when a saved login expires.",
+    "category": "account",
+    "categoryTitle": "Account & login",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "saved-login",
+      "remember-me",
+      "one-tap-login",
+      "saved-accounts",
+      "android"
+    ],
+    "headings": [
+      "How saved login works",
+      "Log in with one tap: one saved account",
+      "Log in with one tap: more than one saved account",
+      "While you are being signed in",
+      "Remove a saved account from this phone",
+      "If your saved login has expired",
+      "If you log in with a password",
+      "If you log in with Pi",
+      "Problems and what to do",
+      "Saved login, passkeys, and logging out",
+      "Still having trouble? Try another method"
+    ],
+    "body": "Saved login is Connect Pi's one tap login. When it is saved on your phone, you can get back into your account with one tap instead of typing your password or going through Pi every time. This guide explains how it works, how to switch or remove saved accounts, and what to do when it expires. How saved login works It lasts up to 90 days. Each time you use your saved login, the 90 days starts again, so if you use the app regularly it keeps going. The app says the same thing on the Devices and saved logins screen: \"A saved login stops working after 90 days without use.\" Each saved login is one time use. Once it has been used to log you in, it is renewed for next time — the same one cannot be used twice. You choose it when you log in. On the log in, sign up, and Pi screens there is a Remember this device option. Tap the (i) info icon next to it to see: \"One tap sign in for up to 90 days. Remove it any time in Settings.\" Keep Remember this device on if you want one tap login on this phone. You will see Remember this device when you log in with username and password, create an account, log in or sign up with Pi inside the app, or log in or sign up with Pi Browser. Logging in with saved login does not count as a recent login. For sensitive things — like setting up, viewing, or removing a passkey — Connect Pi needs a password, Pi, or passkey login within the last 10 minutes. That is also why the passkey setup prompt does not appear right after a saved login. See How to set up a passkey. Saved login opens your account with one tap and no fingerprint or screen lock check. Only keep it on a phone that only you use. For stronger protection, set up a passkey — it replaces saved login on that phone and asks for your fingerprint or screen lock every time. Log in with one tap: one saved account If one account is saved on your phone, Connect Pi greets you by name when you open the app. Open the app. You will see Welcome back with your name and username. Check they are yours before you continue. Tap Continue as your name (marker 1 ). Connect Pi logs you in with your saved login — no password needed. If the button shows a fingerprint icon, that account uses a passkey instead, so Android will ask for your fingerprint or screen lock; see How to log in with a passkey. Tap Use another account (marker 2 ) if you want to log in with a different account or a different method. Tap Remove from this device (marker 3 ) if you want to remove this saved account and its saved login from this phone. Log in with one tap: more than one saved account If more than one account is saved on your phone, Connect Pi asks you to pick one. Each account has a small label (pill) showing how it will log in: Passkey or Saved login . The screen explains it in plain words: \"Passkey accounts open with your fingerprint. Saved login accounts open in one tap.\" Open the app. You will see Choose an account with your saved accounts listed, each with its name, username, and method label. Look for the Passkey or Saved login pill on each account so you know which method that account will use. A Saved login account opens in one tap; a Passkey account asks for your fingerprint or screen lock. Tap the account card (marker 1 ) to log in with its saved method. Tap + Use another account (marker 2 ) to log in with an account that is not saved on this phone, or with a different method. Remove accounts from this device (marker 3 ) removes the saved accounts from this phone. While you are being signed in After you tap to continue, Connect Pi shows Signing you in with your @username while it logs you in. If you tapped the wrong account, tap Cancel (marker 2 ) to stop and go back. If the screen stays on Signing you in for a long time, check your internet connection, then cancel and try again — or use Use another account and log in with your password or Pi instead. Remove a saved account from this phone Removing a saved account also removes its saved login from this phone, so one tap login for that account will no longer work here. You can still log in normally with your password or Pi. This does not delete your Connect Pi account. Log out first if you are logged in, then open Connect Pi so you see Welcome back (one saved account) or Choose an account (more than one). With one saved account, tap Remove from this device . With more than one saved account, tap Remove accounts from this device . Next time, log in with your username and password or with Pi — or with your passkey, if you set one up, since removing the saved account does not delete it. Keep Remember this device on if you want to save your login on this phone again. You can also remove a saved login in Settings , under Devices and saved logins — including a saved login on another phone. See How to manage devices and saved logins. Note what the app tells you there: \"Removing a saved login also logs that device out.\" If the account uses a passkey, removing it from this device does not delete the passkey from Google Passwor"
+  },
+  {
+    "id": "connectpi-app/account/set-up-and-use-passkey",
+    "url": "/connectpi-app/account/set-up-and-use-passkey",
+    "title": "How to set up a passkey",
+    "summary": "Set up a passkey in the Connect Pi app so you can log in with your fingerprint or screen lock, learn when the setup prompt appears, and fix setup problems.",
+    "category": "account",
+    "categoryTitle": "Account & login",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "passkey",
+      "set-up-passkey",
+      "fingerprint",
+      "login",
+      "account-security"
+    ],
+    "headings": [
+      "What is a passkey, and why set one up?",
+      "When does the setup prompt appear?",
+      "Set up your passkey step by step",
+      "Tapped Not now? Set it up later in Settings",
+      "If you see Confirm it's you",
+      "Good things to know",
+      "Setting up a passkey replaces saved login on this phone",
+      "You can have up to 20 passkeys",
+      "Logging out and password resets do not delete your passkey",
+      "If setup does not work",
+      "Next: log in with your passkey"
+    ],
+    "body": "A passkey is the fastest and safest way to log in to Connect Pi. Once you set one up, you log in with your fingerprint or screen lock instead of typing a password — and you do not have to wait for Pi Browser either. This guide explains what a passkey is, when the app offers to set one up, every step of the setup, and what to do if something goes wrong. When you are done, How to log in with a passkey shows how to use it. What is a passkey, and why set one up? Think of a passkey as a digital key that lives on your phone, saved in Google Password Manager . When you log in, Android asks you to confirm it is really you — with your fingerprint, face, or screen lock (PIN or pattern) — and then lets you in. There is nothing to type and nothing to remember. Setting one up helps you in four ways: Faster logins. One tap plus your fingerprint, instead of typing a username and password or waiting for Pi Browser. Nothing to forget. There is no passkey password to remember, and nothing for anyone to guess or steal by tricking you into typing it somewhere. Your fingerprint stays private. It is checked on your phone by Android. Connect Pi never sees it. It can travel with you. On a new phone, your passkey can come along with your Google account, so it can help you log in there too. Your other ways in keep working. Pi login and password login stay available as a backup, exactly as the setup screen says. When does the setup prompt appear? The app shows the Log in faster with a passkey screen about 5.5 seconds after a fresh login or sign up , whichever method you used: after logging in with username and password, after creating a new account, after continuing with Pi inside the app or with Pi Browser. Two cases where it never appears: After a saved login (one tap login). A saved login does not count as a fresh, recent login, so the app does not offer passkey setup right after it. After logging in with a passkey. You already have one working on that phone, so there is nothing to set up. Nothing is forced. If the prompt appears at a bad moment, tap Not now and set it up later from Settings — the steps are below. Set up your passkey step by step The numbers in the screenshots match the steps. Log in or sign up as usual, then wait a few seconds for the Log in faster with a passkey screen. Read the three points on it — your fingerprint stays on your phone, the passkey can come to a new phone with your Google account, and Pi and password login keep working as a backup. Then tap the yellow Set up passkey button (marker 1 ). If you would rather do this later, tap Not now (marker 2 ) instead and use the Settings steps below. Android now shows its own sheet, drawn by Google Password Manager , not by Connect Pi — that is why it looks different from the rest of the app. It says Create a passkey and This passkey will be used for Connect Pi . Check that the name and username on the account card (marker 3 ) are yours. This is the account the passkey will log you in to. Tap the blue Continue button (marker 4 ) at the bottom right of the sheet. If you tapped Set up passkey by mistake, tap Cancel instead — nothing is created and you can set it up later. Android asks you to confirm it is you. Touch the fingerprint sensor, or use your face, PIN, or pattern if your phone asks for that instead. This check happens on your phone only — Connect Pi never sees your fingerprint or PIN. When the check passes, Connect Pi shows Passkey is ready , with your account card and a small Passkey label (marker 1 below). The screen also reminds you that the passkey is saved in Google Password Manager, that it replaces the saved login on this phone, and that Pi and password login still work. Tap the yellow Done button (marker 2 ). That is it — your passkey is set up. Next time you need to log in, tap Continue as your name and confirm with your fingerprint, as explained in How to log in with a passkey. The Create a passkey sheet and the fingerprint check are drawn by Android and Google Password Manager. Connect Pi cannot change how they look, and it never receives your fingerprint, face, or PIN — Android only tells the app that the check passed. Tapped Not now? Set it up later in Settings You can add a passkey at any time. There is one rule: passkey setup needs a recent login — a password, Pi, or passkey login within the last 10 minutes . A saved login does not count as recent. So the safest order is: log in fresh, then go straight to Settings. If you have been using the app for a while, or you got in with a saved login, log in again with your password or with Pi first. Then continue within 10 minutes. In Connect Pi, go to Settings , then Account & Security , then Passkeys . You can also use Search in Settings to find Passkeys . Tap the yellow Add passkey on this phone button (marker 1 below). The same Google Create a passkey sheet appears — check your account, tap Continue , and confirm with your fingerprint or screen lock, exactly as in the steps above. This screen "
+  },
+  {
+    "id": "connectpi-app/troubleshooting/fingerprint-passkey-prompt-not-working",
+    "url": "/connectpi-app/troubleshooting/fingerprint-passkey-prompt-not-working",
+    "title": "How to fix a cancelled or failing fingerprint or passkey prompt",
+    "summary": "Cancelled the fingerprint sheet, or your fingerprint keeps being rejected? Retry, use your PIN or pattern, clean the sensor, or log in another way.",
+    "category": "troubleshooting",
+    "categoryTitle": "Troubleshooting",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "fingerprint",
+      "passkey",
+      "prompt cancelled",
+      "login",
+      "troubleshooting"
+    ],
+    "headings": [
+      "Quick fix, in order",
+      "Setup prompt vs login prompt",
+      "Detailed checks",
+      "Still having trouble? Try another method"
+    ],
+    "body": "When you log in or set up a passkey, your phone shows a fingerprint or passkey prompt. That sheet is drawn by Android and Google Password Manager , not by Connect Pi — which is why it looks like your phone's own unlock screen. If you cancelled it, tapped outside it, or your fingerprint keeps being rejected, do not worry: cancelling does not harm your account or your passkey. It only stops that one attempt. Quick fix, in order Go back to the log in screen and tap Continue with passkey again — or tap your account on Welcome back / Choose an account . This time, complete the sheet without tapping outside it or pressing Back. Most cancellations are one accidental tap. If fingerprint is not working, look for the screen lock option on the Android sheet and confirm with your phone PIN, pattern, or password . It confirms the same passkey — Connect Pi does not mind which one you use. Dry your hands, wipe the fingerprint sensor clean, and place the same part of your finger you registered with your phone. Try a different registered finger if you have one. Wet, dirty, or very dry fingers are the usual reason for repeated rejection. If Android shows a list of passkeys, pick the one with your Connect Pi username, tap Continue , then confirm. Picking another account's passkey will not log you into yours. If the prompt keeps failing, stop retrying and use Continue with Pi or your username and password instead. You can sort the fingerprint out later from inside your account. Setup prompt vs login prompt The same sheet appears in two places, and cancelling means something slightly different in each: During login — cancelling just ends that login attempt. Your passkey still exists and will work next time you complete the sheet. The normal flow is in How to log in with a passkey. During setup — cancelling means the passkey was not created yet . Nothing is broken; log in, then either wait for the Log in faster with a passkey prompt a few seconds after login, or go to Settings , then Account & Security , then Passkeys , then Add passkey on this phone , and complete the sheet. Full steps: How to set up a passkey. \"No passkey found\" instead of a prompt — that is a different problem: the app could not find a passkey at all. See How to fix \"No passkey found\". Detailed checks Check your phone's fingerprint unlock itself. Lock your phone and unlock it with your fingerprint. If that fails too, the problem is the phone's fingerprint registration, not Connect Pi — re register your fingerprint in your phone's Settings, then try Connect Pi again. Check a screen lock is set. Passkeys need your phone to have a PIN, pattern, password, or fingerprint set up. Without any screen lock, Android cannot confirm a passkey. Give it a moment. On slower phones the sheet can take a second to appear. Wait for it instead of tapping buttons repeatedly, which can cancel it as soon as it opens. Restart the app. Close Connect Pi fully and open it again, then try Continue with passkey once more. Cancelling a prompt, logging out, removing your account from this device, and even resetting your password do not delete your passkey. Only removing it yourself in Settings → Passkeys does. Still having trouble? Try another method Passkey is only one way into Connect Pi. These open the same account: How to log in or sign up with Pi inside the app How to log in or sign up with Pi Browser How to log in with username and password Back to How to fix login problems for other messages. If you still cannot get in, contact us with the exact message on screen and your username. Never send your password or Pi passphrase."
+  },
+  {
+    "id": "connectpi-app/troubleshooting/fix-login-problems",
+    "url": "/connectpi-app/troubleshooting/fix-login-problems",
+    "title": "How to fix login problems",
+    "summary": "Can't log in to the Connect Pi app? Match what you see on screen to the right fix — Pi Browser, passkey, saved login, fingerprint, or network problems.",
+    "category": "troubleshooting",
+    "categoryTitle": "Troubleshooting",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "login",
+      "troubleshooting",
+      "can't log in",
+      "help"
+    ],
+    "headings": [
+      "Pick your problem",
+      "\"Pi Browser did not open\"",
+      "\"No passkey found\"",
+      "\"Saved login expired\"",
+      "The fingerprint or passkey prompt was cancelled, or keeps failing",
+      "Network error, or login is stuck loading",
+      "Quick checks that fix many problems",
+      "All the ways to log in",
+      "Still having trouble? Try another method"
+    ],
+    "body": "Can't get into your account? Do not worry — most login problems have a simple fix, and there is usually another way in. Connect Pi gives you several ways to open the same account: Continue with Pi , Continue with passkey , your username and password , and one tap saved login . If one way fails, another usually works. Find the problem below that matches what you see on screen, and follow that guide. Each one starts with the quick fix, in order. Never share your 24 word Pi passphrase with anyone, and never type it into a screen that asks for it to \"fix\" a login problem. Connect Pi will never ask for your passphrase. Pick your problem \"Pi Browser did not open\" You tapped Open in Pi Browser and Pi Browser never opened, or the app shows the banner \"Pi Browser did not open — This happens sometimes. Tap Try again, or switch to the other option above. Your account is safe.\" Your account really is safe. See How to fix \"Pi Browser did not open\" — it includes opening aditya.pinet.com/app link yourself in Pi Browser. \"No passkey found\" You tapped Continue with passkey and the app could not find a passkey to log you in with. The screen offers Continue with Pi , Use username and password , and Try passkey again . See How to fix \"No passkey found\". \"Saved login expired\" Your one tap login ran out and the app asks you to log in properly once — either \"Please enter your password once to continue\" or \"Continue with Pi once to get back in.\" See How to fix \"Saved login expired\". The fingerprint or passkey prompt was cancelled, or keeps failing You cancelled the fingerprint sheet by mistake, your fingerprint is not being accepted, or the passkey prompt closes before you finish. Cancelling does not harm your account. See How to fix a cancelled or failing fingerprint or passkey prompt. Network error, or login is stuck loading Login fails with a network error, or the app sits on Preparing , Verifying , or Signing you in without finishing. See How to fix a network error or login stuck loading. Quick checks that fix many problems Before anything else, run through these once: Make sure Wi Fi or mobile data is on and actually working — open another app or a website to confirm. A weak connection is the most common cause of login failures. If the app shows a saved account, check the name and username are yours. If not, tap Use another account and log in with your own details. If one method keeps failing, switch: Pi users can try the other Pi method, password users can try Continue with Pi , and anyone with a passkey can try Continue with passkey . They all open the same account. Tap Forgot password? on the log in screen and follow How to reset your password. If you joined with Pi, use Continue with Pi instead — you may not have a password at all. All the ways to log in If you are not sure which method you normally use, these guides explain each one step by step: How to log in with username and password How to log in or sign up with Pi inside the app — no password needed How to log in or sign up with Pi Browser — no password needed How to log in with a passkey — fingerprint or screen lock How to use saved login (one tap login) and saved accounts Still having trouble? Try another method If the guide for your problem did not fix it, log in a different way first and sort the problem out from inside your account — for example, set up a passkey after a Pi login, or check your devices in Settings after a password login. If you still cannot get in at all, contact us with the exact error message, the method you tried, and your username. Never send your password or Pi passphrase."
+  },
+  {
+    "id": "connectpi-app/troubleshooting/network-error-login-stuck",
+    "url": "/connectpi-app/troubleshooting/network-error-login-stuck",
+    "title": "How to fix a network error or login stuck loading",
+    "summary": "Login fails with a network error or sits on Preparing, Verifying, or Signing you in? Check your connection, switch network, retry once, restart the app.",
+    "category": "troubleshooting",
+    "categoryTitle": "Troubleshooting",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "network error",
+      "stuck loading",
+      "preparing",
+      "verifying",
+      "login",
+      "troubleshooting"
+    ],
+    "headings": [
+      "Quick fix, in order",
+      "Which stuck screen are you on?",
+      "Detailed checks",
+      "When to contact support",
+      "Still having trouble? Try another method"
+    ],
+    "body": "Sometimes login does not fail with a clear message — it just stops. The app may show a network error , or sit on Preparing , Verifying , Verifying Web Session... , or Signing you in without finishing. In almost every case the cause is the connection, and it is temporary. Your account is not damaged by a stuck login. Quick fix, in order Give the current attempt up to a minute, especially on a slow connection. Preparing (getting a Pi sign in ready), Verifying (checking your sign in), and Signing you in (one tap saved login) normally finish in a few seconds, but a weak connection stretches them. Make sure Wi Fi or mobile data is on, then open another app or a website. If nothing loads, the connection is the problem — fix that first. A Wi Fi icon alone does not prove the internet behind it works. Switch from Wi Fi to mobile data, or from mobile data to Wi Fi, then try logging in once . Do not tap Log in , Continue with Pi , or Continue with passkey repeatedly — overlapping attempts make recovery slower. If Signing you in shows a Cancel button and nothing is moving, tap Cancel (marker 2 below), check the username was yours (marker 1 ), and try again. If the app still will not move, close Connect Pi fully — swipe it away from recent apps — open it again, and retry once. If it still fails, wait a few minutes in case the problem is temporary, then try a different way in: Continue with Pi instead of password, the other Pi method instead of Pi Browser, or Continue with passkey . They all open the same account. Which stuck screen are you on? Preparing / Signing in with Pi — the app is preparing your Pi sign in or waiting for approval. Keep the app open and your connection on. If approval happens in Pi Browser, make sure Pi Browser is installed and signed in; if it never opened, see How to fix \"Pi Browser did not open\". Verifying / Verifying Web Session... — the app is confirming your sign in with the server. This needs a working connection most of all. Switch network and retry once rather than waiting many minutes. Signing you in — one tap saved login is running. Check the @username shown is yours; tap Cancel if it is not, or if it never finishes. If you then see Saved login expired , follow How to fix \"Saved login expired\". Initializing / Authenticating with Pi in Pi Browser — the App Link page is checking your Pi session. Give it a few seconds, confirm Pi Browser itself can load pages, then tap Connect to Mobile App when it appears. Detailed checks Turn aeroplane mode off and on. A quick toggle forces your phone to reconnect cleanly, which clears many stuck connections. Check data limits and VPNs. If mobile data is exhausted or a VPN is misbehaving, apps may look connected but fail to load. Try with the VPN off. Check the time on your phone. Sign in security checks can fail if your phone's date and time are badly wrong. Set date and time to automatic in your phone's Settings. Update the app. If a newer Connect Pi version is available, install it — login fixes often ship in updates. Then retry once. Restart the phone. If the app and connection both seem fine but login still sticks every time, a phone restart clears more than an app restart does. No network problem is fixed by sharing your passphrase. Connect Pi will never ask for your 24 word Pi passphrase — if any screen or person asks, stop. When to contact support Contact us if login still fails after switching network, restarting the app, waiting, and trying another method. Send: Your Connect Pi username Which login method you tried (Pi inside app, Pi Browser, passkey, password, or saved login) The exact words on screen, or a screenshot of the stuck screen Roughly when it happened, and whether you were on Wi Fi or mobile data Never send your password or Pi passphrase — support will never need them. Still having trouble? Try another method How to log in or sign up with Pi inside the app How to log in or sign up with Pi Browser How to log in with username and password How to log in with a passkey Back to How to fix login problems if your screen shows a specific message instead."
+  },
+  {
+    "id": "connectpi-app/troubleshooting/no-passkey-found",
+    "url": "/connectpi-app/troubleshooting/no-passkey-found",
+    "title": "How to fix \"No passkey found\"",
+    "summary": "The app could not find a passkey to log you in with. Try again, log in with Pi or password instead, then set up a passkey so it works next time.",
+    "category": "troubleshooting",
+    "categoryTitle": "Troubleshooting",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "passkey",
+      "no passkey found",
+      "login",
+      "troubleshooting"
+    ],
+    "headings": [
+      "Quick fix, in order",
+      "Why the passkey was not found",
+      "Still having trouble? Try another method"
+    ],
+    "body": "You tapped Continue with passkey — or tapped your saved account — and the app answered No passkey found . This simply means the app could not find a passkey on this phone to log you in with. Your account is not deleted and you are not locked out: the same screen gives you other ways in. Quick fix, in order If you are sure you set up a passkey on this phone, tap Try passkey again (marker 4 ). When the Android passkey picker appears, pick the passkey with your Connect Pi username and confirm with your fingerprint or screen lock. Sometimes the first attempt simply does not complete. Tap Continue with Pi (marker 2 ) and sign in with your Pi account — either inside the app or through Pi Browser. No password is needed, and it opens the same account. Tap Use username and password (marker 3 ) and log in the normal way. Forgot the password? Use Forgot password? on the log in screen — see How to reset your password. A few seconds after a fresh login, the app shows Log in faster with a passkey . Tap Set up passkey and finish the setup so passkey login works next time. You can also do it later in Settings , then Account & Security , then Passkeys , then Add passkey on this phone . Full steps: How to set up a passkey. Why the passkey was not found A passkey is not stored inside Connect Pi — it is saved by Google Password Manager under your Google account, and Android offers it to the app when you sign in. The app cannot find it when: You never set one up. Tapping Continue with passkey before setup leads straight to this screen. Log in another way and accept the setup prompt afterwards. This phone uses a different Google account. If you set up the passkey while signed in to one Google account and this phone now uses another, the passkey is not here. Sign in to the original Google account, or just create a new passkey on this phone. The passkey was deleted or removed. Removing it in Settings → Passkeys in Connect Pi, or deleting it from Google Password Manager, means it can no longer log you in. Trying again will not bring it back — create a new one after logging in. You are on a new phone and sync has not brought it over. Passkeys can travel with your Google account, but not always instantly. Give it a little time on a good connection, or log in another way and add a passkey for this phone. Your account can hold up to 20 passkeys, so one per phone is fine. You picked the wrong account. On the Choose an account screen, only accounts labelled Passkey sign in with a passkey; accounts labelled Saved login use one tap saved login instead. If your saved login expired, see How to fix \"Saved login expired\". Once you are logged in, open Settings , then Account & Security , then Passkeys to see the passkeys on your account, add this phone, or remove ones you no longer use. See How to manage passkeys in Settings. A recent login may be required for security. Still having trouble? Try another method Passkey is only one way into Connect Pi. These open the same account right away: How to log in or sign up with Pi inside the app How to log in or sign up with Pi Browser How to log in with username and password How to log in with a passkey — the normal passkey flow, for when it works. Back to How to fix login problems for other messages. If you still cannot get in, contact us with the exact message on screen and your username. Never send your password or Pi passphrase."
+  },
+  {
+    "id": "connectpi-app/troubleshooting/pi-browser-did-not-open",
+    "url": "/connectpi-app/troubleshooting/pi-browser-did-not-open",
+    "title": "How to fix \"Pi Browser did not open\"",
+    "summary": "Tapped Open in Pi Browser and nothing happened? Tap Try again, open aditya.pinet.com/app-link yourself in Pi Browser, or switch to signing in inside the app.",
+    "category": "troubleshooting",
+    "categoryTitle": "Troubleshooting",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "pi browser",
+      "did not open",
+      "app-link",
+      "login",
+      "troubleshooting"
+    ],
+    "headings": [
+      "Quick fix, in order",
+      "Detailed checks",
+      "Still having trouble? Try another method"
+    ],
+    "body": "You tapped Continue with Pi , chose the second method — Open in Pi Browser — and Pi Browser never opened. Instead, the app shows this banner: \"Pi Browser did not open — This happens sometimes. Tap Try again, or switch to the other option above. Your account is safe.\" Your account really is safe. Nothing has gone wrong with it, and no sign in has been half completed. Work through the fixes below in order — most people are in within a minute. Quick fix, in order Tap Try again on the banner to have another go at opening Pi Browser. This often works on the second attempt. If Pi Browser opens, wait for the App Link checks, tap Connect to Mobile App , then confirm with Continue to Login back in the Connect Pi app. The full flow is in How to log in or sign up with Pi Browser. If Pi Browser still will not open from the app, open it yourself. First open the Connect Pi app once and leave it in the background — press your phone's home button instead of closing it. Then open Pi Browser from your home screen and type aditya.pinet.com/app link in its address bar. The App Link page continues the same sign in: wait for the checks ( Authenticate with Pi Network , Link credentials to mobile app , Open Connect Pi app ), tap Connect to Mobile App , approve any Pi request, and check the Pi username shown is yours. After linking, Pi Browser may show Successfully Linked! — \"Credentials linked successfully! If the app didn't open automatically, use the link below.\" Tap Open in App (marker 1 below) to jump back into Connect Pi. On the Auto Login Request screen, check the USERNAME is your account, then tap Continue to Login . The app shows Verifying Web Session... , then Authenticated! , and takes you to your home feed. If Pi Browser will not cooperate at all, tap Back to log in and use the first Pi method instead: How to log in or sign up with Pi inside the app. It signs you into exactly the same account and does not need Pi Browser to open. Detailed checks If the quick fix did not work, check these one by one: Is Pi Browser installed? This method needs the Pi Browser app on this phone. If it is not installed, install it and sign in to your Pi account there first — or simply use Sign in inside Connect Pi instead. Are you signed in to Pi Browser with your own Pi account? The approval happens inside Pi Browser, so the Pi account signed in there is the account you will enter Connect Pi with. If a different account is signed in, sign out of it in Pi Browser, sign in with yours, and start again. Is your internet working? Both Pi Browser and the Connect Pi app need a connection. Try opening another website in Pi Browser. If nothing loads, fix the connection first — see How to fix a network error or login stuck loading. Did you leave Connect Pi in the background? When you open aditya.pinet.com/app link yourself, Connect Pi should already be open in the background so it can receive the sign in. Open Connect Pi, press home, then open the link in Pi Browser. Did you tap the right option? On the Continue with Pi screen, Open in Pi Browser is the second option, under Sign in inside Connect Pi . Set Referral code (optional) and Remember this device before you leave the app — your choices are remembered when you come back. Stuck on Initializing or Authenticating? Give the App Link page a few seconds on a good connection. If it never moves, go back, check your connection, and open the link again. A few seconds after a successful sign in, the app offers Log in faster with a passkey . Tap Set up passkey — next time you can log in with your fingerprint, with no waiting for Pi Browser at all. See How to set up a passkey. Still having trouble? Try another method Pi Browser is only one way in. These open the same account: How to log in or sign up with Pi inside the app — the first Pi method, no Pi Browser needed. How to log in with username and password How to log in with a passkey — if you set one up before. Back to How to fix login problems if your screen shows something different. If none of these work, contact us with the exact message on screen and your username. Never send your password or Pi passphrase."
+  },
+  {
+    "id": "connectpi-app/troubleshooting/saved-login-expired",
+    "url": "/connectpi-app/troubleshooting/saved-login-expired",
+    "title": "How to fix \"Saved login expired\"",
+    "summary": "Your one-tap saved login ran out. Enter your password once, or continue with Pi once, tick Remember this device, and one-tap login works again.",
+    "category": "troubleshooting",
+    "categoryTitle": "Troubleshooting",
+    "product": "connectpi-app",
+    "productName": "ConnectPi App",
+    "productAccent": "#0F6B63",
+    "tags": [
+      "saved login",
+      "expired",
+      "remember this device",
+      "login",
+      "troubleshooting"
+    ],
+    "headings": [
+      "If you log in with a password",
+      "If you log in with Pi",
+      "Why saved login expires",
+      "Still having trouble? Try another method"
+    ],
+    "body": "You opened the app expecting one tap login, and instead it says Saved login expired . Do not worry — your account is fine. Saved login is a convenience that lasts up to 90 days , and when it runs out the app simply asks you to log in properly once . What you see next depends on how you normally log in. If you log in with a password You will see a Saved login expired banner with the message \"Please enter your password once to continue.\" Your username is already filled in for you. Type your password (marker 2 ). Tap Show if you want to check what you typed, and Hide to hide it again. Check the prefilled username is yours — if it is not, tap Use another account instead. Remember this device (marker 3 ) gives you one tap sign in again for up to 90 days. Tap the (i) icon to read: \"One tap sign in for up to 90 days. Remove it any time in Settings.\" Untick it only on a shared or borrowed phone. Tap Log in (marker 4 ). You only needed the password this once — next time, Welcome back and Continue as your name will log you in with one tap. Forgot that password? Tap Forgot password? and follow How to reset your password. The reset link goes to your email and stays valid for 30 minutes. If you log in with Pi You will see a Saved login expired banner with the message \"Continue with Pi once to get back in.\" Tap Continue with Pi (marker 2 ) and sign in with Pi once — inside the app or through Pi Browser. Leave Remember this device ticked on the Pi screen if you want one tap login back on this phone. If the saved account shown is not the one you want, tap Use another account (marker 3 ) and log in with your own details instead. Why saved login expires 90 days passed. Saved login lasts up to 90 days, and every time you use it the 90 days start again. Leave the app unused long enough and it expires — that is normal, and logging in once renews it. It was removed. Removing a saved account from the Welcome back screen, tapping Remove saved login in Settings → Devices and saved logins , or choosing Log out from all devices ends saved login on that phone. A passkey replaced it. Setting up a passkey on this phone automatically replaces that phone's saved login — from then on, your account shows the Passkey label and signs in with your fingerprint instead. That is an upgrade, not a problem. See How to log in with a passkey. It is one time use by design. Each saved login token works once and is renewed when you use it, which keeps one tap login safe. An expired message just means the renewal chain ended and a real login is needed once. Entering through saved login does not count as a recent login, so sensitive actions — like managing passkeys — may still ask you to log in properly. That is a security feature. The full explanation is in How to use saved login (one tap login) and saved accounts. Still having trouble? Try another method If the password or Pi login itself is failing, these open the same account: How to log in or sign up with Pi inside the app How to log in or sign up with Pi Browser How to log in with a passkey How to reset your password — if the password is the problem. Back to How to fix login problems for other messages. If you still cannot get in, contact us with the exact message on screen and your username. Never send your password or Pi passphrase."
+  },
+  {
+    "id": "rushbox/gameplay/how-to-play",
+    "url": "/rushbox/gameplay/how-to-play",
+    "title": "How to Play Rush Box Games and Earn RB Rewards",
+    "summary": "Complete gameplay guide for the Rush Box arcade library on Web and Android, including Fruit Slice mechanics, combos, bombs, and RB coin rewards.",
+    "category": "gameplay",
+    "categoryTitle": "Gameplay & rewards",
+    "product": "rushbox",
+    "productName": "Rush Box",
+    "productAccent": "#F59E0B",
+    "tags": [
+      "rushbox",
+      "fruit-slice",
+      "arrow-puzzle",
+      "rb-coins",
+      "rewards",
+      "arcade"
+    ],
+    "headings": [
+      "1. Accessing Rush Box (Web & Mobile)",
+      "Instant Web Play (rushbox.in)",
+      "Google Play Store Native Android App",
+      "2. Featured Game Modes & Library",
+      "3. Fruit Slice Masterclass (Blade Slashing Mechanics)",
+      "Game Rules",
+      "Active Power-Ups",
+      "4. RB Coins, Daily Tasks & Progression"
+    ],
+    "body": "Rush Box is an arcade and puzzle gaming platform built by ConnectPi, featuring instant web play at rushbox.in and a native Android edition on the Google Play Store. 1. Accessing Rush Box (Web & Mobile) Players can enjoy Rush Box across two official platforms: Instant Web Play (rushbox.in) Open https://rushbox.in in your desktop or mobile browser to jump straight into games with zero downloads required: Google Play Store Native Android App For ultra smooth 60+ FPS touch controls, offline gameplay, and haptic feedback, download the native app: 👉 Download Rush Box on Google Play Store (Package ID: com.connectpi.bladerush ) 2. Featured Game Modes & Library The Rush Box library includes a growing collection of casual, puzzle, and action titles: | Game | Category | Core Objective | Key Highlights | | | | | | | Fruit Slice | Action / Arcade | Slice flying fruits while avoiding bombs. | Combo multipliers, power ups, frenzy mode. | | Arrow Tap Out | 3D Puzzle | Tap directional arrows to clear cluttered blocks. | Spatial untangling, relaxing logic puzzles. | | Arrow Escape | Maze Puzzle | Navigate arrows through labyrinth pathways to freedom. | Progressive difficulty, V2 obstacle modes. | | Snake | Classic Arcade | Steer the snake to eat apples and grow without hitting walls. | Responsive directional swipes, infinite survival. | | Tic Tac Toe | Board / Strategy | Place X and O symbols to connect 3 in a row. | Quick casual matches against AI or friends. | 3. Fruit Slice Masterclass (Blade Slashing Mechanics) Fruit Slice is the flagship action title within Rush Box. Game Rules Three Hearts System: Every round begins with 3 hearts. Missing normal fruits or slicing red hazardous bombs deducts hearts. Combo Multipliers: Slice 3 or more fruits in a single fluid swipe to trigger a Combo Multiplier ( 3x , 4x , 5x+ ), drastically increasing your point total. Golden Dragonfruit Frenzy: Slicing special golden fruits triggers a 10 second Frenzy Mode , flooding the screen with fruits while bomb spawns are paused! Active Power Ups Players can deploy power ups to protect streaks and maximize scores: Shield: Negates damage from the next bomb sliced. Freeze: Slows object gravity and flight trajectories, making precision multi fruit swipes effortless. Heart Shield: Grants an additional reserve heart to recover from near fatal mistakes. 4. RB Coins, Daily Tasks & Progression | Reward Mechanism | Requirement | RB Coins Payout | | | |: :| | Level Progression | Clear levels across Level Mode chapters | +5 to +25 RB | | Daily Check in Streak | Log in and claim consecutive daily bonuses | +10 to +50 RB | | High Combo Streak | Execute 5x or higher combos in Fruit Slice | +15 RB | | Daily Quests (Tasks) | Complete daily game objectives in the Tasks tab | +20 to +100 RB | Accumulated RB Coins can be used in the in game shop to unlock custom blade slicing trails, stylish background arenas, and power up inventory boosts."
+  },
+  {
+    "id": "shared/bugs-feedback/how-to-report-a-bug",
+    "url": "/shared/bugs-feedback/how-to-report-a-bug",
+    "title": "How to Report Bugs and Submit Feedback Across ConnectPi Platforms",
+    "summary": "Comprehensive guide to submitting actionable bug reports, reporting crashes, sharing feature feedback, and capturing diagnostic information.",
+    "category": "bugs-feedback",
+    "categoryTitle": "Bugs & feedback",
+    "product": "shared",
+    "productName": "All Apps",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "bug-report",
+      "feedback",
+      "diagnostics",
+      "support",
+      "contact",
+      "troubleshooting"
+    ],
+    "headings": [
+      "1. Official Support Channels",
+      "2. Choosing the Affected Product",
+      "3. Anatomy of an Actionable Bug Report",
+      "4. Submitting Feature Feedback & Community Ideas"
+    ],
+    "body": "Encountering an issue or have an idea to make ConnectPi better? Detailed bug reports and constructive feedback allow our engineering team to rapidly diagnose issues, release software patches, and prioritize community requests. 1. Official Support Channels You can submit technical bug reports and product feedback through either of our primary channels: Web Support Portal (Recommended): Submit an inquiry directly via our Contact Support Form. This automatically captures your device and browser diagnostics. Direct Support Email: Contact our engineering team at contact@connectpi.in. 2. Choosing the Affected Product When filing a report, please specify which platform was affected: | Platform | Product Slug | Focus Areas | | | | | | ConnectPi Web | connectpi web | Desktop / mobile browser social feeds ( connectpi.in ), Pi Browser login, post creation, profile settings. | | ConnectPi Android App | connectpi app | Native Android APK ( in.connectpi.app ), push notifications, custom username picker, camera/media upload. | | Rush Box | rushbox | Web arcade ( rushbox.in ) and Play Store release ( com.connectpi.bladerush ), Fruit Slice combos, RB coins balance, game lag. | | Account & Safety | shared | Security concerns, privacy requests, terms of service, or general community questions. | 3. Anatomy of an Actionable Bug Report To help our developers reproduce and resolve issues quickly, please structure your report using this checklist: Specify your device model, operating system, and browser or app version: Example: Samsung Galaxy S23, Android 14, Pi Browser v1.6.1. Example: Windows 11 PC, Google Chrome v124, Web desktop feed. List the exact actions that lead to the glitch: 1. Opened connectpi.in/signup inside Pi Browser. 2. Tapped Continue with Pi . 3. The authentication spinner spun for 60 seconds without displaying the permission modal. Expected: The Pi permission grant modal should appear within 3 seconds. Actual: The spinner froze indefinitely until displaying an authentication timeout error. Attach clear screenshots showing the error prompt, console warning, or visual glitch. Never include passwords, private wallet keys, or 24 word Pi passphrases in bug reports or screenshots. Please blur or crop any confidential personal credentials before uploading attachments to support tickets. 4. Submitting Feature Feedback & Community Ideas We love hearing ideas from Pioneers! If you want to suggest a new feature (e.g. new mini game for Rush Box, localized community channels, or feed discovery filters): 1. Select Feedback & Suggestions on our Contact Form. 2. Clearly explain the proposed feature and why it would benefit the broader Pioneer community. 3. Suggest practical UX workflows or references where applicable. Community feedback is reviewed weekly during product roadmap planning sessions."
+  },
+  {
+    "id": "shared/billing-refunds-policies/refund-and-cancellation-guide",
+    "url": "/shared/billing-refunds-policies/refund-and-cancellation-guide",
+    "title": "Refund & Cancellation Rules (7-Day Pro-Rata, Google Play & Non-Refundables)",
+    "summary": "Understand Connect Pi's 7-day remaining-days refund window for Plans and CP Shop Basic passes, Google Play refunds, and non-refundable items.",
+    "category": "billing-refunds-policies",
+    "categoryTitle": "Billing, Refunds & Policies",
+    "product": "shared",
+    "productName": "All Apps",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "refund",
+      "cancellation",
+      "pro-rata",
+      "google-play",
+      "upgrades",
+      "coupons",
+      "escrow"
+    ],
+    "headings": [
+      "1. Eligible refunds (within 7 calendar days)",
+      "2. Strictly non-refundable & irreversible items",
+      "3. How to request an eligible refund",
+      "Notice on timelines & processing windows"
+    ],
+    "body": "Connect Pi aims to keep billing transparent across Web , Pi Browser , and Android . This guide summarizes what qualifies for a refund within our 7 day (1 week)\\ window and which actions are strictly final. 1. Eligible refunds (within 7 calendar days ) | Purchase Type | Refund Eligibility | Refund Method | | | | | | Plus & Pro Plans / Extensions ( Pi Network or Wallet ) | Pro rata refund for remaining unused days if requested within 7 calendar days | Credited in Pi to your Connect Pi Wallet | | Basic Membership Passes ( CP Shop 1M / 2M) | Pro rata refund for remaining unused days if requested within 7 calendar days (unless upgraded) | Credited in CP back to your CP balance | | Android App (Google Play Billing) | Automated refund via Google Play within 48 hours , or developer refund request via support within 7 calendar days | Returned by Google to your original payment method (3–5 business days ) | | Duplicate / Technical Errors | Full audit & restoration if Pi/CP was deducted without activation or charged twice accidentally within 7 calendar days | Original currency ( Pi or CP ) | Pro rata refunds cover only the unused remaining days from the time your request is processed ( unused days / total plan days ). Days already consumed or plans that have fully expired are not refundable. 2. Strictly non refundable & irreversible items Plan Upgrades ( /plans/upgrade ): Converting Basic → Plus , Basic → Pro , or Plus → Pro is permanent and non refundable . Downgrades are not offered. CP Shop Discount Coupons ( /shop ): Redeeming CP for 15% , 30% , or 50% discount coupons is final once the private code is issued, whether used, unused, or expired. 1 π Profile Card Activation: One time activation unlocking /@username and CP Profile Studio is non refundable once active (unless a technical activation failure occurred within 7 days ). Creator Tips: Voluntary tips sent to creators cannot be reversed once credited. Marketplace Escrow Self Release: Clicking Mark as Complete permanently releases escrow funds to the seller and cannot be refunded afterward. 3. How to request an eligible refund Email contact@connectpi.in (or use the Contact form) within 7 calendar days of the transaction date. Requests received after 7 days cannot be accepted. Attach your Connect Pi username , Order ID (or Pi Payment ID / txid ), and the reason for your request. For Android Google Play purchases past 48 hours , include your Google Play Order Number ( GPA.xxxx xxxx xxxx xxxxx ). Our support team verifies your order ledger, deactivates the remaining refunded days, and credits the pro rata amount back to your original payment source. Notice on timelines & processing windows \\ Values marked with an asterisk ( )—including the 7 calendar day refund window, 48 hour Google Play self service window, 3–5 business day Google processing time, coupon tiers ( 15% / 30% / 50% ), and 1 π Profile Card fee—reflect live Connect Pi policies as of December 15, 2026 . These windows or fees may be updated over time; always review the live Refund & Cancellation Policy on Connect Pi for the latest terms."
+  },
+  {
+    "id": "shared/billing-refunds-policies/troubleshooting-stuck-pi-payments",
+    "url": "/shared/billing-refunds-policies/troubleshooting-stuck-pi-payments",
+    "title": "Troubleshooting Pending or Stuck Pi Payments",
+    "summary": "Resolve expired 10-minute Pi rate locks, incomplete Pi Browser payments, and open-payment blocks before upgrading or buying in CP Shop.",
+    "category": "billing-refunds-policies",
+    "categoryTitle": "Billing, Refunds & Policies",
+    "product": "shared",
+    "productName": "All Apps",
+    "productAccent": "#5B2FC9",
+    "tags": [
+      "pi-payment",
+      "stuck-payment",
+      "rate-lock",
+      "open-payment",
+      "troubleshooting",
+      "txid"
+    ],
+    "headings": [
+      "1. Understand your order status",
+      "2. Step-by-step recovery",
+      "3. Contacting support for stuck approved payments",
+      "Notice on timers & windows"
+    ],
+    "body": "When checking out on Connect Pi with Pi Network , orders pass through rate locking, Pi Browser approval, and blockchain completion. If your connection drops or a payment stalls, use the steps below to recover or clear it safely. 1. Understand your order status | Status | What It Means | What to Do | | | | | | Expired ( 10 minute timer ended) | No Pi was charged; locked rate & claims were released | Tap Start again on /plans/checkout for a fresh lock | | Created (still within 10 minutes ) | Order is waiting for payment | Tap Pay or Cancel on /plans/checkout | | Approved / Completing | Pi approval started and needs blockchain completion | Re authenticate inside Pi Browser or contact support with paymentId & txid | | Failed / Cancelled | Payment aborted; coupon & sale slots released | Safe to start a fresh checkout or proceed to Upgrade / CP Shop | 2. Step by step recovery If you approved a payment in Pi Browser and the screen froze before completion, reopen connectpi.in/plans/checkout inside Pi Browser and sign in again. Connect Pi automatically checks for incomplete Pi SDK payments during authentication. If /plans/upgrade or /shop shows an open payment notice, tap Go to payment to finish your pending checkout—or tap Cancel the payment to release your reserved coupon and clear the block immediately. If your timer hit 00:00 , nothing was deducted. Tap Start again to generate a new quote at the current Pi/USD rate. If your Pi wallet balance already decreased on chain, check Billing history ( /wallet ) or reopen /plans/checkout before creating a second payment. Duplicate charges or technical errors can be audited when reported within 7 calendar days . 3. Contacting support for stuck approved payments If Pi was deducted on chain and your membership did not activate automatically, email contact@connectpi.in (or visit /contact ) with: Your Connect Pi username Your Order ID (shown on /plans/checkout ) Your Pi Payment ID ( identifier ) and blockchain transaction hash ( txid ) Our team can verify the payment directly against Pi Network servers and either complete your activation or release the order cleanly. Notice on timers & windows \\ Values marked with an asterisk ( )—including the 10 minute checkout rate lock timer and 7 calendar day audit/refund window—reflect live Connect Pi settings as of December 15, 2026 . These durations may change in future updates; always check /plans/checkout for the active timer."
+  }
+]

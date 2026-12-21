@@ -2,9 +2,22 @@
   {
     "slug": "getting-started",
     "title": "Installation & setup",
-    "description": "Download, install, and configure the ConnectPi mobile app.",
+    "description": "Download, install, log in, and create your account in the ConnectPi mobile app.",
     "icon": "smartphone",
     "order": 1
+  },
+  {
+    "slug": "account",
+    "title": "Account & login",
+    "description": "Passkeys, saved login, devices, and password help.",
+    "icon": "user",
+    "order": 2
+  },
+  {
+    "slug": "troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Fix login problems: Pi Browser, passkey, saved login, fingerprint, and network errors.",
+    "icon": "wrench",
+    "order": 3
   }
 ]
-

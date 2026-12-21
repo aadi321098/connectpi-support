@@ -1,0 +1,92 @@
+---
+title: "How to fix \"Pi Browser did not open\""
+summary: "Tapped Open in Pi Browser and nothing happened? Tap Try again, open aditya.pinet.com/app-link yourself in Pi Browser, or switch to signing in inside the app."
+category: "troubleshooting"
+order: 20
+featured: false
+tags: ["pi browser", "did not open", "app-link", "login", "troubleshooting"]
+related: ["getting-started/log-in-with-pi-browser", "getting-started/log-in-with-pi-in-app", "troubleshooting/fix-login-problems"]
+updated: "2026-12-21"
+published: true
+platform: ["android"]
+faq:
+  - q: "Pi Browser did not open. Is my account safe?"
+    a: "Yes. The banner itself says your account is safe. No sign-in has been half-completed and nothing has changed on your account. Tap Try again, open aditya.pinet.com/app-link yourself in Pi Browser, or switch to Sign in inside Connect Pi."
+  - q: "What address do I type in Pi Browser?"
+    a: "Type aditya.pinet.com/app-link in Pi Browser's address bar. Open the Connect Pi app once first and leave it in the background, then open the link — the App Link page continues the same sign-in flow."
+  - q: "Pi Browser opened but the Connect Pi app did not come back. What do I tap?"
+    a: "On the Successfully Linked screen in Pi Browser, tap Open in App. Back in Connect Pi, check the username on the Auto Login Request screen and tap Continue to Login."
+  - q: "Do I need Pi Browser installed for this to work?"
+    a: "Yes, for this method. Pi Browser must be installed and signed in to your own Pi account. If you do not have it, use Sign in inside Connect Pi or username and password instead — same account, no Pi Browser needed."
+  - q: "The wrong Pi account is signed in inside Pi Browser. What happens?"
+    a: "You would enter Connect Pi as that Pi account. Check the username on the approval and Auto Login Request screens before confirming. If it is not yours, cancel, sign in to Pi Browser with your own Pi account, and start again."
+  - q: "Will Connect Pi ask for my Pi passphrase to fix this?"
+    a: "Never. You only approve the sign-in inside Pi Browser. Never type your 24-word Pi passphrase into Connect Pi or share it with anyone."
+---
+
+You tapped **Continue with Pi**, chose the second method — **Open in Pi Browser** — and Pi Browser never opened. Instead, the app shows this banner:
+
+> "Pi Browser did not open — This happens sometimes. Tap Try again, or switch to the other option above. Your account is safe."
+
+Your account really is safe. Nothing has gone wrong with it, and no sign-in has been half-completed. Work through the fixes below in order — most people are in within a minute.
+
+## Quick fix, in order
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/pi-browser-options.svg"
+  alt="Connect Pi log-in screen and Continue with Pi options screen side by side with numbered markers: Continue with Pi button, Open in Pi Browser option, optional referral code field, and Remember this device checkbox"
+  caption="1: Continue with Pi. 2: Open in Pi Browser — the second option. 3: Referral code (optional). 4: Remember this device."
+  width={1000}
+  height={1000}
+/>
+
+<Steps>
+  <Step title="1. Tap Try again">
+    Tap **Try again** on the banner to have another go at opening Pi Browser. This often works on the second attempt. If Pi Browser opens, wait for the **App Link** checks, tap **Connect to Mobile App**, then confirm with **Continue to Login** back in the Connect Pi app. The full flow is in [How to log in or sign up with Pi Browser](/connectpi-app/getting-started/log-in-with-pi-browser).
+  </Step>
+  <Step title="2. Open the app link yourself in Pi Browser">
+    If Pi Browser still will not open from the app, open it yourself. First open the Connect Pi app once and leave it in the background — press your phone's home button instead of closing it. Then open **Pi Browser** from your home screen and type **aditya.pinet.com/app-link** in its address bar. The **App Link** page continues the same sign-in: wait for the checks (**Authenticate with Pi Network**, **Link credentials to mobile app**, **Open Connect Pi app**), tap **Connect to Mobile App**, approve any Pi request, and check the Pi username shown is yours.
+  </Step>
+  <Step title="3. If the app does not open by itself, tap Open in App">
+    After linking, Pi Browser may show **Successfully Linked!** — "Credentials linked successfully! If the app didn't open automatically, use the link below." Tap **Open in App** (marker **1** below) to jump back into Connect Pi. On the **Auto Login Request** screen, check the **USERNAME** is your account, then tap **Continue to Login**. The app shows **Verifying Web Session...**, then **Authenticated!**, and takes you to your home feed.
+  </Step>
+  <Step title="4. Or switch to signing in inside the app">
+    If Pi Browser will not cooperate at all, tap **Back to log in** and use the first Pi method instead: [How to log in or sign up with Pi inside the app](/connectpi-app/getting-started/log-in-with-pi-in-app). It signs you into exactly the same account and does not need Pi Browser to open.
+  </Step>
+</Steps>
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/pi-browser-manual-link.svg"
+  alt="App Link Successfully Linked screen in Pi Browser with a numbered marker on the Open in App button"
+  caption="Successfully Linked! If the app did not open automatically, tap 1: Open in App."
+  width={500}
+  height={785}
+/>
+
+## Detailed checks
+
+If the quick fix did not work, check these one by one:
+
+- **Is Pi Browser installed?** This method needs the Pi Browser app on this phone. If it is not installed, install it and sign in to your Pi account there first — or simply use **Sign in inside Connect Pi** instead.
+- **Are you signed in to Pi Browser with your own Pi account?** The approval happens inside Pi Browser, so the Pi account signed in there is the account you will enter Connect Pi with. If a different account is signed in, sign out of it in Pi Browser, sign in with yours, and start again.
+- **Is your internet working?** Both Pi Browser and the Connect Pi app need a connection. Try opening another website in Pi Browser. If nothing loads, fix the connection first — see [How to fix a network error or login stuck loading](/connectpi-app/troubleshooting/network-error-login-stuck).
+- **Did you leave Connect Pi in the background?** When you open **aditya.pinet.com/app-link** yourself, Connect Pi should already be open in the background so it can receive the sign-in. Open Connect Pi, press home, then open the link in Pi Browser.
+- **Did you tap the right option?** On the **Continue with Pi** screen, **Open in Pi Browser** is the second option, under **Sign in inside Connect Pi**. Set **Referral code (optional)** and **Remember this device** before you leave the app — your choices are remembered when you come back.
+- **Stuck on Initializing or Authenticating?** Give the App Link page a few seconds on a good connection. If it never moves, go back, check your connection, and open the link again.
+
+<Callout type="tip" title="Set up a passkey once you are in">
+A few seconds after a successful sign-in, the app offers **Log in faster with a passkey**. Tap **Set up passkey** — next time you can log in with your fingerprint, with no waiting for Pi Browser at all. See [How to set up a passkey](/connectpi-app/account/set-up-and-use-passkey).
+</Callout>
+
+## Still having trouble? Try another method
+
+Pi Browser is only one way in. These open the same account:
+
+- [How to log in or sign up with Pi inside the app](/connectpi-app/getting-started/log-in-with-pi-in-app) — the first Pi method, no Pi Browser needed.
+- [How to log in with username and password](/connectpi-app/getting-started/log-in-with-username-password)
+- [How to log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey) — if you set one up before.
+- Back to [How to fix login problems](/connectpi-app/troubleshooting/fix-login-problems) if your screen shows something different.
+
+If none of these work, contact us with the exact message on screen and your username. Never send your password or Pi passphrase.
+
+<ContactCTA app="connectpi-app" />

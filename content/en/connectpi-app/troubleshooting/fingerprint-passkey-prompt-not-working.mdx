@@ -1,0 +1,95 @@
+---
+title: "How to fix a cancelled or failing fingerprint or passkey prompt"
+summary: "Cancelled the fingerprint sheet, or your fingerprint keeps being rejected? Retry, use your PIN or pattern, clean the sensor, or log in another way."
+category: "troubleshooting"
+order: 50
+featured: false
+tags: ["fingerprint", "passkey", "prompt cancelled", "login", "troubleshooting"]
+related: ["getting-started/log-in-with-passkey", "account/set-up-and-use-passkey", "troubleshooting/no-passkey-found"]
+updated: "2026-12-21"
+published: true
+platform: ["android"]
+faq:
+  - q: "I cancelled the fingerprint or passkey prompt. Am I locked out?"
+    a: "No. Cancelling only stops that one attempt — your account and passkey are untouched. Go back to the log-in options and either try the passkey again or choose another way in, such as Continue with Pi or your username and password."
+  - q: "My fingerprint keeps being rejected. What can I try?"
+    a: "Dry your finger and clean the sensor, press the part of your finger you registered, and try a different registered finger. If it still fails, use your phone PIN, pattern, or password when Android offers it — that confirms the same passkey."
+  - q: "Can I use my PIN or pattern instead of fingerprint?"
+    a: "Yes. The prompt is shown by Android, and it usually offers your screen lock — PIN, pattern, or password — as a fallback. Confirming with screen lock works exactly like fingerprint for passkey login and setup."
+  - q: "The prompt closed before I could do anything. Why?"
+    a: "Tapping outside the sheet, pressing Back, or letting it time out all cancel the prompt. Just start again: tap Continue with passkey (or Set up passkey during setup) and complete the sheet without touching outside it."
+  - q: "This happened while setting up a passkey, not logging in. Is that different?"
+    a: "The fix is the same. Cancelling during setup simply means the passkey was not created yet. Log in, wait for the setup prompt or open Settings, then Passkeys, then Add passkey on this phone, and complete the fingerprint sheet this time."
+  - q: "Fingerprint never works on my phone. Can I still use passkeys?"
+    a: "Yes, if your phone has a screen lock. Confirm with PIN, pattern, or password instead. And Pi or password login always remain available as a backup."
+---
+
+When you log in or set up a passkey, your phone shows a fingerprint or passkey prompt. That sheet is drawn by **Android and Google Password Manager**, not by Connect Pi — which is why it looks like your phone's own unlock screen. If you cancelled it, tapped outside it, or your fingerprint keeps being rejected, do not worry: **cancelling does not harm your account or your passkey.** It only stops that one attempt.
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-fingerprint-confirm.svg"
+  alt="Android fingerprint confirmation sheet with numbered markers: touch the fingerprint sensor or use screen lock, and Cancel"
+  caption="Illustration of the Android confirmation sheet — yours may look a little different. 1: Touch the fingerprint sensor (or use your screen lock). 2: Cancel stops the attempt."
+  width={780}
+  height={848}
+/>
+
+## Quick fix, in order
+
+<Steps>
+  <Step title="1. Simply try again">
+    Go back to the log-in screen and tap **Continue with passkey** again — or tap your account on **Welcome back** / **Choose an account**. This time, complete the sheet without tapping outside it or pressing Back. Most cancellations are one accidental tap.
+  </Step>
+  <Step title="2. Use your PIN, pattern, or password instead">
+    If fingerprint is not working, look for the screen-lock option on the Android sheet and confirm with your phone **PIN, pattern, or password**. It confirms the same passkey — Connect Pi does not mind which one you use.
+  </Step>
+  <Step title="3. Help the sensor read your finger">
+    Dry your hands, wipe the fingerprint sensor clean, and place the same part of your finger you registered with your phone. Try a different registered finger if you have one. Wet, dirty, or very dry fingers are the usual reason for repeated rejection.
+  </Step>
+  <Step title="4. Pick the right passkey in the picker">
+    If Android shows a list of passkeys, pick the one with your Connect Pi username, tap **Continue**, then confirm. Picking another account's passkey will not log you into yours.
+  </Step>
+  <Step title="5. Or log in another way">
+    If the prompt keeps failing, stop retrying and use **Continue with Pi** or your **username and password** instead. You can sort the fingerprint out later from inside your account.
+  </Step>
+</Steps>
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-picker.svg"
+  alt="Android passkey picker with numbered markers: pick the passkey with your username, then Continue and confirm with your fingerprint"
+  caption="Illustration of the Android passkey picker — yours may look a little different. 1: Pick the passkey with your username. 2: Continue, then confirm with your fingerprint."
+  width={780}
+  height={913}
+/>
+
+## Setup prompt vs login prompt
+
+The same sheet appears in two places, and cancelling means something slightly different in each:
+
+- **During login** — cancelling just ends that login attempt. Your passkey still exists and will work next time you complete the sheet. The normal flow is in [How to log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey).
+- **During setup** — cancelling means the passkey was **not created yet**. Nothing is broken; log in, then either wait for the **Log in faster with a passkey** prompt a few seconds after login, or go to **Settings**, then **Account & Security**, then **Passkeys**, then **Add passkey on this phone**, and complete the sheet. Full steps: [How to set up a passkey](/connectpi-app/account/set-up-and-use-passkey).
+- **"No passkey found" instead of a prompt** — that is a different problem: the app could not find a passkey at all. See [How to fix "No passkey found"](/connectpi-app/troubleshooting/no-passkey-found).
+
+## Detailed checks
+
+- **Check your phone's fingerprint unlock itself.** Lock your phone and unlock it with your fingerprint. If that fails too, the problem is the phone's fingerprint registration, not Connect Pi — re-register your fingerprint in your phone's Settings, then try Connect Pi again.
+- **Check a screen lock is set.** Passkeys need your phone to have a PIN, pattern, password, or fingerprint set up. Without any screen lock, Android cannot confirm a passkey.
+- **Give it a moment.** On slower phones the sheet can take a second to appear. Wait for it instead of tapping buttons repeatedly, which can cancel it as soon as it opens.
+- **Restart the app.** Close Connect Pi fully and open it again, then try **Continue with passkey** once more.
+
+<Callout type="note" title="Your passkey survives all of this">
+Cancelling a prompt, logging out, removing your account from this device, and even resetting your password do not delete your passkey. Only removing it yourself in **Settings → Passkeys** does.
+</Callout>
+
+## Still having trouble? Try another method
+
+Passkey is only one way into Connect Pi. These open the same account:
+
+- [How to log in or sign up with Pi inside the app](/connectpi-app/getting-started/log-in-with-pi-in-app)
+- [How to log in or sign up with Pi Browser](/connectpi-app/getting-started/log-in-with-pi-browser)
+- [How to log in with username and password](/connectpi-app/getting-started/log-in-with-username-password)
+- Back to [How to fix login problems](/connectpi-app/troubleshooting/fix-login-problems) for other messages.
+
+If you still cannot get in, contact us with the exact message on screen and your username. Never send your password or Pi passphrase.
+
+<ContactCTA app="connectpi-app" />

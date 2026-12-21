@@ -1,0 +1,170 @@
+---
+title: "How to log out, log out everywhere, or remove your account from this device"
+summary: "Choose between Log out, Log out from all devices, and removing an account from this device — and see exactly what stays on your phone each time."
+category: "account"
+order: 30
+featured: false
+tags: ["log-out", "remove-device", "saved-login", "passkey", "android"]
+related: ["account/saved-login-remember-me", "account/set-up-and-use-passkey", "account/manage-devices"]
+updated: "2026-12-21"
+published: true
+platform: ["android"]
+faq:
+  - q: "If I tap Log out, can I still use one-tap login next time?"
+    a: "Yes. A normal Log out keeps your saved account and saved login on the phone, so you can tap Continue as your name to get back in with one tap. The log out sheet says: Your account stays saved on this phone, so you can come back with one tap."
+  - q: "Why is there no remove from this device option in the log out sheet?"
+    a: "That option is not in the log out sheet on purpose. To remove a saved account from a phone, use Remove from this device on the Welcome back screen, or go to Settings, then Devices and saved logins."
+  - q: "Does logging out delete my passkey?"
+    a: "No. Your passkey stays in Google Password Manager after Log out, after removing your account from a device, after Log out from all devices, and after a password change or reset. Only you can remove it manually in Settings, under Passkeys."
+  - q: "What should I do if my phone is lost or stolen?"
+    a: "Log in on another device, log the lost phone out and remove its saved login in Settings under Devices and saved logins, and also remove its passkey in Settings under Passkeys. Log out from all devices also signs out everywhere and removes all saved logins, but it does not delete the passkey."
+  - q: "Does removing my account from this device delete my Connect Pi account?"
+    a: "No. It only removes the saved account and its saved login from this phone. Your account, posts, and passkey are untouched, and you can log in again any time with your password, Pi, or passkey."
+  - q: "I logged out from all devices by mistake. What now?"
+    a: "Nothing is lost. Log in again on each phone you use, with your password, Pi, or passkey, and keep Remember this device on if you want one-tap saved login back on that phone."
+---
+
+There are three different ways to leave your account on a phone, and they do different things. This guide explains each one so you can pick the right one — especially the difference between simply logging out and removing your account from the device.
+
+## The log out sheet
+
+When you choose to log out — from your Profile, from Settings, or from the session-expired message in Rewards — Connect Pi shows a log out sheet. It names your account at the top, for example **Log out of @yourusername?**, and tells you what will happen: *"Your account stays saved on this phone, so you can come back with one tap."*
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/log-out-sheet.svg"
+  alt="Log out sheet with numbered markers on Log out, Log out from all devices, the note that your passkey is not deleted, and Cancel"
+  caption="The log out sheet. 1: Log out keeps one-tap login on this phone. 2: Log out from all devices signs out everywhere. 3: Your passkey is not deleted when you log out. 4: Cancel keeps you logged in."
+  width={770}
+  height={740}
+/>
+
+The sheet has three options:
+
+- **Log out** (marker **1**) — signs you out on this phone, but keeps your saved account and [saved login](/connectpi-app/account/saved-login-remember-me) on the phone.
+- **Log out from all devices** (marker **2**) — signs you out everywhere and removes all saved logins on all devices.
+- **Cancel** (marker **4**) — closes the sheet and keeps you logged in. Nothing changes.
+
+It also reminds you, in plain words: *"Your passkey is not deleted when you log out."* (marker **3**)
+
+<Callout type="note" title="Remove from this device is not in this sheet">
+There is no "log out and remove from this device" option in the log out sheet — that is on purpose, so it cannot be tapped by mistake. To remove a saved account from a phone, log out first, then use **Remove from this device** on the **Welcome back** screen, or go to **Settings**, then **Devices and saved logins**. The steps are below.
+</Callout>
+
+## Option 1: Log out (keep one-tap login)
+
+Use this for everyday logging out on your own phone.
+
+<Steps>
+  <Step title="1. Open the log out sheet">
+    Go to your Profile or Settings and choose to log out, so the log out sheet appears. Check the username at the top is yours.
+  </Step>
+  <Step title="2. Tap Log out">
+    Tap the yellow **Log out** button (marker **1** in the screenshot above). You are signed out on this phone.
+  </Step>
+  <Step title="3. Log back in with one tap">
+    Next time you open Connect Pi, you will see **Welcome back** with your name. Tap **Continue as** your name to log back in with your saved login — or confirm with your fingerprint or screen lock if that account uses a passkey. No password needed either way.
+  </Step>
+</Steps>
+
+Your saved account and saved login stay on the phone. Nothing is removed, and your passkey — if you have one — stays in Google Password Manager.
+
+## Option 2: Log out from all devices
+
+Use this if you want to sign out everywhere at once — for example, if you logged in on a phone you no longer have, or you are not sure which phones are still logged in.
+
+<Steps>
+  <Step title="1. Open the log out sheet">
+    Go to your Profile or Settings and choose to log out, so the log out sheet appears.
+  </Step>
+  <Step title="2. Tap Log out from all devices">
+    Tap **Log out from all devices** (marker **2**). Connect Pi signs your account out on every device, including this phone.
+  </Step>
+  <Step title="3. Log in again on each device">
+    All saved logins are removed on all devices, so saved-login one-tap login will not work anywhere until you log in again the regular way — with your [password](/connectpi-app/getting-started/log-in-with-username-password) or [with Pi](/connectpi-app/getting-started/log-in-with-pi-in-app) — and save your login again with **Remember this device**. If an account has a passkey, the passkey is not removed, so you can still [log in with your passkey](/connectpi-app/getting-started/log-in-with-passkey).
+  </Step>
+</Steps>
+
+You can also do this from **Settings**, then **Devices and saved logins**, where the same **Log out from all devices** button sits under your device list. See [How to manage devices and saved logins](/connectpi-app/account/manage-devices).
+
+<Callout type="warning" title="This does not delete your passkey">
+**Log out from all devices** signs you out everywhere and removes all saved logins, but it does not delete any passkey. Passkeys stay in Google Password Manager until you remove them yourself in **Settings**, then **Passkeys**.
+</Callout>
+
+## Option 3: Remove your account from this device
+
+Use this when you no longer want your saved account or one-tap login on this phone — for example, before giving the phone to someone else, or on a shared phone. This option is not in the log out sheet, so it takes two short steps.
+
+### From the Welcome back screen
+
+<Steps>
+  <Step title="1. Log out first">
+    Open the log out sheet and tap **Log out**, as in Option 1 above.
+  </Step>
+  <Step title="2. Open Connect Pi again">
+    Open the app so you see **Welcome back** (one saved account) or **Choose an account** (more than one saved account).
+  </Step>
+  <Step title="3. Tap the remove option">
+    With one saved account, tap **Remove from this device**. With more than one, tap **Remove accounts from this device**. Your saved account and its saved login are removed from this phone, so one-tap login for that account no longer works here.
+  </Step>
+</Steps>
+
+### From Settings
+
+You can also manage this in **Settings**, then **Account & Security**, then **Devices and saved logins**, where you can see this phone and your other devices, log a device out, and tap **Remove saved login**. Removing a saved login also logs that device out. See [How to manage devices and saved logins](/connectpi-app/account/manage-devices) for the full steps with screenshots.
+
+Removing your account from this device does not delete your Connect Pi account. You can always log in again with your username and password or with Pi — and with your passkey, if you set one up, since removing the account does not delete it.
+
+## What stays and what is removed
+
+| | **Log out** | **Log out from all devices** | **Remove from this device** |
+| --- | --- | --- | --- |
+| Signed out on this phone | Yes | Yes | Already logged out first |
+| Signed out on other devices | No | Yes, everywhere | No |
+| Saved account on this phone | Kept | Removed everywhere | Removed |
+| Saved login (one-tap) | Kept on this phone | Removed on all devices | Removed on this phone |
+| Passkey in Google Password Manager | Kept | Kept | Kept |
+| Your Connect Pi account | Kept | Kept | Kept |
+
+## Your passkey is never deleted by logging out
+
+Whichever option you choose, your [passkey](/connectpi-app/account/set-up-and-use-passkey) stays in Google Password Manager. A passkey is not deleted when you:
+
+- tap **Log out**,
+- remove your account from this device,
+- tap **Log out from all devices**, or
+- change or [reset your password](/connectpi-app/account/forgot-password-in-app).
+
+The only way to remove a passkey is to remove it yourself in **Settings**, then **Passkeys**, using **Remove**. Viewing and removing passkeys needs a recent login — a password, Pi, or passkey login within the last 10 minutes; a saved login does not count. The app may first show **Confirm it's you** and ask you to verify with your passkey or password. See [How to manage passkeys in Settings](/connectpi-app/account/manage-passkeys).
+
+## If your phone is lost or stolen
+
+Act as soon as you can. Both removals below matter: removing the device does not remove the passkey, and removing the passkey does not remove the device.
+
+<Steps>
+  <Step title="1. Log in on another device">
+    Log in to Connect Pi on a device you still have, using your password, Pi, or passkey.
+  </Step>
+  <Step title="2. Log out the lost phone and remove its saved login">
+    Go to **Settings**, then **Account & Security**, then **Devices and saved logins**. Find the lost phone, tap **Log out**, check the confirmation alert, then tap **Remove saved login** on the same entry. You can also use **Log out from all devices** to sign out everywhere and remove all saved logins at once.
+  </Step>
+  <Step title="3. Remove its passkey too">
+    Go to **Settings**, then **Account & Security**, then **Passkeys**, and remove the passkey that belonged to the lost phone. Do this within 10 minutes of logging in, while your login still counts as recent — or verify on the **Confirm it's you** screen if it appears.
+  </Step>
+</Steps>
+
+## Problems and what to do
+
+- **I tapped Log out from all devices by mistake.** Log in again on each phone you use. Keep **Remember this device** on to get one-tap saved login back. Your passkey still works.
+- **After logging out, one tap asks for my fingerprint.** That account uses a passkey, not saved login — that is normal, and it is the more secure option.
+- **I removed my account from this phone and now I cannot get in.** Use **Use another account** on the log-in screen and log in with your password, Pi, or passkey. If you forgot your password, [reset it](/connectpi-app/account/forgot-password-in-app).
+- **The log out sheet shows a different username.** Tap **Cancel**, check which account is logged in, and only log out when the name at the top is the account you mean to leave.
+
+## Still having trouble? Try another method
+
+- [Log in with username and password](/connectpi-app/getting-started/log-in-with-username-password)
+- [Log in or sign up with Pi inside the app](/connectpi-app/getting-started/log-in-with-pi-in-app)
+- [Log in or sign up with Pi Browser](/connectpi-app/getting-started/log-in-with-pi-browser)
+- [Log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey)
+- [How saved login works](/connectpi-app/account/saved-login-remember-me)
+
+<ContactCTA app="connectpi-app" />
