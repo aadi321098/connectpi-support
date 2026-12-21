@@ -1,0 +1,99 @@
+---
+title: "How to fix \"Saved login expired\""
+summary: "Your one-tap saved login ran out. Enter your password once, or continue with Pi once, tick Remember this device, and one-tap login works again."
+category: "troubleshooting"
+order: 40
+featured: false
+tags: ["saved login", "expired", "remember this device", "login", "troubleshooting"]
+related: ["account/saved-login-remember-me", "getting-started/log-in-with-username-password", "troubleshooting/fix-login-problems"]
+updated: "2026-12-21"
+published: true
+platform: ["android"]
+faq:
+  - q: "What does Saved login expired mean?"
+    a: "Your one-tap saved login has expired, so the app asks you to log in properly once. Enter your password once, or continue with Pi once, to get back in. Your account itself is completely fine."
+  - q: "Why did my saved login expire?"
+    a: "Saved login lasts up to 90 days and each use renews it. It expires if 90 days pass without using it, if it was removed in Settings, if you logged out from all devices, or if a passkey replaced it on this phone."
+  - q: "How do I get one-tap login back?"
+    a: "Log in once with your password or Pi and leave Remember this device ticked. That creates a fresh saved login on this phone for up to 90 days."
+  - q: "I forgot my password and my saved login expired. What now?"
+    a: "Tap Forgot password on the log-in screen and reset it by email, or log in with Continue with Pi or a passkey instead. Resetting your password does not delete your passkey."
+  - q: "I joined with Pi. Why is it asking me for a password?"
+    a: "It should not need one — Pi accounts see Continue with Pi once to get back in. Tap Continue with Pi. If you also set a password earlier you may use it, but Pi alone is enough."
+  - q: "Is Remember this device safe on a shared phone?"
+    a: "Only tick it on your own phone. Anyone holding the phone could tap your saved account and get in. On a shared or borrowed phone, leave it unticked, and remove your saved account when you are done."
+---
+
+You opened the app expecting one-tap login, and instead it says **Saved login expired**. Do not worry — your account is fine. Saved login is a convenience that lasts **up to 90 days**, and when it runs out the app simply asks you to log in properly **once**. What you see next depends on how you normally log in.
+
+## If you log in with a password
+
+You will see a **Saved login expired** banner with the message *"Please enter your password once to continue."* Your username is already filled in for you.
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/saved-login-expired.svg"
+  alt="Saved login expired screen with numbered markers: the expiry message, password field, Remember this device checkbox, and Log in button"
+  caption="Saved login expired (illustration). 1: The expiry message. 2: Type your password once. 3: Remember this device. 4: Log in."
+  width={780}
+  height={1688}
+/>
+
+<Steps>
+  <Step title="1. Enter your password once">
+    Type your password (marker **2**). Tap **Show** if you want to check what you typed, and **Hide** to hide it again. Check the prefilled username is yours — if it is not, tap **Use another account** instead.
+  </Step>
+  <Step title="2. Leave Remember this device ticked">
+    **Remember this device** (marker **3**) gives you one-tap sign-in again for up to 90 days. Tap the **(i)** icon to read: "One tap sign in for up to 90 days. Remove it any time in Settings." Untick it only on a shared or borrowed phone.
+  </Step>
+  <Step title="3. Tap Log in">
+    Tap **Log in** (marker **4**). You only needed the password this once — next time, **Welcome back** and **Continue as** your name will log you in with one tap.
+  </Step>
+</Steps>
+
+Forgot that password? Tap **Forgot password?** and follow [How to reset your password](/connectpi-app/account/forgot-password-in-app). The reset link goes to your email and stays valid for 30 minutes.
+
+## If you log in with Pi
+
+You will see a **Saved login expired** banner with the message *"Continue with Pi once to get back in."*
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/saved-login-expired-pi.svg"
+  alt="Saved login expired screen for Pi users with numbered markers: the banner, Continue with Pi button, and Use another account option"
+  caption="Saved login expired for Pi users (illustration). 1: The banner explains what happened. 2: Continue with Pi once to get back in. 3: Use another account instead."
+  width={780}
+  height={1688}
+/>
+
+<Steps>
+  <Step title="1. Tap Continue with Pi">
+    Tap **Continue with Pi** (marker **2**) and sign in with Pi once — inside the app or through Pi Browser. Leave **Remember this device** ticked on the Pi screen if you want one-tap login back on this phone.
+  </Step>
+  <Step title="2. Or use another account">
+    If the saved account shown is not the one you want, tap **Use another account** (marker **3**) and log in with your own details instead.
+  </Step>
+</Steps>
+
+## Why saved login expires
+
+- **90 days passed.** Saved login lasts up to 90 days, and every time you use it the 90 days start again. Leave the app unused long enough and it expires — that is normal, and logging in once renews it.
+- **It was removed.** Removing a saved account from the **Welcome back** screen, tapping **Remove saved login** in **Settings → Devices and saved logins**, or choosing **Log out from all devices** ends saved login on that phone.
+- **A passkey replaced it.** Setting up a passkey on this phone automatically replaces that phone's saved login — from then on, your account shows the **Passkey** label and signs in with your fingerprint instead. That is an upgrade, not a problem. See [How to log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey).
+- **It is one-time use by design.** Each saved-login token works once and is renewed when you use it, which keeps one-tap login safe. An expired message just means the renewal chain ended and a real login is needed once.
+
+<Callout type="note" title="Saved login is not a full login">
+Entering through saved login does not count as a recent login, so sensitive actions — like managing passkeys — may still ask you to log in properly. That is a security feature. The full explanation is in [How to use saved login (one-tap login) and saved accounts](/connectpi-app/account/saved-login-remember-me).
+</Callout>
+
+## Still having trouble? Try another method
+
+If the password or Pi login itself is failing, these open the same account:
+
+- [How to log in or sign up with Pi inside the app](/connectpi-app/getting-started/log-in-with-pi-in-app)
+- [How to log in or sign up with Pi Browser](/connectpi-app/getting-started/log-in-with-pi-browser)
+- [How to log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey)
+- [How to reset your password](/connectpi-app/account/forgot-password-in-app) — if the password is the problem.
+- Back to [How to fix login problems](/connectpi-app/troubleshooting/fix-login-problems) for other messages.
+
+If you still cannot get in, contact us with the exact message on screen and your username. Never send your password or Pi passphrase.
+
+<ContactCTA app="connectpi-app" />

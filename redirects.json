@@ -23,5 +23,15 @@
     "source": "/community-guidelines",
     "destination": "/legal/community-guidelines",
     "permanent": true
+  },
+  {
+    "source": "/connectpi-app/account/manage-devices-and-passkeys",
+    "destination": "/connectpi-app/account/manage-devices",
+    "permanent": true
+  },
+  {
+    "source": "/connectpi-app/account/cant-login-troubleshooting",
+    "destination": "/connectpi-app/troubleshooting/fix-login-problems",
+    "permanent": true
   }
 ]

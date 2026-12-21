@@ -1,0 +1,199 @@
+---
+title: "How to set up a passkey"
+summary: "Set up a passkey in the Connect Pi app so you can log in with your fingerprint or screen lock, learn when the setup prompt appears, and fix setup problems."
+category: "account"
+order: 10
+featured: true
+tags: ["passkey", "set-up-passkey", "fingerprint", "login", "account-security"]
+related: ["getting-started/log-in-with-passkey", "account/manage-passkeys", "account/saved-login-remember-me"]
+updated: "2026-12-21"
+published: true
+platform: ["android"]
+faq:
+  - q: "When does Connect Pi ask me to set up a passkey?"
+    a: "About 5.5 seconds after a fresh login or sign-up — for example after logging in with your username and password, creating a new account, or continuing with Pi. The prompt never appears after a saved login or after logging in with a passkey, because those do not count as a fresh login."
+  - q: "I tapped Not now. Can I set up a passkey later?"
+    a: "Yes. Log in recently (within the last 10 minutes) with your password, Pi, or a passkey, then go to Settings, then Passkeys, and tap Add passkey on this phone. If the app shows Confirm it's you, verify with your passkey or password first."
+  - q: "Does setting up a passkey remove my saved login?"
+    a: "Yes, on that phone only. Setting up a passkey replaces the saved login on that phone, so future one-tap logins on that phone use the passkey and ask for your fingerprint or screen lock. Saved logins on your other phones are not affected."
+  - q: "Does logging out or resetting my password delete my passkey?"
+    a: "No. Your passkey stays in Google Password Manager after Log out, after removing your account from a device, after Log out from all devices, and after a password change or reset. Only you can remove it, in Settings, under Passkeys."
+  - q: "How many passkeys can I have?"
+    a: "Up to 20 passkeys on your account. If you reach the limit, remove any passkeys you no longer use in Settings, under Passkeys, before adding a new one."
+  - q: "Does Connect Pi see my fingerprint?"
+    a: "No. Your fingerprint stays on your phone. Android checks it on the phone itself and only tells Connect Pi that the check passed. Connect Pi never sees or stores your fingerprint."
+---
+
+A passkey is the fastest and safest way to log in to Connect Pi. Once you set one up, you log in with your fingerprint or screen lock instead of typing a password — and you do not have to wait for Pi Browser either. This guide explains what a passkey is, when the app offers to set one up, every step of the setup, and what to do if something goes wrong. When you are done, [How to log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey) shows how to use it.
+
+## What is a passkey, and why set one up?
+
+Think of a passkey as a digital key that lives on your phone, saved in **Google Password Manager**. When you log in, Android asks you to confirm it is really you — with your fingerprint, face, or screen lock (PIN or pattern) — and then lets you in. There is nothing to type and nothing to remember.
+
+Setting one up helps you in four ways:
+
+- **Faster logins.** One tap plus your fingerprint, instead of typing a username and password or waiting for Pi Browser.
+- **Nothing to forget.** There is no passkey password to remember, and nothing for anyone to guess or steal by tricking you into typing it somewhere.
+- **Your fingerprint stays private.** It is checked on your phone by Android. Connect Pi never sees it.
+- **It can travel with you.** On a new phone, your passkey can come along with your Google account, so it can help you log in there too.
+
+Your other ways in keep working. Pi login and password login stay available as a backup, exactly as the setup screen says.
+
+## When does the setup prompt appear?
+
+The app shows the **Log in faster with a passkey** screen about **5.5 seconds after a fresh login or sign-up**, whichever method you used:
+
+- after [logging in with username and password](/connectpi-app/getting-started/log-in-with-username-password),
+- after [creating a new account](/connectpi-app/getting-started/create-account-in-app),
+- after [continuing with Pi inside the app](/connectpi-app/getting-started/log-in-with-pi-in-app) or [with Pi Browser](/connectpi-app/getting-started/log-in-with-pi-browser).
+
+Two cases where it **never** appears:
+
+- **After a saved login** (one-tap login). A saved login does not count as a fresh, recent login, so the app does not offer passkey setup right after it.
+- **After logging in with a passkey.** You already have one working on that phone, so there is nothing to set up.
+
+Nothing is forced. If the prompt appears at a bad moment, tap **Not now** and set it up later from Settings — the steps are below.
+
+## Set up your passkey step by step
+
+The numbers in the screenshots match the steps.
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-setup-prompt.svg"
+  alt="Two screens with numbered markers: Log in faster with a passkey screen with Set up passkey and Not now, and the Google Password Manager Create a passkey sheet showing the account and a Continue button"
+  caption="Left: the setup prompt. 1: Set up passkey. 2: Not now. Right: the Google sheet. 3: Check it is your account. 4: Continue."
+  width={1000}
+  height={1000}
+/>
+
+<Steps>
+  <Step title="1. Tap Set up passkey">
+    Log in or sign up as usual, then wait a few seconds for the **Log in faster with a passkey** screen. Read the three points on it — your fingerprint stays on your phone, the passkey can come to a new phone with your Google account, and Pi and password login keep working as a backup. Then tap the yellow **Set up passkey** button (marker **1**). If you would rather do this later, tap **Not now** (marker **2**) instead and use the Settings steps below.
+  </Step>
+  <Step title="2. Check your account on the Google sheet">
+    Android now shows its own sheet, drawn by **Google Password Manager**, not by Connect Pi — that is why it looks different from the rest of the app. It says **Create a passkey** and **This passkey will be used for Connect Pi**. Check that the name and username on the account card (marker **3**) are yours. This is the account the passkey will log you in to.
+  </Step>
+  <Step title="3. Tap Continue">
+    Tap the blue **Continue** button (marker **4**) at the bottom right of the sheet. If you tapped **Set up passkey** by mistake, tap **Cancel** instead — nothing is created and you can set it up later.
+  </Step>
+  <Step title="4. Confirm with your fingerprint or screen lock">
+    Android asks you to confirm it is you. Touch the fingerprint sensor, or use your face, PIN, or pattern if your phone asks for that instead. This check happens on your phone only — Connect Pi never sees your fingerprint or PIN.
+  </Step>
+</Steps>
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-fingerprint-confirm.svg"
+  alt="Illustration of the Android fingerprint sheet with numbered markers on the fingerprint symbol and the Cancel option"
+  caption="Illustration of the Android confirmation sheet — yours may look a little different. 1: Touch the fingerprint sensor (or use your screen lock). 2: Cancel stops the setup."
+  width={780}
+  height={848}
+/>
+
+<Steps>
+  <Step title="5. Wait for Passkey is ready">
+    When the check passes, Connect Pi shows **Passkey is ready**, with your account card and a small **Passkey** label (marker **1** below). The screen also reminds you that the passkey is saved in Google Password Manager, that it replaces the saved login on this phone, and that Pi and password login still work.
+  </Step>
+  <Step title="6. Tap Done">
+    Tap the yellow **Done** button (marker **2**). That is it — your passkey is set up. Next time you need to log in, tap **Continue as** your name and confirm with your fingerprint, as explained in [How to log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey).
+  </Step>
+</Steps>
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-ready.svg"
+  alt="Passkey is ready screen with numbered markers on the Passkey label on the account card and the Done button"
+  caption="Passkey is ready. 1: The Passkey label on your account. 2: Tap Done to finish."
+  width={770}
+  height={1547}
+/>
+
+<Callout type="note" title="The Google sheet is not part of Connect Pi">
+The **Create a passkey** sheet and the fingerprint check are drawn by Android and Google Password Manager. Connect Pi cannot change how they look, and it never receives your fingerprint, face, or PIN — Android only tells the app that the check passed.
+</Callout>
+
+## Tapped Not now? Set it up later in Settings
+
+You can add a passkey at any time. There is one rule: passkey setup needs a **recent login** — a password, Pi, or passkey login within the last **10 minutes**. A saved login does not count as recent. So the safest order is: log in fresh, then go straight to Settings.
+
+<Steps>
+  <Step title="Log in recently">
+    If you have been using the app for a while, or you got in with a saved login, log in again with your password or with Pi first. Then continue within 10 minutes.
+  </Step>
+  <Step title="Open Settings, then Passkeys">
+    In Connect Pi, go to **Settings**, then **Account & Security**, then **Passkeys**. You can also use **Search** in Settings to find **Passkeys**.
+  </Step>
+  <Step title="Tap Add passkey on this phone">
+    Tap the yellow **Add passkey on this phone** button (marker **1** below). The same Google **Create a passkey** sheet appears — check your account, tap **Continue**, and confirm with your fingerprint or screen lock, exactly as in the steps above.
+  </Step>
+</Steps>
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-settings-list.svg"
+  alt="Passkeys screen in Settings with numbered markers on Add passkey on this phone, the existing passkey for this phone with its added and last used dates, and Remove"
+  caption="Settings, then Passkeys. 1: Add passkey on this phone. 2: A passkey already on your account, with when it was added and last used. 3: Remove deletes that passkey."
+  width={770}
+  height={932}
+/>
+
+This screen is also where you can see every passkey on your account (marker **2**), including when each one was added and last used, and remove one you no longer need with **Remove** (marker **3**). For the full picture, see [How to manage passkeys in Settings](/connectpi-app/account/manage-passkeys).
+
+### If you see Confirm it's you
+
+If your login is not recent enough, the Passkeys screen shows **Confirm it's you** instead of your passkey list. It says: *"Verify with your passkey or password to view and manage your passkeys. You will not be logged out."* This is a security check, not an error.
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/passkey-confirm-its-you.svg"
+  alt="Confirm it's you screen in Passkeys settings with numbered markers on Verify with passkey, the Current password field, and Verify with password"
+  caption="Confirm it's you. 1: Verify with passkey. 2: Or type your current password. 3: Verify with password."
+  width={770}
+  height={1504}
+/>
+
+- If you already have a passkey, tap **Verify with passkey** (marker **1**) and confirm with your fingerprint or screen lock.
+- If you do not have a passkey yet, or the fingerprint check does not work, type your **Current password** (marker **2**) and tap **Verify with password** (marker **3**). Tap **Show** next to the field if you want to check what you typed.
+- Joined with Pi and never set a password? Then the password option will not work for you. Log in fresh with Pi instead, and open **Settings**, then **Passkeys**, within 10 minutes.
+
+Once you verify, your passkey list opens and you can tap **Add passkey on this phone**.
+
+## Good things to know
+
+### Setting up a passkey replaces saved login on this phone
+
+If this phone had a [saved login](/connectpi-app/account/saved-login-remember-me) (one-tap login) for your account, setting up a passkey **replaces it on this phone**. From then on, one-tap login on this phone uses the passkey, so you confirm with your fingerprint or screen lock — anyone holding your unlocked phone can no longer tap straight in as you. On the **Choose an account** screen, your account's label changes from **Saved login** to **Passkey**. Saved logins on your other phones are untouched, and you do not need to remove anything yourself.
+
+### You can have up to 20 passkeys
+
+Each phone or device can have its own passkey, up to a maximum of **20 passkeys** on your account. If you try to add one more, Connect Pi shows this exact message:
+
+> "You have reached the maximum number of passkeys (20) on your account. For your security, please remove any unused passkeys in Settings before adding a new one."
+
+Tap **Manage passkeys** on that screen to open your passkey list, remove passkeys from phones you no longer use, and then add the new one. Checking the **added** and **last used** dates on each passkey helps you spot the old ones.
+
+### Logging out and password resets do not delete your passkey
+
+Your passkey stays in Google Password Manager even if you:
+
+- tap **Log out**,
+- remove your account from this device,
+- tap **Log out from all devices**, or
+- change or [reset your password](/connectpi-app/account/forgot-password-in-app).
+
+The only way a passkey is removed is when you remove it yourself in **Settings**, then **Passkeys**, using **Remove**. That also means one important thing: if a phone is lost or stolen, logging out everywhere is **not** enough — remove that phone in **Settings**, then **Devices**, and also remove its passkey in **Settings**, then **Passkeys**.
+
+## If setup does not work
+
+- **I cancelled the fingerprint check, or the sheet closed.** Nothing is broken and nothing was created. That one attempt simply stopped. If the **Log in faster with a passkey** screen is still there, tap **Set up passkey** again and complete the fingerprint check this time. If the prompt is gone, add the passkey from **Settings**, then **Passkeys**, within 10 minutes of a fresh login.
+- **My fingerprint is not being accepted.** Clean the sensor and your finger, and use the finger you registered on the phone. If your phone offers PIN or pattern instead, use that. If it still fails, tap **Cancel**, check that your phone's fingerprint unlock works on the lock screen, and try setup again.
+- **The Google sheet shows the wrong account.** Tap **Cancel** — do not create a passkey for the wrong account. Make sure you are logged in to Connect Pi with the right account, then start setup again. The name and username on the sheet must be yours.
+- **I see the 20-passkey limit message.** Remove passkeys you no longer use first: tap **Manage passkeys**, or go to **Settings**, then **Passkeys**, remove the old ones, and then tap **Add passkey on this phone** again.
+- **I see Confirm it's you or a recent-login notice.** Your last fresh login was more than 10 minutes ago, or you came in with a saved login. Verify with your passkey or password on that screen, or log in fresh with your password or Pi and return to **Settings**, then **Passkeys**, within 10 minutes.
+- **The prompt never appeared.** Remember it only appears about 5.5 seconds after a fresh login or sign-up — never after a saved login or a passkey login. You do not need to wait for it: log in fresh and add the passkey from **Settings**, then **Passkeys**, as shown above.
+
+<Callout type="warning" title="Only set up a passkey on your own phone">
+A passkey lets whoever can unlock the phone log in as you. Set one up only on a phone that belongs to you and has a fingerprint, face, PIN, or pattern lock. Never set up your passkey on a shared or borrowed phone.
+</Callout>
+
+## Next: log in with your passkey
+
+Your passkey is ready. Next time you open Connect Pi after logging out, you will not need your password or Pi Browser — just tap **Continue as** your name, or **Continue with passkey** on the log-in screen, and confirm with your fingerprint. The full steps, including what to do if no passkey is found, are in [How to log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey).
+
+<ContactCTA app="connectpi-app" />

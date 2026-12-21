@@ -1,0 +1,95 @@
+---
+title: "How to fix a network error or login stuck loading"
+summary: "Login fails with a network error or sits on Preparing, Verifying, or Signing you in? Check your connection, switch network, retry once, restart the app."
+category: "troubleshooting"
+order: 60
+featured: false
+tags: ["network error", "stuck loading", "preparing", "verifying", "login", "troubleshooting"]
+related: ["troubleshooting/fix-login-problems", "troubleshooting/pi-browser-did-not-open", "account/saved-login-remember-me"]
+updated: "2026-12-21"
+published: true
+platform: ["android"]
+faq:
+  - q: "Login shows a network error. Is my account okay?"
+    a: "Almost certainly yes. A network error means the app could not reach the internet or the Connect Pi servers — it says nothing about your account. Check your connection, switch between Wi-Fi and mobile data, and try once more."
+  - q: "The app is stuck on Preparing, Verifying, or Signing you in. How long should I wait?"
+    a: "Give it up to a minute on a good connection — these steps normally take a few seconds. If nothing changes, tap Cancel if shown, check your connection, and try once more. Do not keep tapping the login button repeatedly."
+  - q: "Should I tap Log in again and again until it works?"
+    a: "No. Repeated taps can start overlapping attempts and make things slower or more confusing. Tap once, wait for a result, and only retry after checking your connection."
+  - q: "Wi-Fi is connected but login still fails. What else can I try?"
+    a: "Switch to mobile data (or from mobile data to Wi-Fi) and retry — a connected Wi-Fi network can still have no working internet. Also try opening another app or website to confirm the connection really works."
+  - q: "Restarting the app did not help. What next?"
+    a: "Wait a few minutes and try again, in case the problem is temporary on the server side. Try a different login method too — Pi instead of password, for example. If it still fails, contact support with the exact message and the step where it sticks."
+  - q: "What should I send support about a stuck login?"
+    a: "Your Connect Pi username, which login method you tried, the exact words on screen (for example Verifying or the full network error), roughly when it happened, and whether you were on Wi-Fi or mobile data. Never send your password or Pi passphrase."
+---
+
+Sometimes login does not fail with a clear message — it just stops. The app may show a **network error**, or sit on **Preparing**, **Verifying**, **Verifying Web Session...**, or **Signing you in** without finishing. In almost every case the cause is the connection, and it is temporary. Your account is not damaged by a stuck login.
+
+## Quick fix, in order
+
+<Steps>
+  <Step title="1. Wait a little first">
+    Give the current attempt up to a minute, especially on a slow connection. **Preparing** (getting a Pi sign-in ready), **Verifying** (checking your sign-in), and **Signing you in** (one-tap saved login) normally finish in a few seconds, but a weak connection stretches them.
+  </Step>
+  <Step title="2. Check your connection really works">
+    Make sure Wi-Fi or mobile data is on, then open another app or a website. If nothing loads, the connection is the problem — fix that first. A Wi-Fi icon alone does not prove the internet behind it works.
+  </Step>
+  <Step title="3. Switch network and retry once">
+    Switch from Wi-Fi to mobile data, or from mobile data to Wi-Fi, then try logging in **once**. Do not tap **Log in**, **Continue with Pi**, or **Continue with passkey** repeatedly — overlapping attempts make recovery slower.
+  </Step>
+  <Step title="4. Cancel and restart the app">
+    If **Signing you in** shows a **Cancel** button and nothing is moving, tap **Cancel** (marker **2** below), check the username was yours (marker **1**), and try again. If the app still will not move, close Connect Pi fully — swipe it away from recent apps — open it again, and retry once.
+  </Step>
+  <Step title="5. Wait, then try a different method">
+    If it still fails, wait a few minutes in case the problem is temporary, then try a different way in: **Continue with Pi** instead of password, the other Pi method instead of Pi Browser, or **Continue with passkey**. They all open the same account.
+  </Step>
+</Steps>
+
+<Screenshot
+  src="/app-assets/connectpi-app/auth/saved-login-signing-you-in.svg"
+  alt="Signing you in loading screen with numbered markers: check the username is yours, and tap Cancel if you picked the wrong account or it is stuck"
+  caption="Signing you in (illustration). 1: Check the username is yours. 2: Tap Cancel if you picked the wrong account or nothing is moving."
+  width={780}
+  height={1688}
+/>
+
+## Which stuck screen are you on?
+
+- **Preparing / Signing in with Pi** — the app is preparing your Pi sign-in or waiting for approval. Keep the app open and your connection on. If approval happens in Pi Browser, make sure Pi Browser is installed and signed in; if it never opened, see [How to fix "Pi Browser did not open"](/connectpi-app/troubleshooting/pi-browser-did-not-open).
+- **Verifying / Verifying Web Session...** — the app is confirming your sign-in with the server. This needs a working connection most of all. Switch network and retry once rather than waiting many minutes.
+- **Signing you in** — one-tap saved login is running. Check the **@username** shown is yours; tap **Cancel** if it is not, or if it never finishes. If you then see **Saved login expired**, follow [How to fix "Saved login expired"](/connectpi-app/troubleshooting/saved-login-expired).
+- **Initializing / Authenticating with Pi** in Pi Browser — the App Link page is checking your Pi session. Give it a few seconds, confirm Pi Browser itself can load pages, then tap **Connect to Mobile App** when it appears.
+
+## Detailed checks
+
+- **Turn aeroplane mode off and on.** A quick toggle forces your phone to reconnect cleanly, which clears many stuck connections.
+- **Check data limits and VPNs.** If mobile data is exhausted or a VPN is misbehaving, apps may look connected but fail to load. Try with the VPN off.
+- **Check the time on your phone.** Sign-in security checks can fail if your phone's date and time are badly wrong. Set date and time to automatic in your phone's Settings.
+- **Update the app.** If a newer Connect Pi version is available, install it — login fixes often ship in updates. Then retry once.
+- **Restart the phone.** If the app and connection both seem fine but login still sticks every time, a phone restart clears more than an app restart does.
+
+<Callout type="warning" title="Never share your Pi passphrase">
+No network problem is fixed by sharing your passphrase. Connect Pi will never ask for your 24-word Pi passphrase — if any screen or person asks, stop.
+</Callout>
+
+## When to contact support
+
+Contact us if login still fails after switching network, restarting the app, waiting, and trying another method. Send:
+
+- Your Connect Pi **username**
+- Which **login method** you tried (Pi inside app, Pi Browser, passkey, password, or saved login)
+- The **exact words** on screen, or a screenshot of the stuck screen
+- Roughly **when** it happened, and whether you were on **Wi-Fi or mobile data**
+
+Never send your password or Pi passphrase — support will never need them.
+
+## Still having trouble? Try another method
+
+- [How to log in or sign up with Pi inside the app](/connectpi-app/getting-started/log-in-with-pi-in-app)
+- [How to log in or sign up with Pi Browser](/connectpi-app/getting-started/log-in-with-pi-browser)
+- [How to log in with username and password](/connectpi-app/getting-started/log-in-with-username-password)
+- [How to log in with a passkey](/connectpi-app/getting-started/log-in-with-passkey)
+- Back to [How to fix login problems](/connectpi-app/troubleshooting/fix-login-problems) if your screen shows a specific message instead.
+
+<ContactCTA app="connectpi-app" />

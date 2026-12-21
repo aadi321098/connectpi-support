@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Callout } from "./Callout";
 import { Steps, Step } from "./Steps";
 import { Screenshot } from "./Screenshot";
+import { VideoEmbed } from "./VideoEmbed";
 import { Badge } from "./Badge";
 import { Kbd } from "./Kbd";
 import { ContactCTA } from "./ContactCTA";
@@ -13,6 +14,7 @@ export const mdxComponents = {
   Steps,
   Step,
   Screenshot,
+  VideoEmbed,
   Badge,
   Kbd,
   Contact: ContactCTA,
